@@ -1,0 +1,5 @@
+{
+  "pass": true,
+  "checks": 25,
+  "scope": "adapter geometry transfer, single Three renderer path, native joint retarget contract, scaling, disposal; fake Rigby mesh data, not browser runtime certification"
+}

@@ -1,0 +1,22 @@
+import assert from 'node:assert/strict';
+import {supportTriangleKind as kind} from './seat-support.mjs';
+const legs=[{side:'L',a:[.16,1,0],b:[.16,.65,.02]},{side:'R',a:[-.16,1,0],b:[-.16,.65,.02]}],hip=[0,1,0];
+const pelvis=[[-.06,1.04,-.14],[.05,1.05,-.14],[0,1.15,-.14]];
+const thigh=[[.16,.86,-.1],[.21,.84,-.1],[.12,.82,-.1]];
+const distal=[[.16,.4,0],[.2,.4,0],[.18,.3,0]];
+const foot=[[.16,.03,0],[.2,.03,0],[.18,.03,.1]];
+const arm=[[.6,1,0],[.65,1,0],[.6,.9,0]];
+assert.ok(kind(pelvis,legs,hip));
+assert.equal(kind(thigh,legs,hip,{leg:true}),'thigh-L');
+assert.equal(kind(thigh,legs,hip),'thigh-L'); // no exact mesh/bone labels needed
+assert.equal(kind(thigh.map(v=>[-v[0],v[1],v[2]]),legs,hip),'thigh-R');
+assert.equal(kind(distal,legs,hip,{leg:true}),null);
+assert.equal(kind(foot,legs,hip,{foot:true}),null);
+assert.equal(kind(arm,legs,hip),null);
+assert.equal(kind(thigh,legs,hip,{arm:true}),null);
+assert.equal(kind(pelvis,legs,hip,{foot:true}),null);
+assert.equal(kind([[NaN,0,0],...thigh.slice(1)],legs,hip),null);
+assert.equal(kind([],legs,hip),null);
+const offset=[2,4,-3],shift=v=>v.map((x,i)=>x+offset[i]);
+assert.equal(kind(thigh.map(shift),legs.map(l=>({...l,a:shift(l.a),b:shift(l.b)})),shift(hip)),'thigh-L');
+console.log('PASS 12 synthetic seat-support assertions (not GLB/runtime)');

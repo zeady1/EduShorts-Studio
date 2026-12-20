@@ -1,0 +1,87 @@
+{
+  "bundle": "EduShorts-Skills-PreFinal-v1",
+  "project_baseline": "production-v333",
+  "skills": [
+    {
+      "name": "risk-based-testing",
+      "group": "qa",
+      "installed_path": ".agents/skills/risk-based-testing",
+      "source_repo": "https://github.com/petrkindlmann/qa-skills",
+      "source_archive": "qa-skills-main.zip",
+      "skill_version": "2.0",
+      "license": "MIT"
+    },
+    {
+      "name": "visual-testing",
+      "group": "qa",
+      "installed_path": ".agents/skills/visual-testing",
+      "source_repo": "https://github.com/petrkindlmann/qa-skills",
+      "source_archive": "qa-skills-main.zip",
+      "skill_version": "2.0",
+      "license": "MIT"
+    },
+    {
+      "name": "bug-reproduction",
+      "group": "qa",
+      "installed_path": ".agents/skills/bug-reproduction",
+      "source_repo": "https://github.com/petrkindlmann/qa-skills",
+      "source_archive": "qa-skills-main.zip",
+      "skill_version": "1.2",
+      "license": "MIT"
+    },
+    {
+      "name": "test-planning",
+      "group": "qa",
+      "installed_path": ".agents/skills/test-planning",
+      "source_repo": "https://github.com/petrkindlmann/qa-skills",
+      "source_archive": "qa-skills-main.zip",
+      "skill_version": "2.0",
+      "license": "MIT"
+    },
+    {
+      "name": "game-feel",
+      "group": "gamedev",
+      "installed_path": ".agents/skills/game-feel",
+      "source_repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "source_archive": "awesome-gamedev-agent-skills-main.zip",
+      "skill_version": "not declared in skill frontmatter",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "physics-tuning",
+      "group": "gamedev",
+      "installed_path": ".agents/skills/physics-tuning",
+      "source_repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "source_archive": "awesome-gamedev-agent-skills-main.zip",
+      "skill_version": "not declared in skill frontmatter",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "game-visuals",
+      "group": "gamedev",
+      "installed_path": ".agents/skills/game-visuals",
+      "source_repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "source_archive": "awesome-gamedev-agent-skills-main.zip",
+      "skill_version": "not declared in skill frontmatter",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "create-game-assets",
+      "group": "gamedev",
+      "installed_path": ".agents/skills/create-game-assets",
+      "source_repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "source_archive": "awesome-gamedev-agent-skills-main.zip",
+      "skill_version": "not declared in skill frontmatter",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "threejs-gltf-loading",
+      "group": "gamedev",
+      "installed_path": ".agents/skills/threejs-gltf-loading",
+      "source_repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "source_archive": "awesome-gamedev-agent-skills-main.zip",
+      "skill_version": "not declared in skill frontmatter",
+      "license": "Apache-2.0"
+    }
+  ]
+}

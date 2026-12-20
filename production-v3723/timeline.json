@@ -1,0 +1,17 @@
+{
+  "fps": 24,
+  "height": 720,
+  "width": 640,
+  "clips": [
+    {
+      "from": 0,
+      "sha256": "291CDF2D10BABE46EFC753A7F59A69B5ABECCE53CBA82CF5EC413832DE768BA5",
+      "durationInFrames": 240,
+      "id": "standing-handshake",
+      "src": "edushort-v3723/review.mp4"
+    }
+  ],
+  "productionApproved": false,
+  "durationInFrames": 240,
+  "version": "3.72.3"
+}

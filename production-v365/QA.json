@@ -1,0 +1,48 @@
+{
+  "productionApproved": false,
+  "scope": "Existing exported-scene CPU renderer, two 12-frame excerpts; no physics retest, no Windows performance test, no full visual approval",
+  "checks": [
+    {
+      "name": "scene 1: only background and environment colors change",
+      "pass": true
+    },
+    {
+      "name": "scene 2: only background and environment colors change",
+      "pass": true
+    },
+    {
+      "name": "both actual exported scenes render",
+      "pass": true
+    },
+    {
+      "name": "unchanged scenes reused",
+      "pass": true
+    },
+    {
+      "name": "only changed scene rerenders",
+      "pass": true
+    },
+    {
+      "name": "unchanged video byte and timestamp identical",
+      "pass": true
+    },
+    {
+      "name": "styled video differs",
+      "pass": true
+    },
+    {
+      "name": "corrupt shot regenerated",
+      "pass": true
+    },
+    {
+      "name": "all outputs decode with expected frame counts",
+      "pass": true
+    }
+  ],
+  "passed": 9,
+  "total": 9,
+  "sources": [
+    "/tmp/edu361-sit-standard/sit-standard-cartoon",
+    "/tmp/edu361-stairs-down/stairs-down-advanced-stickman"
+  ]
+}

@@ -1,0 +1,8288 @@
+{
+  "version": "3.63-hybrid-grip-isolated",
+  "productionApproved": false,
+  "scope": "Independent 3D physical proxy; no production integration, self-collisions disabled within each hand; 3 fingers + thumb; no visual approval",
+  "thresholds": {
+    "maxPenM": 0.001,
+    "maxAnchorGapM": 0.001,
+    "maxSlideM": 0.003,
+    "limitErrorRad": 0.03,
+    "allDigitsAndPalmEveryHoldStep": true
+  },
+  "results": [
+    {
+      "cfg": {
+        "offset": 0.008,
+        "zOffset": 0,
+        "sep": 0.014,
+        "friction": 0.9,
+        "force": 0.025,
+        "stiff": 1.5,
+        "damp": 0.1,
+        "drive": 180,
+        "drag": 6,
+        "disturbance": 0.25,
+        "bend1": 1.15,
+        "bend2": 1.3,
+        "thumb": 0.85,
+        "constraint": false
+      },
+      "holdFrames": 265,
+      "palmFrames": 0,
+      "bothFrames": 0,
+      "allFrames": 0,
+      "counts": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          77,
+          121,
+          92,
+          0
+        ]
+      ],
+      "maxPen": 0,
+      "maxAnchorGap": 0.000006691038670427451,
+      "maxSlide": 0.0000226363481488114,
+      "limitError": 0.0002481380056567617,
+      "releaseFrames": 119,
+      "releaseContact": 0,
+      "gripCreated": 0,
+      "gripReleased": 0,
+      "pass": false,
+      "traces": [
+        {
+          "t": 0,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.6,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              1,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.7,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.8,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              0,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.9,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              0,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.3,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              1
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.6,
+          "palm": false,
+          "digits": [
+            [
+              1
+            ],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6999999999999997,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 4.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        }
+      ]
+    },
+    {
+      "cfg": {
+        "offset": 0.008,
+        "zOffset": 0,
+        "sep": 0.014,
+        "friction": 0.9,
+        "force": 0.005,
+        "stiff": 1.5,
+        "damp": 0.1,
+        "drive": 180,
+        "drag": 6,
+        "disturbance": 0.25,
+        "bend1": 1.15,
+        "bend2": 1.3,
+        "thumb": 0.85,
+        "constraint": false
+      },
+      "holdFrames": 265,
+      "palmFrames": 0,
+      "bothFrames": 0,
+      "allFrames": 0,
+      "counts": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          77,
+          121,
+          92,
+          0
+        ]
+      ],
+      "maxPen": 0,
+      "maxAnchorGap": 0.000006691038670427451,
+      "maxSlide": 0.0000226363481488114,
+      "limitError": 0.0002481380056567617,
+      "releaseFrames": 119,
+      "releaseContact": 0,
+      "gripCreated": 0,
+      "gripReleased": 0,
+      "pass": false,
+      "traces": [
+        {
+          "t": 0,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.6,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              1,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.7,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.8,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              0,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.9,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              0,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.3,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              1
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.6,
+          "palm": false,
+          "digits": [
+            [
+              1
+            ],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6999999999999997,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 4.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        }
+      ]
+    },
+    {
+      "cfg": {
+        "offset": 0.008,
+        "zOffset": 0,
+        "sep": 0.014,
+        "friction": 0.9,
+        "force": 0.005,
+        "stiff": 1.5,
+        "damp": 0.1,
+        "drive": 180,
+        "drag": 6,
+        "disturbance": 0.25,
+        "bend1": 1.15,
+        "bend2": 1.3,
+        "thumb": 0.85,
+        "constraint": true
+      },
+      "holdFrames": 265,
+      "palmFrames": 0,
+      "bothFrames": 0,
+      "allFrames": 0,
+      "counts": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          77,
+          121,
+          92,
+          0
+        ]
+      ],
+      "maxPen": 0,
+      "maxAnchorGap": 0.000006691038670427451,
+      "maxSlide": 0.0000226363481488114,
+      "limitError": 0.0002481380056567617,
+      "releaseFrames": 119,
+      "releaseContact": 0,
+      "gripCreated": 0,
+      "gripReleased": 0,
+      "pass": false,
+      "traces": [
+        {
+          "t": 0,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.6,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              1,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.7,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.8,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              0,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.9,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              0,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.3,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              1
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.6,
+          "palm": false,
+          "digits": [
+            [
+              1
+            ],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6999999999999997,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 4.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        }
+      ]
+    },
+    {
+      "cfg": {
+        "offset": 0.008,
+        "zOffset": 0,
+        "sep": 0.014,
+        "friction": 0.9,
+        "force": 0.015,
+        "stiff": 1.5,
+        "damp": 0.1,
+        "drive": 180,
+        "drag": 6,
+        "disturbance": 0.25,
+        "bend1": 1.15,
+        "bend2": 1.3,
+        "thumb": 0.85,
+        "constraint": false
+      },
+      "holdFrames": 265,
+      "palmFrames": 0,
+      "bothFrames": 0,
+      "allFrames": 0,
+      "counts": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          77,
+          121,
+          92,
+          0
+        ]
+      ],
+      "maxPen": 0,
+      "maxAnchorGap": 0.000006691038670427451,
+      "maxSlide": 0.0000226363481488114,
+      "limitError": 0.0002481380056567617,
+      "releaseFrames": 119,
+      "releaseContact": 0,
+      "gripCreated": 0,
+      "gripReleased": 0,
+      "pass": false,
+      "traces": [
+        {
+          "t": 0,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.6,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              1,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.7,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.8,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              0,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.9,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              0,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.3,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              1
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.6,
+          "palm": false,
+          "digits": [
+            [
+              1
+            ],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6999999999999997,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 4.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        }
+      ]
+    },
+    {
+      "cfg": {
+        "offset": 0.008,
+        "zOffset": 0,
+        "sep": 0.014,
+        "friction": 0.9,
+        "force": 0.015,
+        "stiff": 1.5,
+        "damp": 0.1,
+        "drive": 180,
+        "drag": 6,
+        "disturbance": 0.25,
+        "bend1": 1.15,
+        "bend2": 1.3,
+        "thumb": 0.85,
+        "constraint": true
+      },
+      "holdFrames": 265,
+      "palmFrames": 0,
+      "bothFrames": 0,
+      "allFrames": 0,
+      "counts": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          77,
+          121,
+          92,
+          0
+        ]
+      ],
+      "maxPen": 0,
+      "maxAnchorGap": 0.000006691038670427451,
+      "maxSlide": 0.0000226363481488114,
+      "limitError": 0.0002481380056567617,
+      "releaseFrames": 119,
+      "releaseContact": 0,
+      "gripCreated": 0,
+      "gripReleased": 0,
+      "pass": false,
+      "traces": [
+        {
+          "t": 0,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.6,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              1,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.7,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.8,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              0,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.9,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              0,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.3,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              1
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.6,
+          "palm": false,
+          "digits": [
+            [
+              1
+            ],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6999999999999997,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 4.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        }
+      ]
+    },
+    {
+      "cfg": {
+        "offset": 0.008,
+        "zOffset": 0,
+        "sep": 0.014,
+        "friction": 0.9,
+        "force": 0.03,
+        "stiff": 1.5,
+        "damp": 0.1,
+        "drive": 180,
+        "drag": 6,
+        "disturbance": 0.25,
+        "bend1": 1.15,
+        "bend2": 1.3,
+        "thumb": 0.85,
+        "constraint": false
+      },
+      "holdFrames": 265,
+      "palmFrames": 0,
+      "bothFrames": 0,
+      "allFrames": 0,
+      "counts": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          77,
+          121,
+          92,
+          0
+        ]
+      ],
+      "maxPen": 0,
+      "maxAnchorGap": 0.000006691038670427451,
+      "maxSlide": 0.0000226363481488114,
+      "limitError": 0.0002481380056567617,
+      "releaseFrames": 119,
+      "releaseContact": 0,
+      "gripCreated": 0,
+      "gripReleased": 0,
+      "pass": false,
+      "traces": [
+        {
+          "t": 0,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.6,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              1,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.7,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.8,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              0,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.9,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              0,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.3,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              1
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.6,
+          "palm": false,
+          "digits": [
+            [
+              1
+            ],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6999999999999997,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 4.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        }
+      ]
+    },
+    {
+      "cfg": {
+        "offset": 0.008,
+        "zOffset": 0,
+        "sep": 0.014,
+        "friction": 0.9,
+        "force": 0.03,
+        "stiff": 1.5,
+        "damp": 0.1,
+        "drive": 180,
+        "drag": 6,
+        "disturbance": 0.25,
+        "bend1": 1.15,
+        "bend2": 1.3,
+        "thumb": 0.85,
+        "constraint": true
+      },
+      "holdFrames": 265,
+      "palmFrames": 0,
+      "bothFrames": 0,
+      "allFrames": 0,
+      "counts": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          77,
+          121,
+          92,
+          0
+        ]
+      ],
+      "maxPen": 0,
+      "maxAnchorGap": 0.000006691038670427451,
+      "maxSlide": 0.0000226363481488114,
+      "limitError": 0.0002481380056567617,
+      "releaseFrames": 119,
+      "releaseContact": 0,
+      "gripCreated": 0,
+      "gripReleased": 0,
+      "pass": false,
+      "traces": [
+        {
+          "t": 0,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.6,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              1,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.7,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.8,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              0,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.9,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              0,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.3,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              1
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.6,
+          "palm": false,
+          "digits": [
+            [
+              1
+            ],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6999999999999997,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 4.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        }
+      ]
+    },
+    {
+      "cfg": {
+        "offset": 0.008,
+        "zOffset": 0,
+        "sep": 0.014,
+        "friction": 0.9,
+        "force": 0.025,
+        "stiff": 1.5,
+        "damp": 0.1,
+        "drive": 180,
+        "drag": 6,
+        "disturbance": 0.25,
+        "bend1": 0.65,
+        "bend2": 1.3,
+        "thumb": 0.85,
+        "constraint": false
+      },
+      "holdFrames": 265,
+      "palmFrames": 0,
+      "bothFrames": 0,
+      "allFrames": 0,
+      "counts": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          100,
+          76,
+          87,
+          0
+        ]
+      ],
+      "maxPen": 0,
+      "maxAnchorGap": 0.000006691038670427451,
+      "maxSlide": 0.000022696418454875806,
+      "limitError": 0.0003269260822376385,
+      "releaseFrames": 119,
+      "releaseContact": 0,
+      "gripCreated": 0,
+      "gripReleased": 0,
+      "pass": false,
+      "traces": [
+        {
+          "t": 0,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.4,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              0,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.6,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              0,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.7,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              0
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.8,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              0
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.9,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              0,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.1,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              1
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.3,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              1
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.6,
+          "palm": false,
+          "digits": [
+            [
+              0,
+              2
+            ],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6999999999999997,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 4.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        }
+      ]
+    },
+    {
+      "cfg": {
+        "offset": 0,
+        "zOffset": 0,
+        "sep": 0.014,
+        "friction": 0.9,
+        "force": 0.025,
+        "stiff": 1.5,
+        "damp": 0.1,
+        "drive": 180,
+        "drag": 6,
+        "disturbance": 0.25,
+        "bend1": 1.15,
+        "bend2": 1.3,
+        "thumb": 0.85,
+        "constraint": false
+      },
+      "holdFrames": 265,
+      "palmFrames": 0,
+      "bothFrames": 0,
+      "allFrames": 0,
+      "counts": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "maxPen": 0,
+      "maxAnchorGap": 0.000006699053437598768,
+      "maxSlide": 0.000022667867597699285,
+      "limitError": 0.00036317737608758394,
+      "releaseFrames": 119,
+      "releaseContact": 0,
+      "gripCreated": 0,
+      "gripReleased": 0,
+      "pass": false,
+      "traces": [
+        {
+          "t": 0,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6999999999999997,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 4.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        }
+      ]
+    },
+    {
+      "cfg": {
+        "offset": 0.008,
+        "zOffset": 0,
+        "sep": 0.018,
+        "friction": 0.9,
+        "force": 0.025,
+        "stiff": 1.5,
+        "damp": 0.1,
+        "drive": 180,
+        "drag": 6,
+        "disturbance": 0.25,
+        "bend1": 1.15,
+        "bend2": 1.3,
+        "thumb": 0.85,
+        "constraint": false
+      },
+      "holdFrames": 265,
+      "palmFrames": 0,
+      "bothFrames": 0,
+      "allFrames": 0,
+      "counts": [
+        [
+          0,
+          0,
+          7,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ]
+      ],
+      "maxPen": 0.00011551100760698318,
+      "maxAnchorGap": 0.0000061555424816032865,
+      "maxSlide": 0.002517959728201541,
+      "limitError": 0.00024400932518391094,
+      "releaseFrames": 119,
+      "releaseContact": 25,
+      "gripCreated": 0,
+      "gripReleased": 0,
+      "pass": false,
+      "traces": [
+        {
+          "t": 0,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6999999999999997,
+          "palm": false,
+          "digits": [
+            [
+              3
+            ],
+            [
+              3
+            ]
+          ],
+          "penetration": 0.00011551100760698318
+        },
+        {
+          "t": 3.8,
+          "palm": false,
+          "digits": [
+            [
+              3
+            ],
+            [
+              3
+            ]
+          ],
+          "penetration": 0.00011551100760698318
+        },
+        {
+          "t": 3.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0.00011551100760698318
+        },
+        {
+          "t": 4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 4.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        }
+      ]
+    },
+    {
+      "cfg": {
+        "offset": 0,
+        "zOffset": 0,
+        "sep": 0.018,
+        "friction": 0.9,
+        "force": 0.025,
+        "stiff": 1.5,
+        "damp": 0.1,
+        "drive": 180,
+        "drag": 6,
+        "disturbance": 0.25,
+        "bend1": 1.1,
+        "bend2": 1.3,
+        "thumb": 0.85,
+        "constraint": false
+      },
+      "holdFrames": 265,
+      "palmFrames": 0,
+      "bothFrames": 0,
+      "allFrames": 0,
+      "counts": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "maxPen": 0.0007462538778781891,
+      "maxAnchorGap": 0.000004162368266419491,
+      "maxSlide": 0.002559726145878066,
+      "limitError": 0.00016360170983742428,
+      "releaseFrames": 119,
+      "releaseContact": 11,
+      "gripCreated": 0,
+      "gripReleased": 0,
+      "pass": false,
+      "traces": [
+        {
+          "t": 0,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6999999999999997,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.8,
+          "palm": false,
+          "digits": [
+            [
+              3
+            ],
+            [
+              3
+            ]
+          ],
+          "penetration": 0.0007462538778781891
+        },
+        {
+          "t": 3.9,
+          "palm": false,
+          "digits": [
+            [
+              3
+            ],
+            [
+              3
+            ]
+          ],
+          "penetration": 0.0007462538778781891
+        },
+        {
+          "t": 4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0.0007462538778781891
+        },
+        {
+          "t": 4.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0.0007462538778781891
+        }
+      ]
+    },
+    {
+      "cfg": {
+        "offset": 0,
+        "zOffset": 0,
+        "sep": 0.018,
+        "friction": 0.9,
+        "force": 0.025,
+        "stiff": 1.5,
+        "damp": 0.1,
+        "drive": 180,
+        "drag": 6,
+        "disturbance": 0.25,
+        "bend1": 0.65,
+        "bend2": 1.3,
+        "thumb": 0.85,
+        "constraint": false
+      },
+      "holdFrames": 265,
+      "palmFrames": 0,
+      "bothFrames": 0,
+      "allFrames": 0,
+      "counts": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "maxPen": 0.0009048487991094589,
+      "maxAnchorGap": 0.000004162368266419491,
+      "maxSlide": 0.0025619440152598494,
+      "limitError": 0.00016360170983742428,
+      "releaseFrames": 119,
+      "releaseContact": 11,
+      "gripCreated": 0,
+      "gripReleased": 0,
+      "pass": false,
+      "traces": [
+        {
+          "t": 0,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6999999999999997,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0.0006931312382221222
+        },
+        {
+          "t": 3.9,
+          "palm": false,
+          "digits": [
+            [
+              3
+            ],
+            [
+              3
+            ]
+          ],
+          "penetration": 0.0006931312382221222
+        },
+        {
+          "t": 4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0.0006931312382221222
+        },
+        {
+          "t": 4.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0.0006931312382221222
+        }
+      ]
+    },
+    {
+      "cfg": {
+        "offset": 0,
+        "zOffset": 0,
+        "sep": 0.018,
+        "friction": 0.9,
+        "force": 0.025,
+        "stiff": 1.5,
+        "damp": 0.1,
+        "drive": 180,
+        "drag": 6,
+        "disturbance": 0.25,
+        "bend1": 1.15,
+        "bend2": 1.3,
+        "thumb": 0.85,
+        "constraint": false
+      },
+      "holdFrames": 265,
+      "palmFrames": 0,
+      "bothFrames": 0,
+      "allFrames": 0,
+      "counts": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "maxPen": 0.0009153075516223907,
+      "maxAnchorGap": 0.000004162368266419491,
+      "maxSlide": 0.002559158852984883,
+      "limitError": 0.00037134951074727085,
+      "releaseFrames": 119,
+      "releaseContact": 11,
+      "gripCreated": 0,
+      "gripReleased": 0,
+      "pass": false,
+      "traces": [
+        {
+          "t": 0,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0.0009153075516223907
+        },
+        {
+          "t": 2.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6999999999999997,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.9,
+          "palm": false,
+          "digits": [
+            [
+              3
+            ],
+            [
+              3
+            ]
+          ],
+          "penetration": 0.00015337485820055008
+        },
+        {
+          "t": 4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0.00015337485820055008
+        },
+        {
+          "t": 4.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0.00015337485820055008
+        }
+      ]
+    },
+    {
+      "cfg": {
+        "offset": 0,
+        "zOffset": 0,
+        "sep": 0.014,
+        "friction": 0.9,
+        "force": 0.025,
+        "stiff": 1.5,
+        "damp": 0.1,
+        "drive": 180,
+        "drag": 6,
+        "disturbance": 0.25,
+        "bend1": 0.65,
+        "bend2": 1.3,
+        "thumb": 0.85,
+        "constraint": false
+      },
+      "holdFrames": 265,
+      "palmFrames": 0,
+      "bothFrames": 0,
+      "allFrames": 0,
+      "counts": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "maxPen": 0.0009619412012398243,
+      "maxAnchorGap": 0.000006699053437598768,
+      "maxSlide": 0.000022892956667052675,
+      "limitError": 0.0002641186761350861,
+      "releaseFrames": 119,
+      "releaseContact": 0,
+      "gripCreated": 0,
+      "gripReleased": 0,
+      "pass": false,
+      "traces": [
+        {
+          "t": 0,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0.0009619412012398243
+        },
+        {
+          "t": 2.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6999999999999997,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 4.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        }
+      ]
+    },
+    {
+      "cfg": {
+        "offset": 0.008,
+        "zOffset": 0,
+        "sep": 0.02,
+        "friction": 0.9,
+        "force": 0.025,
+        "stiff": 1.5,
+        "damp": 0.1,
+        "drive": 180,
+        "drag": 6,
+        "disturbance": 0.25,
+        "bend1": 0.65,
+        "bend2": 1.3,
+        "thumb": 0.85,
+        "constraint": false
+      },
+      "holdFrames": 265,
+      "palmFrames": 0,
+      "bothFrames": 0,
+      "allFrames": 0,
+      "counts": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "maxPen": 0.0010887794196605682,
+      "maxAnchorGap": 0.0000037685422837609267,
+      "maxSlide": 0.003434799990458554,
+      "limitError": 0.0001535626902178927,
+      "releaseFrames": 119,
+      "releaseContact": 27,
+      "gripCreated": 0,
+      "gripReleased": 0,
+      "pass": false,
+      "traces": [
+        {
+          "t": 0,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0.0010887794196605682
+        },
+        {
+          "t": 1.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6999999999999997,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0.0008170390501618385
+        },
+        {
+          "t": 3.9,
+          "palm": false,
+          "digits": [
+            [
+              3
+            ],
+            [
+              3
+            ]
+          ],
+          "penetration": 0.0008170390501618385
+        },
+        {
+          "t": 4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0.0008170390501618385
+        },
+        {
+          "t": 4.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        }
+      ]
+    },
+    {
+      "cfg": {
+        "offset": 0,
+        "zOffset": 0,
+        "sep": 0.02,
+        "friction": 0.9,
+        "force": 0.025,
+        "stiff": 1.5,
+        "damp": 0.1,
+        "drive": 180,
+        "drag": 6,
+        "disturbance": 0.25,
+        "bend1": 1.15,
+        "bend2": 1.3,
+        "thumb": 0.85,
+        "constraint": false
+      },
+      "holdFrames": 265,
+      "palmFrames": 0,
+      "bothFrames": 0,
+      "allFrames": 0,
+      "counts": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "maxPen": 0.0010958346538245678,
+      "maxAnchorGap": 0.00000195318875012412,
+      "maxSlide": 0.003429919714697697,
+      "limitError": 0.00012060679112450845,
+      "releaseFrames": 119,
+      "releaseContact": 0,
+      "gripCreated": 0,
+      "gripReleased": 0,
+      "pass": false,
+      "traces": [
+        {
+          "t": 0,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0.0010958346538245678
+        },
+        {
+          "t": 1.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6999999999999997,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 4.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        }
+      ]
+    },
+    {
+      "cfg": {
+        "offset": 0.008,
+        "zOffset": 0,
+        "sep": 0.02,
+        "friction": 0.9,
+        "force": 0.025,
+        "stiff": 1.5,
+        "damp": 0.1,
+        "drive": 180,
+        "drag": 6,
+        "disturbance": 0.25,
+        "bend1": 1.15,
+        "bend2": 1.3,
+        "thumb": 0.85,
+        "constraint": false
+      },
+      "holdFrames": 265,
+      "palmFrames": 0,
+      "bothFrames": 0,
+      "allFrames": 0,
+      "counts": [
+        [
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          1
+        ]
+      ],
+      "maxPen": 0.0011007143184542656,
+      "maxAnchorGap": 0.000005127223809961479,
+      "maxSlide": 0.003430048382692219,
+      "limitError": 0.0001143121257845825,
+      "releaseFrames": 119,
+      "releaseContact": 23,
+      "gripCreated": 0,
+      "gripReleased": 0,
+      "pass": false,
+      "traces": [
+        {
+          "t": 0,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0.0011007143184542656
+        },
+        {
+          "t": 1.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6999999999999997,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.9,
+          "palm": false,
+          "digits": [
+            [
+              3
+            ],
+            [
+              3
+            ]
+          ],
+          "penetration": 0.00042463839054107666
+        },
+        {
+          "t": 4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0.00042463839054107666
+        },
+        {
+          "t": 4.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0.00042463839054107666
+        }
+      ]
+    },
+    {
+      "cfg": {
+        "offset": 0,
+        "zOffset": 0,
+        "sep": 0.02,
+        "friction": 0.9,
+        "force": 0.025,
+        "stiff": 1.5,
+        "damp": 0.1,
+        "drive": 180,
+        "drag": 6,
+        "disturbance": 0.25,
+        "bend1": 0.65,
+        "bend2": 1.3,
+        "thumb": 0.85,
+        "constraint": false
+      },
+      "holdFrames": 265,
+      "palmFrames": 0,
+      "bothFrames": 0,
+      "allFrames": 0,
+      "counts": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "maxPen": 0.0010924553498625755,
+      "maxAnchorGap": 0.0000032915926036917446,
+      "maxSlide": 0.0034355155663495134,
+      "limitError": 0.00035129589157053415,
+      "releaseFrames": 119,
+      "releaseContact": 0,
+      "gripCreated": 0,
+      "gripReleased": 0,
+      "pass": false,
+      "traces": [
+        {
+          "t": 0,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0.0010924553498625755
+        },
+        {
+          "t": 1.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6999999999999997,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 4.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        }
+      ]
+    },
+    {
+      "cfg": {
+        "offset": 0.008,
+        "zOffset": 0,
+        "sep": 0.018,
+        "friction": 0.9,
+        "force": 0.025,
+        "stiff": 1.5,
+        "damp": 0.1,
+        "drive": 180,
+        "drag": 6,
+        "disturbance": 0.25,
+        "bend1": 0.65,
+        "bend2": 1.3,
+        "thumb": 0.85,
+        "constraint": false
+      },
+      "holdFrames": 265,
+      "palmFrames": 0,
+      "bothFrames": 0,
+      "allFrames": 0,
+      "counts": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          18,
+          11,
+          0
+        ]
+      ],
+      "maxPen": 0.0027073733508586884,
+      "maxAnchorGap": 0.0000061555424816032865,
+      "maxSlide": 0.0025328469207311637,
+      "limitError": 0.00016511520340043578,
+      "releaseFrames": 119,
+      "releaseContact": 33,
+      "gripCreated": 0,
+      "gripReleased": 0,
+      "pass": false,
+      "traces": [
+        {
+          "t": 0,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 0.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 1.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.2,
+          "palm": false,
+          "digits": [
+            [],
+            [
+              1
+            ]
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 2.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 3.6999999999999997,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0.0027073733508586884
+        },
+        {
+          "t": 3.8,
+          "palm": false,
+          "digits": [
+            [
+              3
+            ],
+            [
+              3
+            ]
+          ],
+          "penetration": 0.0027073733508586884
+        },
+        {
+          "t": 3.9,
+          "palm": false,
+          "digits": [
+            [
+              3
+            ],
+            [
+              3
+            ]
+          ],
+          "penetration": 0.0027073733508586884
+        },
+        {
+          "t": 4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        },
+        {
+          "t": 4.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "style": "cartoon",
+    "kind": "standard",
+    "frames": 108,
+    "boxes": 8,
+    "hits": [],
+    "pass": true
+  },
+  {
+    "style": "advanced-stickman",
+    "kind": "standard",
+    "frames": 108,
+    "boxes": 8,
+    "hits": [],
+    "pass": true
+  },
+  {
+    "style": "cartoon",
+    "kind": "low",
+    "frames": 108,
+    "boxes": 8,
+    "hits": [],
+    "pass": true
+  },
+  {
+    "style": "advanced-stickman",
+    "kind": "low",
+    "frames": 108,
+    "boxes": 8,
+    "hits": [],
+    "pass": true
+  }
+]

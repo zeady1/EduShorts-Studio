@@ -1,0 +1,6 @@
+Character Interaction V3.14.15 | Hybrid Foot Motion (strong only)
+Exact user-tested V3.14.14 plan stored in hybrid-reference-v31415.json. All old files preserved. Receiver's source CMU 23_12 BVH ankles/knees/hips used to extract normalized pelvis-relative vertical/forward ankle motion from the same selected window. Each target swing uses a bounded lift and optional fore/aft modulation. Contact and near-ground phases protected, no changes to pusher feet (stationary). No source root translation or foot rotations copied. Native IK targets, existing body and arm capture controls, camera and physics retained. Seven candidate profiles; require native 601-sample geometry/motion and actual foot effect on both receiver feet, not fallback. This is an incremental swing trajectory transfer, not complete human leg retargeting. Source motion selected heuristically, not synchronous push. No real human weight dynamics; no guarantee of visual improvement. Native BVH/GLB/browser not available in packaging environment; source aliases and actual fit require runtime verification. Zero paid services.
+Run:
+node test-reaction-v31415.mjs
+node render-reaction-v31415.mjs --mode=strong --check
+Return interaction-v31415-strong-preflight-qa.json, then render without --check only after success. Earlier approved versions unchanged.

@@ -1,0 +1,30 @@
+{
+  "id": "left0.6",
+  "mode": "cached",
+  "frames": 480,
+  "depth": 5.777291756103864e-9,
+  "gap": 6.753223014464259e-16,
+  "extent": 0.8042080731515001,
+  "slip": 0.0009100877682205638,
+  "intersections": 0,
+  "recoveryIntersections": 0,
+  "pairs": {},
+  "v": 2.7438900670823174,
+  "w": 2.1314483007721585,
+  "accel": 55.66352525333252,
+  "stance": 0.0000735372182007199,
+  "maxDiff": 1.6165091241761062e-15,
+  "maxRotationDiff": 9.222205069512407e-16,
+  "gates": {
+    "floor": true,
+    "joint": true,
+    "framing": true,
+    "slip": true,
+    "surface": true,
+    "speed": true,
+    "angular": true,
+    "stance": true
+  },
+  "pass": true,
+  "scope": "CPU GLB native vertex audit; same 60 Hz retarget and sampled surface triangle tests as legacy. Adjacent groups excluded; no exhaustive containment or inter-frame tests; no rendered visual."
+}

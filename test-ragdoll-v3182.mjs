@@ -1,0 +1,6 @@
+import assert from 'node:assert/strict';
+import {parts,joints,DT,RELEASE,animatedPose,lowest,anchorGap,LIMITS,norm,sub} from './ragdoll-spec-v318.mjs';
+import {MOTION_LIMITS,commonPass} from './ragdoll-calibration-v3181.mjs';
+import {PROFILES,stepFor,releaseAt,passiveImpulse} from './ragdoll-microstep-v3182.mjs';
+let n=0;const check=x=>{assert(x);n++};check(LIMITS.floor===.003&&LIMITS.joint===.003&&MOTION_LIMITS.speed===6&&MOTION_LIMITS.angular===20);
+for(const p of PROFILES){const dt=stepFor(p);check(dt<=DT&&p.skin<=.001);for(const d of ['left','right']){const vel=releaseAt(d,dt);check(vel.length===15&&vel.every(x=>[...x.v,...x.w].every(Number.isFinite)));for(let i=0;i<=Math.round(RELEASE/dt);i++){const a=animatedPose(i*dt,d);check(Math.abs(Math.min(...parts.map((x,k)=>lowest(x,a[k]))))<1e-8);check(joints.every(j=>anchorGap(j,a)<1e-8));}for(const j of joints)for(const w of [[0,0,0],[1,2,3],[-100,0,50],[500,-400,200]]){const a=[.2,-.3,.1],b=w,imp=passiveImpulse(j,a,b,dt,p.dampingScale),rel=sub(b,a);check(imp.reduce((s,v,k)=>s+v*rel[k],0)<=1e-12);check(norm(imp)<=18*dt+1e-12);check(j.kind!=='fixed'||norm(imp)===0);}}}console.log(`PASS ${n} synthetic checks; no real Rapier simulation.`);

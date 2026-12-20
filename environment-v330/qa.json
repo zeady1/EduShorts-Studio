@@ -1,0 +1,358 @@
+{
+  "version": "3.30-environment-integration-candidate",
+  "candidateOnly": true,
+  "completedChecks": 387,
+  "preservedFiles": 597,
+  "style": {
+    "pass": true,
+    "checks": 350,
+    "presets": [
+      {
+        "preset": "studio",
+        "rounded": 0,
+        "organic": 0,
+        "textured": true,
+        "objects": 1,
+        "maxExcess": 1.4901161138336505e-09
+      },
+      {
+        "preset": "room",
+        "rounded": 5,
+        "organic": 0,
+        "textured": true,
+        "objects": 10,
+        "maxExcess": 9.536743128535363e-08
+      },
+      {
+        "preset": "living-room",
+        "rounded": 14,
+        "organic": 0,
+        "textured": true,
+        "objects": 18,
+        "maxExcess": 2.1457672083613488e-08
+      },
+      {
+        "preset": "bedroom",
+        "rounded": 15,
+        "organic": 0,
+        "textured": true,
+        "objects": 19,
+        "maxExcess": 2.3841858265427618e-08
+      },
+      {
+        "preset": "kitchen",
+        "rounded": 13,
+        "organic": 0,
+        "textured": true,
+        "objects": 17,
+        "maxExcess": 4.768371586472142e-08
+      },
+      {
+        "preset": "office",
+        "rounded": 22,
+        "organic": 0,
+        "textured": true,
+        "objects": 26,
+        "maxExcess": 1.4305114759416426e-08
+      },
+      {
+        "preset": "school",
+        "rounded": 24,
+        "organic": 0,
+        "textured": true,
+        "objects": 28,
+        "maxExcess": 2.3841857821338408e-08
+      },
+      {
+        "preset": "hospital",
+        "rounded": 14,
+        "organic": 0,
+        "textured": true,
+        "objects": 18,
+        "maxExcess": 3.814697269177714e-08
+      },
+      {
+        "preset": "street",
+        "rounded": 17,
+        "organic": 2,
+        "textured": true,
+        "objects": 20,
+        "maxExcess": 4.768371586472142e-08
+      },
+      {
+        "preset": "park",
+        "rounded": 8,
+        "organic": 9,
+        "textured": true,
+        "objects": 18,
+        "maxExcess": 1.1920929132713809e-08
+      },
+      {
+        "preset": "supermarket",
+        "rounded": 26,
+        "organic": 0,
+        "textured": true,
+        "objects": 30,
+        "maxExcess": 4.768371586472142e-08
+      },
+      {
+        "preset": "gym",
+        "rounded": 15,
+        "organic": 0,
+        "textured": true,
+        "objects": 19,
+        "maxExcess": 2.384185793236071e-08
+      },
+      {
+        "preset": "desert",
+        "rounded": 8,
+        "organic": 6,
+        "textured": true,
+        "objects": 15,
+        "maxExcess": 1.907348634588857e-08
+      },
+      {
+        "preset": "factory",
+        "rounded": 14,
+        "organic": 0,
+        "textured": true,
+        "objects": 18,
+        "maxExcess": 2.3841858265427618e-08
+      },
+      {
+        "preset": "lab",
+        "rounded": 14,
+        "organic": 0,
+        "textured": true,
+        "objects": 18,
+        "maxExcess": 2.3841858265427618e-08
+      }
+    ]
+  },
+  "automaticPlacement": {
+    "pass": true,
+    "checks": 20,
+    "cases": [
+      {
+        "preset": "studio",
+        "placed": [
+          {
+            "id": "desk",
+            "type": "table",
+            "x": -5,
+            "z": -4,
+            "turn": 0
+          },
+          {
+            "id": "seat",
+            "type": "chair",
+            "x": 4,
+            "z": -4,
+            "turn": 0
+          },
+          {
+            "id": "plant",
+            "type": "tree",
+            "x": -3,
+            "z": -4,
+            "turn": 0
+          }
+        ],
+        "clearance": 2.205767397880554
+      },
+      {
+        "preset": "room",
+        "placed": [
+          {
+            "id": "desk",
+            "type": "table",
+            "x": 0,
+            "z": -4,
+            "turn": 0
+          },
+          {
+            "id": "seat",
+            "type": "chair",
+            "x": -5,
+            "z": -3,
+            "turn": 0
+          },
+          {
+            "id": "plant",
+            "type": "tree",
+            "x": 4,
+            "z": -3,
+            "turn": 0
+          }
+        ],
+        "clearance": 1.420396702309179
+      },
+      {
+        "preset": "office",
+        "placed": [
+          {
+            "id": "desk",
+            "type": "table",
+            "x": 3,
+            "z": -4,
+            "turn": 1
+          },
+          {
+            "id": "seat",
+            "type": "chair",
+            "x": 0,
+            "z": -4,
+            "turn": 0
+          },
+          {
+            "id": "plant",
+            "type": "tree",
+            "x": -5,
+            "z": -3,
+            "turn": 0
+          }
+        ],
+        "clearance": 1.7019713260214742
+      },
+      {
+        "preset": "park",
+        "placed": [
+          {
+            "id": "desk",
+            "type": "table",
+            "x": -3,
+            "z": -4,
+            "turn": 0
+          },
+          {
+            "id": "seat",
+            "type": "chair",
+            "x": 3,
+            "z": -4,
+            "turn": 0
+          },
+          {
+            "id": "plant",
+            "type": "tree",
+            "x": 4,
+            "z": -3,
+            "turn": 0
+          }
+        ],
+        "clearance": 1.203503969674142
+      }
+    ],
+    "blocked": [
+      {
+        "id": "too-large",
+        "type": "bed",
+        "reason": "No safe slot"
+      }
+    ],
+    "scope": "Structured requested props, conservative sampled actor bounds; no live path planning"
+  },
+  "integratedFallCases": [
+    {
+      "pass": true,
+      "checks": 4,
+      "dir": "left",
+      "mu": 0.8,
+      "preset": "living-room",
+      "source": "measured-proxy-impact",
+      "environment": {
+        "colliders": 17,
+        "contacts": {},
+        "peakImpulse": 0
+      },
+      "steps": 15361,
+      "clip": "left0.8",
+      "standing": 1.0195587873458862
+    },
+    {
+      "pass": true,
+      "checks": 4,
+      "dir": "right",
+      "mu": 0.8,
+      "preset": "office",
+      "source": "measured-proxy-impact",
+      "environment": {
+        "colliders": 25,
+        "contacts": {},
+        "peakImpulse": 0
+      },
+      "steps": 15361,
+      "clip": "right0.8",
+      "standing": 1.0195586681365967
+    },
+    {
+      "pass": true,
+      "checks": 4,
+      "dir": "right",
+      "mu": 0.6,
+      "preset": "hospital",
+      "source": "contact-triggered-calibrated-fall",
+      "environment": {
+        "colliders": 17,
+        "contacts": {},
+        "peakImpulse": 0
+      },
+      "steps": 15361,
+      "clip": "right0.6",
+      "standing": 1.0195591449737549
+    }
+  ],
+  "intentionalObstacleProbe": {
+    "pass": true,
+    "checks": 2,
+    "contacts": {
+      "test-padded-wall": {
+        "samples": 17095,
+        "impulse": 886.217882702183,
+        "first": 0.7635416666666667,
+        "maxDepth": 0.0013920101337134838
+      }
+    },
+    "peakImpulse": 7.249950408935547,
+    "physicsPass": false,
+    "motionPass": true,
+    "transitionPass": false,
+    "scope": "Intentional obstacle in proxy fall world; impact measured, recovery not certified"
+  },
+  "recoveryGuard": {
+    "pass": true,
+    "checks": 3,
+    "source": "obstacle-impact-review",
+    "environment": {
+      "colliders": 1,
+      "contacts": {
+        "blocking-furniture": {
+          "samples": 18842,
+          "impulse": 929.8378368642811,
+          "first": 0.7635416666666667,
+          "maxDepth": 0.0025810864754021168
+        }
+      },
+      "peakImpulse": 5.733340263366699
+    },
+    "scope": "Actual contact rejects inappropriate free-fall recovery"
+  },
+  "notCompleted": [
+    {
+      "case": "left0.6 kitchen",
+      "reason": "execution timeout"
+    },
+    {
+      "case": "left/right1.05",
+      "reason": "not run"
+    },
+    {
+      "case": "native WebGL preview",
+      "reason": "not run"
+    },
+    {
+      "case": "external Kenney import",
+      "reason": "DNS resolution failed"
+    }
+  ],
+  "scope": "Receiver proxy fall shares static obstacles; hybrid recovery/walk and pusher do not. Actual obstacle contact blocks free-fall recovery. Approximate solver/display alignment. CPU still preview only, no texture render. No moving furniture or arbitrary obstacle recovery."
+}

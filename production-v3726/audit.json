@@ -1,0 +1,24 @@
+{
+  "stream": {
+    "codec_name": "h264",
+    "width": 360,
+    "height": 640,
+    "r_frame_rate": "30/1",
+    "duration": "60.000000",
+    "nb_read_frames": "1800",
+    "side_data_list": [
+      {}
+    ]
+  },
+  "shots": 12,
+  "provisionalWords": 114,
+  "fallCases": 6,
+  "walkCases": 6,
+  "walkScope": "CPU GLB native vertex audit, cached fall + recovery then native Walking at 60 Hz; framing only checked before walking. Adjacent groups excluded; no exhaustive containment or inter-frame tests; no rendered visual.",
+  "maxTransitionMM": 0.3396442135274443,
+  "pushMasses": [
+    5,
+    18
+  ],
+  "approval": false
+}

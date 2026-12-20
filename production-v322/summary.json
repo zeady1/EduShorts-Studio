@@ -1,0 +1,609 @@
+{
+  "version": "3.22-preview",
+  "base": "3.20-hybrid",
+  "preservedFiles": 508,
+  "changedOriginalFiles": [],
+  "poseQA": {
+    "version": "3.22-preview",
+    "checks": 86628,
+    "cases": [
+      {
+        "id": "left0.6",
+        "type": "original",
+        "clip": "left0.6",
+        "maxDiff": 0,
+        "maxRot": 5.960464477539063e-08,
+        "depth": 0.00100058624033246,
+        "gap": 7.46172565949462e-07,
+        "speed": 2.5024661784749527,
+        "angular": 4.7743603578959055,
+        "standing": true,
+        "pass": true
+      },
+      {
+        "id": "left0.6",
+        "type": "aligned",
+        "clip": "left0.6",
+        "mode": "aligned-reference",
+        "fit": {
+          "maxPos": 0,
+          "maxAngle": 0,
+          "yaw": [
+            0,
+            0.36627252908604757,
+            0,
+            0.9305076219123143
+          ],
+          "offset": [
+            1.4,
+            0,
+            -0.6
+          ]
+        },
+        "depth": 0.001000586240332474,
+        "gap": 3.843777791859699e-07,
+        "speed": 2.1895115846572133,
+        "angular": 4.7743603578959055,
+        "standing": true,
+        "pass": true
+      },
+      {
+        "id": "left0.6",
+        "type": "blend",
+        "clip": "left0.6",
+        "mode": "bounded-pose-blend",
+        "fit": {
+          "maxPos": 0.008000000000000007,
+          "maxAngle": 0,
+          "yaw": [
+            0,
+            -0.2955202066613395,
+            0,
+            0.9553364891256061
+          ],
+          "offset": [
+            -0.8,
+            0,
+            0.7
+          ]
+        },
+        "depth": 0.00100058624033246,
+        "gap": 3.8437777920111627e-07,
+        "speed": 2.189511584657209,
+        "angular": 4.774360357896575,
+        "standing": true,
+        "pass": true
+      },
+      {
+        "id": "left0.8",
+        "type": "original",
+        "clip": "left0.8",
+        "maxDiff": 0,
+        "maxRot": 5.960464477539063e-08,
+        "depth": 0.0010074160056877945,
+        "gap": 2.952675494712851e-07,
+        "speed": 2.936386226243635,
+        "angular": 6.463520462272573,
+        "standing": true,
+        "pass": true
+      },
+      {
+        "id": "left0.8",
+        "type": "aligned",
+        "clip": "left0.8",
+        "mode": "aligned-reference",
+        "fit": {
+          "maxPos": 0,
+          "maxAngle": 0,
+          "yaw": [
+            0,
+            0.36627252908604757,
+            0,
+            0.9305076219123143
+          ],
+          "offset": [
+            1.4,
+            0,
+            -0.6
+          ]
+        },
+        "depth": 0.0010074160056878084,
+        "gap": 2.2976895291142903e-07,
+        "speed": 2.9363862262436347,
+        "angular": 6.463520462272821,
+        "standing": true,
+        "pass": true
+      },
+      {
+        "id": "left0.8",
+        "type": "blend",
+        "clip": "left0.8",
+        "mode": "bounded-pose-blend",
+        "fit": {
+          "maxPos": 0.008000000000000007,
+          "maxAngle": 0,
+          "yaw": [
+            0,
+            -0.2955202066613395,
+            0,
+            0.9553364891256061
+          ],
+          "offset": [
+            -0.8,
+            0,
+            0.7
+          ]
+        },
+        "depth": 0.0010074160056877945,
+        "gap": 2.2976895291354926e-07,
+        "speed": 2.936386226243635,
+        "angular": 6.463520462272326,
+        "standing": true,
+        "pass": true
+      },
+      {
+        "id": "left1.05",
+        "type": "original",
+        "clip": "left1.05",
+        "maxDiff": 0,
+        "maxRot": 5.960464477539063e-08,
+        "depth": 0.0009984725521442195,
+        "gap": 5.462037976530299e-06,
+        "speed": 2.825169661286948,
+        "angular": 7.8466825742176995,
+        "standing": true,
+        "pass": true
+      },
+      {
+        "id": "left1.05",
+        "type": "aligned",
+        "clip": "left1.05",
+        "mode": "aligned-reference",
+        "fit": {
+          "maxPos": 4.577566798522237e-16,
+          "maxAngle": 0,
+          "yaw": [
+            0,
+            0.3662725290860476,
+            0,
+            0.9305076219123143
+          ],
+          "offset": [
+            1.4,
+            0,
+            -0.5999999999999999
+          ]
+        },
+        "depth": 0.0009984725521442472,
+        "gap": 2.498453597946182e-07,
+        "speed": 2.8251696612869464,
+        "angular": 7.8466825742176995,
+        "standing": true,
+        "pass": true
+      },
+      {
+        "id": "left1.05",
+        "type": "blend",
+        "clip": "left1.05",
+        "mode": "bounded-pose-blend",
+        "fit": {
+          "maxPos": 0.008000000000000007,
+          "maxAngle": 0,
+          "yaw": [
+            0,
+            -0.2955202066613395,
+            0,
+            0.9553364891256061
+          ],
+          "offset": [
+            -0.8,
+            0,
+            0.7000000000000001
+          ]
+        },
+        "depth": 0.0009984725521442334,
+        "gap": 2.498453597977315e-07,
+        "speed": 2.825169661286948,
+        "angular": 7.846682574217496,
+        "standing": true,
+        "pass": true
+      },
+      {
+        "id": "right0.6",
+        "type": "original",
+        "clip": "right0.6",
+        "maxDiff": 0,
+        "maxRot": 5.960464477539063e-08,
+        "depth": 0.000997410136858029,
+        "gap": 4.357380424756143e-07,
+        "speed": 2.503814318627672,
+        "angular": 5.095760533685433,
+        "standing": true,
+        "pass": true
+      },
+      {
+        "id": "right0.6",
+        "type": "aligned",
+        "clip": "right0.6",
+        "mode": "aligned-reference",
+        "fit": {
+          "maxPos": 2.482534153247273e-16,
+          "maxAngle": 0,
+          "yaw": [
+            0,
+            0.3662725290860476,
+            0,
+            0.9305076219123143
+          ],
+          "offset": [
+            1.4,
+            0,
+            -0.6
+          ]
+        },
+        "depth": 0.000997410136858029,
+        "gap": 2.1794978631062385e-07,
+        "speed": 2.0334849442674785,
+        "angular": 5.095760533685433,
+        "standing": true,
+        "pass": true
+      },
+      {
+        "id": "right0.6",
+        "type": "blend",
+        "clip": "right0.6",
+        "mode": "bounded-pose-blend",
+        "fit": {
+          "maxPos": 0.008000000000000007,
+          "maxAngle": 0,
+          "yaw": [
+            0,
+            -0.2955202066613395,
+            0,
+            0.9553364891256061
+          ],
+          "offset": [
+            -0.8,
+            0,
+            0.7
+          ]
+        },
+        "depth": 0.0009974101368580152,
+        "gap": 2.1794978630949918e-07,
+        "speed": 2.033484944267481,
+        "angular": 5.0957605336851195,
+        "standing": true,
+        "pass": true
+      },
+      {
+        "id": "right0.8",
+        "type": "original",
+        "clip": "right0.8",
+        "maxDiff": 0,
+        "maxRot": 5.960464477539063e-08,
+        "depth": 0.0013952780814665833,
+        "gap": 3.795957603584626e-07,
+        "speed": 2.9220007408859265,
+        "angular": 6.593438305274922,
+        "standing": true,
+        "pass": true
+      },
+      {
+        "id": "right0.8",
+        "type": "aligned",
+        "clip": "right0.8",
+        "mode": "aligned-reference",
+        "fit": {
+          "maxPos": 0,
+          "maxAngle": 2.9802322387695312e-08,
+          "yaw": [
+            0,
+            0.36627252908604757,
+            0,
+            0.9305076219123143
+          ],
+          "offset": [
+            1.4,
+            0,
+            -0.6
+          ]
+        },
+        "depth": 0.0010000713299650466,
+        "gap": 2.3407943027179205e-07,
+        "speed": 2.922000740885927,
+        "angular": 6.593438305274922,
+        "standing": true,
+        "pass": true
+      },
+      {
+        "id": "right0.8",
+        "type": "blend",
+        "clip": "right0.8",
+        "mode": "bounded-pose-blend",
+        "fit": {
+          "maxPos": 0.008000000000000007,
+          "maxAngle": 4.2146848510894035e-08,
+          "yaw": [
+            0,
+            -0.2955202066613395,
+            0,
+            0.9553364891256061
+          ],
+          "offset": [
+            -0.8,
+            0,
+            0.7
+          ]
+        },
+        "depth": 0.0010000713299650604,
+        "gap": 2.340794302695285e-07,
+        "speed": 2.922000740885925,
+        "angular": 6.593438305274922,
+        "standing": true,
+        "pass": true
+      },
+      {
+        "id": "right1.05",
+        "type": "original",
+        "clip": "right1.05",
+        "maxDiff": 0,
+        "maxRot": 5.960464477539063e-08,
+        "depth": 0.0013413076707864124,
+        "gap": 5.437367866785612e-07,
+        "speed": 2.977101187131982,
+        "angular": 7.579547716122373,
+        "standing": true,
+        "pass": true
+      },
+      {
+        "id": "right1.05",
+        "type": "aligned",
+        "clip": "right1.05",
+        "mode": "aligned-reference",
+        "fit": {
+          "maxPos": 2.482534153247273e-16,
+          "maxAngle": 2.9802322387695312e-08,
+          "yaw": [
+            0,
+            0.3662725290860476,
+            0,
+            0.9305076219123143
+          ],
+          "offset": [
+            1.4,
+            0,
+            -0.6000000000000001
+          ]
+        },
+        "depth": 0.0009832206197360194,
+        "gap": 2.3640954116407022e-07,
+        "speed": 2.9771011871319852,
+        "angular": 7.579547716122373,
+        "standing": true,
+        "pass": true
+      },
+      {
+        "id": "right1.05",
+        "type": "blend",
+        "clip": "right1.05",
+        "mode": "bounded-pose-blend",
+        "fit": {
+          "maxPos": 0.008000000000000007,
+          "maxAngle": 0,
+          "yaw": [
+            0,
+            -0.2955202066613395,
+            0,
+            0.9553364891256061
+          ],
+          "offset": [
+            -0.8,
+            0,
+            0.7
+          ]
+        },
+        "depth": 0.0009832206197360471,
+        "gap": 2.364095411575764e-07,
+        "speed": 2.977101187131982,
+        "angular": 7.579547716122373,
+        "standing": true,
+        "pass": true
+      }
+    ],
+    "pass": true,
+    "scope": "Recorded physical fall inputs; yaw/translation and 8 mm vertical synthetic offset, no new live physics, no arbitrary-pose claim; no mesh audit for variants; foot support final only."
+  },
+  "nativeQA": [
+    {
+      "id": "left0.6",
+      "mode": "cached",
+      "frames": 480,
+      "depth": 5.777292422237679e-09,
+      "gap": 5.978733960281817e-16,
+      "extent": 0.8042080731515001,
+      "slip": 0.0009100877682205638,
+      "intersections": 0,
+      "recoveryIntersections": 0,
+      "pairs": {},
+      "v": 2.7438900670823174,
+      "w": 2.1314483007721585,
+      "accel": 55.66352525333252,
+      "stance": 7.353721820127501e-05,
+      "maxDiff": 3.0692195333646056e-15,
+      "maxRotationDiff": 1.7886740406278828e-15,
+      "gates": {
+        "floor": true,
+        "joint": true,
+        "framing": true,
+        "slip": true,
+        "surface": true,
+        "speed": true,
+        "angular": true,
+        "stance": true
+      },
+      "pass": true,
+      "scope": "CPU GLB native vertex audit; same 60 Hz retarget and sampled surface triangle tests as legacy. Adjacent groups excluded; no exhaustive containment or inter-frame tests; no rendered visual."
+    },
+    {
+      "id": "left0.8",
+      "mode": "cached",
+      "frames": 480,
+      "depth": 5.856452212071872e-09,
+      "gap": 6.866350197783356e-16,
+      "extent": 0.8184582614736903,
+      "slip": 0.0008283948760813162,
+      "intersections": 0,
+      "recoveryIntersections": 0,
+      "pairs": {},
+      "v": 2.6647763148116326,
+      "w": 2.6325646638469187,
+      "accel": 64.15587753681666,
+      "stance": 0.00017071857971595605,
+      "maxDiff": 3.2201252802617596e-15,
+      "maxRotationDiff": 1.431499025786612e-15,
+      "gates": {
+        "floor": true,
+        "joint": true,
+        "framing": true,
+        "slip": true,
+        "surface": true,
+        "speed": true,
+        "angular": true,
+        "stance": true
+      },
+      "pass": true,
+      "scope": "CPU GLB native vertex audit; same 60 Hz retarget and sampled surface triangle tests as legacy. Adjacent groups excluded; no exhaustive containment or inter-frame tests; no rendered visual."
+    },
+    {
+      "id": "left1.05",
+      "mode": "cached",
+      "frames": 480,
+      "depth": 5.888701970491184e-09,
+      "gap": 5.978733960281817e-16,
+      "extent": 0.8207971263107603,
+      "slip": 0.001405474742358996,
+      "intersections": 0,
+      "recoveryIntersections": 0,
+      "pairs": {},
+      "v": 2.5543217223714882,
+      "w": 2.5472992535458507,
+      "accel": 68.51789035173134,
+      "stance": 0.00013666803757417245,
+      "maxDiff": 2.1276056357529605e-15,
+      "maxRotationDiff": 1.3229834214604202e-15,
+      "gates": {
+        "floor": true,
+        "joint": true,
+        "framing": true,
+        "slip": true,
+        "surface": true,
+        "speed": true,
+        "angular": true,
+        "stance": true
+      },
+      "pass": true,
+      "scope": "CPU GLB native vertex audit; same 60 Hz retarget and sampled surface triangle tests as legacy. Adjacent groups excluded; no exhaustive containment or inter-frame tests; no rendered visual."
+    },
+    {
+      "id": "right0.6",
+      "mode": "cached",
+      "frames": 480,
+      "depth": 4.3884549327799505e-09,
+      "gap": 7.108895957933346e-16,
+      "extent": 0.8139689187785222,
+      "slip": 0.0008685401582930248,
+      "intersections": 0,
+      "recoveryIntersections": 0,
+      "pairs": {},
+      "v": 2.7672078641558504,
+      "w": 2.137709869090149,
+      "accel": 59.04859961831591,
+      "stance": 7.454044443300223e-05,
+      "maxDiff": 2.542022845965011e-15,
+      "maxRotationDiff": 1.32792373918119e-15,
+      "gates": {
+        "floor": true,
+        "joint": true,
+        "framing": true,
+        "slip": true,
+        "surface": true,
+        "speed": true,
+        "angular": true,
+        "stance": true
+      },
+      "pass": true,
+      "scope": "CPU GLB native vertex audit; same 60 Hz retarget and sampled surface triangle tests as legacy. Adjacent groups excluded; no exhaustive containment or inter-frame tests; no rendered visual."
+    },
+    {
+      "id": "right0.8",
+      "mode": "cached",
+      "frames": 480,
+      "depth": 4.43905956437618e-09,
+      "gap": 5.23691153334427e-16,
+      "extent": 0.8311070332816611,
+      "slip": 0.0006906879842865912,
+      "intersections": 0,
+      "recoveryIntersections": 0,
+      "pairs": {},
+      "v": 2.662217417908666,
+      "w": 2.580878678241267,
+      "accel": 69.16261001812262,
+      "stance": 0.00017290506876177503,
+      "maxDiff": 2.3603665272841412e-15,
+      "maxRotationDiff": 1.511086543539286e-15,
+      "gates": {
+        "floor": true,
+        "joint": true,
+        "framing": true,
+        "slip": true,
+        "surface": true,
+        "speed": true,
+        "angular": true,
+        "stance": true
+      },
+      "pass": true,
+      "scope": "CPU GLB native vertex audit; same 60 Hz retarget and sampled surface triangle tests as legacy. Adjacent groups excluded; no exhaustive containment or inter-frame tests; no rendered visual."
+    },
+    {
+      "id": "right1.05",
+      "mode": "cached",
+      "frames": 480,
+      "depth": 4.487065385916367e-09,
+      "gap": 7.021666937153402e-16,
+      "extent": 0.8431344075634299,
+      "slip": 0.0006767850405776128,
+      "intersections": 0,
+      "recoveryIntersections": 0,
+      "pairs": {},
+      "v": 2.454313663089273,
+      "w": 2.7244792738282064,
+      "accel": 74.12232910250734,
+      "stance": 0.000196363941961486,
+      "maxDiff": 2.1599473829896045e-15,
+      "maxRotationDiff": 1.3705325515145093e-15,
+      "gates": {
+        "floor": true,
+        "joint": true,
+        "framing": true,
+        "slip": true,
+        "surface": true,
+        "speed": true,
+        "angular": true,
+        "stance": true
+      },
+      "pass": true,
+      "scope": "CPU GLB native vertex audit; same 60 Hz retarget and sampled surface triangle tests as legacy. Adjacent groups excluded; no exhaustive containment or inter-frame tests; no rendered visual."
+    }
+  ],
+  "nativePass": true,
+  "nativeFrames": 2880,
+  "nativeMaxSlipM": 0.001405474742358996,
+  "browser": {
+    "pass": false,
+    "blocked": "ERR_BLOCKED_BY_ADMINISTRATOR",
+    "visualApproval": false
+  },
+  "liveSolverIntegration": false,
+  "walkingHandoff": false,
+  "productionApproved": false
+}

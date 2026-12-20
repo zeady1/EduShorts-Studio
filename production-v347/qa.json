@@ -1,0 +1,107 @@
+{
+  "pass": true,
+  "checks": 75118,
+  "samples": 838,
+  "styleCounts": {
+    "cartoon": 419,
+    "advanced-stickman": 419
+  },
+  "maxProjectedAnchorGapNDC": 7.620453747538565e-08,
+  "maxTargetAxisErrorDegrees": 2.2263692832568243e-05,
+  "wavePeakSamples": 136,
+  "handPoses": [
+    "relaxed",
+    "open",
+    "fist",
+    "point",
+    "thumbs-up",
+    "grip",
+    "handshake",
+    "flat",
+    "pinch"
+  ],
+  "scope": "2D projected anchors and authored front-facing wave only; no proof of new body physical contacts, skinning, 4 views or visual approval.",
+  "version": "3.47-hand-symmetry-candidate",
+  "art": {
+    "cartoon": {
+      "mirroredPairs": 9,
+      "atlasSize": [
+        1024,
+        1152
+      ],
+      "axisLength": 70
+    },
+    "advanced-stickman": {
+      "mirroredPairs": 9,
+      "atlasSize": [
+        1024,
+        1152
+      ],
+      "axisLength": 80
+    }
+  },
+  "baselineFilesUnchanged": 830,
+  "protectedEngineChanges": 0,
+  "paidServiceCalls": 0,
+  "renderExports": [
+    {
+      "nonfinite": 0,
+      "framingFailures": 0,
+      "visibleMin": 29,
+      "frames": 192,
+      "duration": 8,
+      "style": "cartoon"
+    },
+    {
+      "nonfinite": 0,
+      "framingFailures": 0,
+      "visibleMin": 29,
+      "frames": 192,
+      "duration": 8,
+      "style": "advanced-stickman"
+    }
+  ],
+  "limitations": [
+    "Front-facing only",
+    "Visual review still required",
+    "No new physical contact certification",
+    "Rigby2D retarget and audio remain pending",
+    "Pose switch is discrete"
+  ],
+  "renders": [
+    {
+      "file": "EduShorts-V3.47-Cartoon-Hands.mp4",
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 360,
+          "height": 640,
+          "r_frame_rate": "24/1",
+          "nb_frames": "192"
+        }
+      ],
+      "format": {
+        "duration": "8.000000"
+      }
+    },
+    {
+      "file": "EduShorts-V3.47-Stickman-Hands.mp4",
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 360,
+          "height": 640,
+          "r_frame_rate": "24/1",
+          "nb_frames": "192"
+        }
+      ],
+      "format": {
+        "duration": "8.000000"
+      }
+    }
+  ]
+}

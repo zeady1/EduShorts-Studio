@@ -1,0 +1,174 @@
+{
+  "version": "3.20-beta-diagnostic",
+  "scope": "screening only; friction 0.8; 2 completed, 4 timeout in original run; no mesh certification; inherited supplemental normal contact impulses retained; torque allocator is an experiment, not human biomechanical model",
+  "limits": {
+    "floor": 0.003,
+    "joint": 0.003,
+    "positionJump": 0.003,
+    "rotationJump": 0.01,
+    "settledSpeed": 0.025,
+    "settledAngular": 0.1,
+    "settledTime": 0.3,
+    "speed": 6,
+    "angular": 20,
+    "angleError": 0.035
+  },
+  "results": [
+    {
+      "id": "left0.8",
+      "cap": 650,
+      "unload": 0,
+      "status": "completed",
+      "pass": false,
+      "checks": {
+        "metadata": true,
+        "trace": true,
+        "floor": true,
+        "joints": true,
+        "speed": true,
+        "angular": true,
+        "angles": true,
+        "energy": true,
+        "handoff": false,
+        "noDirectTorsoAssist": true,
+        "pairedTorque": true
+      },
+      "finalHeight": 0.20494861900806427,
+      "metrics": {
+        "impulseAssistJ": 0,
+        "actualJ": 63.5477735497856,
+        "assistJ": 0,
+        "peakNm": 0,
+        "workJ": 1740.1950892075113,
+        "positiveJ": 7156.9234713770775,
+        "peakAcceleration": 956.8612086646385,
+        "depth": 0.0007176072241013992,
+        "gap": 0.000001499741344553794,
+        "speed": 4.19609083405258,
+        "angular": 11.32086538263904,
+        "angleError": 0.000019616216839786398,
+        "accelerationPeak": {
+          "t": 1.1140625,
+          "part": "handL",
+          "before": [
+            0.12983909249305725,
+            -2.0177009105682373,
+            0.4874218702316284
+          ],
+          "after": [
+            -0.17119359970092773,
+            -1.948636531829834,
+            0.09629872441291809
+          ],
+          "previousGroundGap": 0.04507710401257266,
+          "groundGap": 0.04413207493891217,
+          "assistNm": 0
+        }
+      },
+      "supportStats": {
+        "loadedSteps": 9117,
+        "peakLoad": 209.25895036950095,
+        "peakInternalNm": 650.0000000000002,
+        "maxPairResidual": 0,
+        "internalWorkJ": 6361.030438480703,
+        "peakHeight": 0.20508264005184174
+      },
+      "deltaJ": 13.800128590138854,
+      "alphaAcceleration": 3424.685400648605,
+      "accelerationReduction": 0.7205988005545217
+    },
+    {
+      "id": "left0.8",
+      "cap": 350,
+      "unload": 0.9,
+      "status": "not completed",
+      "pass": false
+    },
+    {
+      "id": "left0.8",
+      "cap": 650,
+      "unload": 0.9,
+      "status": "not completed",
+      "pass": false
+    },
+    {
+      "id": "right0.8",
+      "cap": 650,
+      "unload": 0,
+      "status": "completed",
+      "pass": false,
+      "checks": {
+        "metadata": true,
+        "trace": true,
+        "floor": true,
+        "joints": true,
+        "speed": true,
+        "angular": true,
+        "angles": true,
+        "energy": true,
+        "handoff": false,
+        "noDirectTorsoAssist": true,
+        "pairedTorque": true
+      },
+      "finalHeight": 0.2056421935558319,
+      "metrics": {
+        "impulseAssistJ": 0,
+        "actualJ": 57.62423067810326,
+        "assistJ": 0,
+        "peakNm": 0,
+        "workJ": 1760.0522660166944,
+        "positiveJ": 6780.297381791289,
+        "peakAcceleration": 1105.0868726433373,
+        "depth": 0.0007173796850723085,
+        "gap": 0.0000018843441207740548,
+        "speed": 4.18666540731065,
+        "angular": 8.737127243701481,
+        "angleError": 0.00002207138764635578,
+        "accelerationPeak": {
+          "t": 1.0385416666666667,
+          "part": "handL",
+          "before": [
+            0.02285621501505375,
+            0.26785609126091003,
+            0.1647811233997345
+          ],
+          "after": [
+            0.25229427218437195,
+            0.10914567857980728,
+            -0.3386525809764862
+          ],
+          "previousGroundGap": 0.021138478805932726,
+          "groundGap": 0.021216482718517546,
+          "assistNm": 0
+        }
+      },
+      "supportStats": {
+        "loadedSteps": 9122,
+        "peakLoad": 209.5849895334387,
+        "peakInternalNm": 650.0000000000002,
+        "maxPairResidual": 0,
+        "internalWorkJ": 6298.712545304372,
+        "peakHeight": 0.2056421935558319
+      },
+      "deltaJ": 14.459039389942149,
+      "alphaAcceleration": 3666.581924785735,
+      "accelerationReduction": 0.69860570544652
+    },
+    {
+      "id": "right0.8",
+      "cap": 350,
+      "unload": 0.9,
+      "status": "not completed",
+      "pass": false
+    },
+    {
+      "id": "right0.8",
+      "cap": 650,
+      "unload": 0.9,
+      "status": "not completed",
+      "pass": false
+    }
+  ],
+  "fullEngineeringPass": false,
+  "visualApproval": false
+}

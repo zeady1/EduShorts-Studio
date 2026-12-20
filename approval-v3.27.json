@@ -1,0 +1,18 @@
+{
+  "version": "3.27",
+  "dateRiyadh": "2026-12-14",
+  "reply": "\u0627",
+  "visualApproval": true,
+  "approvedCase": "left0.8",
+  "scope": "User approved the 14-second CPU-rendered V3.27 movement preview and transition to environment development. Production visual baseline only; not final universal physics/engineering certification.",
+  "sourceArchiveSHA256": "29acecb6ac290ed9f6b570ee9fc6533ccfad8ed446050ba0cc58ff9cc250d920",
+  "videoSHA256": "fc90478271d7c7d8ae7cac838bf312607fe0f4a4548daa5a0cba3ca3228abdfd",
+  "collisionQASHA256": "68d3e9bd48092af58c84820c8260f1e171deecfb7456593e1d6cf2ff1aa235f9",
+  "pendingTechnicalItems": [
+    "Full six-case receiver regression after V3.27 edits",
+    "Pusher foot slip",
+    "Native browser WebGL",
+    "Full containment and continuous collision",
+    "Physical shared-solver actor contact (not claimed); two low-friction calibrated fall fallbacks remain"
+  ]
+}

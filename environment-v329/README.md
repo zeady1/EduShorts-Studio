@@ -1,0 +1,10 @@
+# EduShorts V3.29 environment catalog (prototype)
+15 selectable scenes, 22 reusable multipart procedural prop types; no changes to prior motion files. Open with `start-v329.ps1`, then browse the gallery. The gallery links to the existing two-actor movement viewer, with the new environment module. The viewer has not been tested in a browser in this runtime.
+
+`environmentLayout(preset, additions)` accepts structured placements `{type,id,x,z,options:{scale,y,turn}}`. The four values of `turn` represent quarter turns. Run `auditActorBounds` on the intended action before using custom placements. The automatic clearance test currently covers only the approved left0.8 scene's 420 exported frames. It is not a general path planner or natural-language scene generator.
+
+`importPropGLB` loads a local static `/assets/*.glb` and fits it uniformly into a reserved box proxy. The proxy remains the collision descriptor; its conservative dimensions may overestimate the asset. Try `production-v329.html?env=room&proxy=cabinet&asset=/assets/v329-chair-fixture.glb` to exercise the import. The fixture is locally generated, not third-party. Kenney's Furniture Kit is a prospective CC0 source (https://kenney.nl/assets/furniture-kit), and City Kit Roads is another (https://kenney.nl/assets/city-kit-roads). Download failed in the execution environment; no external models are bundled.
+
+`attachEnvironmentColliders` creates actual fixed Rapier cuboids in a supplied independent world. The legacy character fall solver does not yet attach them. Tests exercise actual independent ball-floor collisions for every preset and a representative prop impact for the 14 furnished presets. The actor/prop collision integration, movable objects, advanced lighting, and final materials remain pending.
+
+Run `node environment-v329/test-environment.mjs` from the project root. See qa.json. CPU gallery pictures are still images of actual layout geometry and the first frame of the approved scene, not WebGL or moving-character reviews. Props remain block-style placeholders.

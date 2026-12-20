@@ -1,0 +1,45 @@
+{
+  "productionApproved": false,
+  "source": "V3.57 archive; V3.53 inherited handshake diagnostic",
+  "unit": {
+    "ik": 1200,
+    "leg": 800,
+    "stance": 735,
+    "hand": 392,
+    "prop": 17,
+    "maxDifferenceFromLegacyM": 2.220446049250313e-16
+  },
+  "fixedLengthRegressionChecks": 1603,
+  "upstreamCharAIPairTests": {
+    "passed": 5,
+    "failed": 0
+  },
+  "scenes": [
+    {
+      "style": "cartoon",
+      "frames": 120,
+      "vertexBytesEqual": true,
+      "frameMetadataEqual": true,
+      "nativeFailureFrames": 37,
+      "invalidGripSamples": 74
+    },
+    {
+      "style": "advanced-stickman",
+      "frames": 120,
+      "vertexBytesEqual": true,
+      "frameMetadataEqual": true,
+      "nativeFailureFrames": 37,
+      "invalidGripSamples": 74
+    }
+  ],
+  "limitations": [
+    "No physical grip certification",
+    "No runtime integration of gait or SVG grips",
+    "No V3.60 source or Windows test",
+    "No final video"
+  ],
+  "integrity": {
+    "inheritedFileCount": 1052,
+    "changedInheritedFiles": []
+  }
+}

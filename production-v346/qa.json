@@ -1,0 +1,121 @@
+{
+  "pass": true,
+  "checks": 57052,
+  "samples": 646,
+  "styleCounts": {
+    "cartoon": 323,
+    "advanced-stickman": 323
+  },
+  "maxProjectedAnchorGapNDC": 7.620453747538565e-08,
+  "maxTargetAxisErrorDegrees": 2.2861373707351882e-05,
+  "wavePeakSamples": 68,
+  "handPoses": [
+    "relaxed",
+    "open",
+    "fist",
+    "point",
+    "thumbs-up",
+    "grip",
+    "handshake",
+    "flat",
+    "pinch"
+  ],
+  "scope": "2D projected anchors and authored front-facing wave only; no proof of new body physical contacts, skinning, 4 views or visual approval.",
+  "version": "3.46-partial-candidate",
+  "legacyRegression": {
+    "pass": true,
+    "passed": 9,
+    "total": 9
+  },
+  "baselineFilesUnchanged": 814,
+  "protectedEngineChanges": 0,
+  "paidServiceCalls": 0,
+  "renders": [
+    {
+      "file": "EduShorts-V3.46-Cartoon-Wave.mp4",
+      "width": 540,
+      "height": 960,
+      "fps": "24/1",
+      "frames": 96,
+      "duration": 4.0,
+      "audio": false
+    },
+    {
+      "file": "EduShorts-V3.46-Cartoon-Expressions.mp4",
+      "width": 540,
+      "height": 960,
+      "fps": "24/1",
+      "frames": 144,
+      "duration": 6.0,
+      "audio": false
+    },
+    {
+      "file": "EduShorts-V3.46-Stickman-Wave.mp4",
+      "width": 540,
+      "height": 960,
+      "fps": "24/1",
+      "frames": 96,
+      "duration": 4.0,
+      "audio": false
+    },
+    {
+      "file": "EduShorts-V3.46-Stickman-Expressions.mp4",
+      "width": 540,
+      "height": 960,
+      "fps": "24/1",
+      "frames": 144,
+      "duration": 6.0,
+      "audio": false
+    }
+  ],
+  "sleep24GeometryExport": {
+    "nonfinite": 0,
+    "framingFailures": 0,
+    "visibleMin": 17,
+    "frames": 1440,
+    "duration": 60,
+    "style": "cartoon"
+  },
+  "gates": {
+    "visualDesignApproved": false,
+    "fullTurnaroundsImplemented": false,
+    "rigbyRetargetComplete": false,
+    "physicalContactApproved": false,
+    "fullSilentVideoRendered": false,
+    "audioDeferred": true
+  },
+  "renderExportQA": [
+    {
+      "nonfinite": 0,
+      "framingFailures": 0,
+      "visibleMin": 17,
+      "frames": 144,
+      "duration": 6,
+      "style": "advanced-stickman"
+    },
+    {
+      "nonfinite": 0,
+      "framingFailures": 0,
+      "visibleMin": 17,
+      "frames": 144,
+      "duration": 6,
+      "style": "cartoon"
+    },
+    {
+      "nonfinite": 0,
+      "framingFailures": 0,
+      "visibleMin": 29,
+      "frames": 96,
+      "duration": 4,
+      "style": "advanced-stickman"
+    },
+    {
+      "nonfinite": 0,
+      "framingFailures": 0,
+      "visibleMin": 29,
+      "frames": 96,
+      "duration": 4,
+      "style": "cartoon"
+    }
+  ]
+}

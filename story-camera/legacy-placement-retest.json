@@ -1,0 +1,122 @@
+{
+  "pass": true,
+  "checks": 20,
+  "cases": [
+    {
+      "preset": "studio",
+      "placed": [
+        {
+          "id": "desk",
+          "type": "table",
+          "x": -5,
+          "z": -4,
+          "turn": 0
+        },
+        {
+          "id": "seat",
+          "type": "chair",
+          "x": 4,
+          "z": -4,
+          "turn": 0
+        },
+        {
+          "id": "plant",
+          "type": "tree",
+          "x": -3,
+          "z": -4,
+          "turn": 0
+        }
+      ],
+      "clearance": 2.205767397880554
+    },
+    {
+      "preset": "room",
+      "placed": [
+        {
+          "id": "desk",
+          "type": "table",
+          "x": 0,
+          "z": -4,
+          "turn": 0
+        },
+        {
+          "id": "seat",
+          "type": "chair",
+          "x": -5,
+          "z": -3,
+          "turn": 0
+        },
+        {
+          "id": "plant",
+          "type": "tree",
+          "x": 4,
+          "z": -3,
+          "turn": 0
+        }
+      ],
+      "clearance": 1.420396702309179
+    },
+    {
+      "preset": "office",
+      "placed": [
+        {
+          "id": "desk",
+          "type": "table",
+          "x": 3,
+          "z": -4,
+          "turn": 1
+        },
+        {
+          "id": "seat",
+          "type": "chair",
+          "x": 0,
+          "z": -4,
+          "turn": 0
+        },
+        {
+          "id": "plant",
+          "type": "tree",
+          "x": -5,
+          "z": -3,
+          "turn": 0
+        }
+      ],
+      "clearance": 1.7019713260214742
+    },
+    {
+      "preset": "park",
+      "placed": [
+        {
+          "id": "desk",
+          "type": "table",
+          "x": -3,
+          "z": -4,
+          "turn": 0
+        },
+        {
+          "id": "seat",
+          "type": "chair",
+          "x": 3,
+          "z": -4,
+          "turn": 0
+        },
+        {
+          "id": "plant",
+          "type": "tree",
+          "x": 4,
+          "z": -3,
+          "turn": 0
+        }
+      ],
+      "clearance": 1.203503969674142
+    }
+  ],
+  "blocked": [
+    {
+      "id": "too-large",
+      "type": "bed",
+      "reason": "No safe slot"
+    }
+  ],
+  "scope": "Structured requested props, conservative sampled actor bounds; no live path planning"
+}

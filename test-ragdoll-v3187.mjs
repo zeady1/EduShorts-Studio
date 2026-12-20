@@ -1,0 +1,8 @@
+import assert from 'node:assert/strict';
+import {parts,joints,animatedPose,RELEASE,LIMITS,norm,rotate} from './ragdoll-spec-v318.mjs';
+import {PROFILES,DIAGNOSTICS,relativeRotation,distalTorque,distal,ranges,angleAudit,eligible,ANGLE_TOL,ENERGY_GAIN} from './ragdoll-anatomy-v3187.mjs';
+let checks=0;const check=x=>{assert.ok(x);checks++;};
+for(const profile of [...DIAGNOSTICS,...PROFILES]){check(parts.length===15&&joints.length===14&&parts.reduce((s,p)=>s+p.mass,0)===65);check(LIMITS.floor===.003&&LIMITS.joint===.003);check(eligible(profile,{originalPass:true,maxAngleError:0,energyGain:0})===!profile.diagnostic);check(!eligible(profile,{originalPass:true,maxAngleError:ANGLE_TOL+.001,energyGain:0}));check(!eligible(profile,{originalPass:true,maxAngleError:0,energyGain:ENERGY_GAIN+.001}));check(!eligible(profile,{originalPass:false,maxAngleError:0,energyGain:0}));for(const d of ['left','right'])check(angleAudit(animatedPose(RELEASE,d),profile).value<1e-9);}
+const q=(axis,a)=>axis.map(x=>x*Math.sin(a/2)).concat(Math.cos(a/2));
+for(const p of PROFILES)for(const j of joints.filter(distal)){check(ranges(j,p)[0]===j.limits);for(let k=0;k<3;k++){const axis=[0,0,0];axis[k]=1;for(let i=-100;i<=100;i++){const a=i*.012;const r=relativeRotation([0,0,0,1],q(axis,a));check(Math.abs(r[k]-a)<1e-9);const tau=distalTorque(j,{q:[0,0,0,1],w:[0,0,0]},{q:q(axis,a),w:[0,0,0]},p);check(norm(tau)<=p.cap+1e-9);check(tau[k]*a<=1e-10);const damp=distalTorque(j,{q:[0,0,0,1],w:[0,0,0]},{q:[0,0,0,1],w:axis.map(x=>x*a)},p);check(damp[k]*a<=1e-10);}}}
+console.log(JSON.stringify({pass:true,checks,scope:'Pure JS: bounded restoring torques, coordinate signs, angle audit and unchanged gates. No Rapier runtime.'}));

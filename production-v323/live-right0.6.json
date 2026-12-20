@@ -1,0 +1,31 @@
+{
+  "id": "right0.6",
+  "physicsPass": true,
+  "settledAt": 3.1,
+  "steps": 15361,
+  "clip": "right0.6",
+  "mode": "aligned-reference",
+  "fit": {
+    "maxPos": 0,
+    "maxAngle": 0,
+    "yaw": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "depth": 0.000997410136858029,
+  "gap": 4.357380424756143e-7,
+  "speed": 2.503814318627672,
+  "angular": 5.095760533685433,
+  "standing": true,
+  "handOffExact": true,
+  "pass": true,
+  "ms": 30851.191128000002
+}

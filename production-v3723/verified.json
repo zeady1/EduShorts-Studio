@@ -1,0 +1,19 @@
+{
+  "videoSHA256": "c93101c76d2db7afd2b1569b2263551e2056e4203982c5296b4d95386a5282b3",
+  "styles": {
+    "cartoon": {
+      "validated": 146,
+      "maxGapM": 1.3090465492244182e-8,
+      "maxMarkerGapM": 0.004000008178057561,
+      "framingFailures": 0,
+      "search": "full",
+      "maxRapierDeviationM": 4.732579111585422e-10,
+      "minClearanceM": 0.0013854168644344092,
+      "propCount": 17,
+      "conservativeClearanceM": 0.3055632028750832,
+      "wrists": [
+        {
+          "actor": 0,
+          "maxSpeedMps": 0.7724816521897333,
+          "maxAccelerationMps2": 6.8435258178743545,
+          "maxAccelAtFrame": 216,

@@ -1,0 +1,9 @@
+test-handshake-contact 0
+test-handshake-orientation 0
+test-partner 0
+test-push-grip 0
+test-push-physics 1
+test-push-reach 0
+test-push 0
+test-sit 0
+test-stair 0

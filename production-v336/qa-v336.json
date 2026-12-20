@@ -1,0 +1,48 @@
+{
+  "version": "3.36-rigby-three-adapter-candidate",
+  "overall": "PASS_WITH_LIMITATIONS",
+  "pass": true,
+  "checks": {
+    "baselineRegression": "PASS",
+    "rigbyThreeAdapterContract": "PASS",
+    "originalFilesUnchanged": "PASS",
+    "noPixiRendererCreatedByAdapter": "PASS",
+    "browserRigbyRuntime": "NOT_RUN_HERE",
+    "customEduShortsRigImport": "PENDING",
+    "nativeGLBToRigbyRetarget": "MOCK_CONTRACT_ONLY",
+    "offlineMP4Export": "NOT_IMPLEMENTED"
+  },
+  "baselineFiles": 739,
+  "integrityFailures": [],
+  "tests": [
+    {
+      "label": "V3.35 baseline regression",
+      "file": "production-v335/run-qa.mjs",
+      "pass": true,
+      "status": 0,
+      "error": null,
+      "stdout": "PASS 2D rig, interaction, camera and cutaway adapters\nPASS previous 2D/cutaway/story baseline\nPASS recovery regression\nPASS walk regression\nPASS environment styling regression\nPASS environment placement regression\nPASS sit-state synthetic regression\nPASS seat-support synthetic regression\nPASS bespoke body profiles and front/side/back rig\n{\n  \"pass\": true,\n  \"passed\": 9,\n  \"total\": 9,\n  \"report\": \"production-v335/regression-qa.json\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "label": "Rigby → Three adapter contract",
+      "file": "production-v336/test-rigby-three-adapter.mjs",
+      "pass": true,
+      "status": 0,
+      "error": null,
+      "stdout": "{\n  \"pass\": true,\n  \"checks\": 25,\n  \"scope\": \"adapter geometry transfer, single Three renderer path, native joint retarget contract, scaling, disposal; fake Rigby mesh data, not browser runtime certification\"\n}\n",
+      "stderr": ""
+    }
+  ],
+  "constraints": {
+    "threeRevision": 187,
+    "rigbyVersion": "0.6.2",
+    "pixiVersion": "8.22.0",
+    "cameraEngineV2": "unchanged",
+    "rapier": "unchanged",
+    "cpuRenderer": "unchanged",
+    "audio": "deferred",
+    "rigbyNila": "evaluation-only-not-shipped"
+  },
+  "generatedAt": "2026-12-14T21:25:08.242Z"
+}

@@ -1,0 +1,93 @@
+{
+  "version": "3.31-story-camera-candidate",
+  "base": "3.30-environment-integration",
+  "scope": "Additive planning adapter, existing 3D scene and camera; no engine replacement",
+  "integrity": {
+    "baseArchiveSHA256": "787837c856d9fddb95e6151f96bd824450e047c549f9816a1c2849f7fa67ddda",
+    "baseFiles": 610,
+    "unchanged": 609,
+    "modified": [
+      "character-interaction-v3.26-two-actor/native-two-actor-v330.js"
+    ],
+    "missing": [],
+    "modifiedScope": "One opt-in viewer callback directly before render; disabled by default; all existing engines unchanged."
+  },
+  "planning": {
+    "pass": true,
+    "checks": 922,
+    "plan": {
+      "pass": true,
+      "words": 20,
+      "shots": 4,
+      "duration": 14,
+      "warnings": [
+        "Draft timestamps: no narration alignment, not production-ready",
+        "Editorial verification pending"
+      ]
+    },
+    "framing": {
+      "samples": 420,
+      "maxX": 0.7850675944332219,
+      "minY": -0.2171477949049564,
+      "maxY": 0.35289370882697885,
+      "failedFrames": 0,
+      "scope": "30 fps sampled AABB from approved left0.8 baseline, not rendered frames or occlusion"
+    },
+    "capability": "3D existing motion; draft timestamps, no audio, cutaway or 2D rig; browser and user PC not tested"
+  },
+  "legacyRetests": {
+    "environmentStyle": {
+      "pass": true,
+      "checks": 350,
+      "presets": 15
+    },
+    "propPlacement": {
+      "pass": true,
+      "checks": 20
+    },
+    "recovery": {
+      "pass": true,
+      "checks": 86628,
+      "cases": 18,
+      "scope": "Existing stored recovery and narrow synthetic variants, not full physics regression"
+    }
+  },
+  "reviewVideo": {
+    "file": "EduShorts-V3.31-Story-Camera-Draft.mp4",
+    "sha256": "98d2a1dcbf30c4538199816417e6ffb6f9772c450437e8d3c40133c4f577587d",
+    "metadata": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 360,
+          "height": 640,
+          "avg_frame_rate": "15/1",
+          "nb_frames": "210"
+        }
+      ],
+      "format": {
+        "duration": "14.000000"
+      }
+    },
+    "source": "Saved V3.27 left0.8 actor mesh trace + V3.30 room geometry + V3.31 camera plan",
+    "sound": false,
+    "wordTiming": "draft, not speech-aligned",
+    "visualReview": "technical draft, not final approval"
+  },
+  "browser": {
+    "pass": false,
+    "exit": 124,
+    "error": "EGL_NOT_INITIALIZED; timed out"
+  },
+  "outstanding": [
+    "2D rig and cutaway support",
+    "Actual Saudi narration and word timestamps; real audio sync",
+    "Browser and user PC performance",
+    "Existing V3.30 remaining physics tests",
+    "Full proof-of-concept approval before longer videos"
+  ],
+  "externalDependenciesAddedToRuntime": false
+}

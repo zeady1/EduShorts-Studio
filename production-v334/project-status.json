@@ -1,0 +1,26 @@
+{
+  "version": "3.34-full-silent-batch-candidate",
+  "visual_direction": "2D characters inside 3D world (2.5D)",
+  "audio": "deferred",
+  "existing_engines_rebuilt": false,
+  "existing_engine_files_modified": false,
+  "implemented": [
+    "illustrated 2D rig with facial expressions",
+    "per-limb depth and 3D world occlusion approximation",
+    "silent CPU render and one-word caption treatment",
+    "camera/story planning wrapper",
+    "15 environment presets and existing placement integration",
+    "3D balance cutaway",
+    "prop hand attachment and kinematic sync adapter",
+    "seat anchor and sit/pickup state adapters",
+    "one-command silent export"
+  ],
+  "not_certified": [
+    "native WebGL playback",
+    "exact 2D/3D contact and full containment for all actions",
+    "complete rendered sit/grasp/carry scenes",
+    "arbitrary free-text-to-scene generation",
+    "user Windows PC performance",
+    "real narration timing and all audio work"
+  ]
+}

@@ -1,0 +1,530 @@
+{
+  "version": "3.53-handshake-stance-layering-candidate",
+  "source": "3.52-contact-retarget-candidate",
+  "productionApproved": false,
+  "runtime": "Linux CPU, bounded native search, no paid services",
+  "defaultRegression": {
+    "pass": true,
+    "checks": 6592,
+    "maxSoleErrorM": 5.768720795495952e-08,
+    "scope": "Real GLB animated poses: default V349 output exact, bounded stance/swing fitting, native transforms unchanged, excessive correction rejected. No production contact certification."
+  },
+  "fixedLengthIK": {
+    "pass": true,
+    "checks": 1603,
+    "maxLengthErrorM": 1.6653345369377348e-16
+  },
+  "handshake": [
+    {
+      "style": "cartoon",
+      "layerBefore": {
+        "style": "cartoon",
+        "contactFrames": 37,
+        "overlapSamples": 6082,
+        "ambiguousSamples": 6082,
+        "mixedOrderFrames": 0,
+        "actor0FrontSamples": 0,
+        "actor1FrontSamples": 0,
+        "scope": "Opacity sample ray/plane order, ambiguity threshold 0.2 mm, no volume or grip certification."
+      },
+      "layerAfter": {
+        "style": "cartoon",
+        "contactFrames": 37,
+        "overlapSamples": 5994,
+        "ambiguousSamples": 0,
+        "mixedOrderFrames": 0,
+        "actor0FrontSamples": 5994,
+        "actor1FrontSamples": 0,
+        "scope": "Opacity sample ray/plane order, ambiguity threshold 0.2 mm, no volume or grip certification."
+      },
+      "nativePlanAudit": {
+        "pass": false,
+        "complete": true,
+        "samples": 81,
+        "failedFrames": 25,
+        "contactFrames": 25,
+        "contactFailed": 25,
+        "maxEndpointError": 3.1308481557532944e-07,
+        "maxIntersections": 0,
+        "maxBallDepth": 0,
+        "maxFootDrift": 5.551115123125783e-17,
+        "maxContactGap": 0.1,
+        "score": 2605.855744282696
+      },
+      "nativeFailureFrames": 37,
+      "armProportionPass": true,
+      "retarget": {
+        "layoutShiftM": 0.11303055333632495,
+        "contactFrames": 37,
+        "maxContactMarkerGapM": 0.004000001760709026,
+        "unreachableFrames": 0,
+        "maxSegmentRatio": 1.0000000916846312,
+        "maxSeamM": 5.1332595759779985e-08,
+        "scope": "Illustrated segment retarget with 4 mm layer depth separation; not native skin contact. Original native failures retained."
+      },
+      "neutralStance": {
+        "pass": true,
+        "style": "cartoon",
+        "frames": 120,
+        "legFrameChecks": 480,
+        "maxJointSeamBeforeM": 0.41375405761728845,
+        "maxJointSeamAfterM": 4.978494696149525e-08,
+        "maxLengthErrorM": 2.5829094807416908e-08,
+        "maxSoleHeightErrorM": 4.586389010241554e-08,
+        "maxPlantedAnkleDriftM": 2.521999769211561e-08,
+        "staticLegs": [
+          {
+            "actor": 0,
+            "artSide": "L",
+            "hip": [
+              0.1694921551295697,
+              0.7435220422081799,
+              -0.6334015375647813
+            ],
+            "ankle": [
+              0.042668513517961595,
+              0.24632383362560456,
+              -0.6497558836068258
+            ],
+            "knee": [
+              0.11332212264006976,
+              0.497813965252756,
+              -0.6151986898239268
+            ],
+            "thighLengthM": 0.25270313669774797,
+            "shinLengthM": 0.26350221712534133,
+            "shoeShiftM": 0.12787376863959452
+          },
+          {
+            "actor": 0,
+            "artSide": "R",
+            "hip": [
+              0.3515284067934375,
+              0.8001865996778248,
+              -0.6238832694248415
+            ],
+            "ankle": [
+              0.4593024689360703,
+              0.22906535365062827,
+              -0.6449967285887284
+            ],
+            "knee": [
+              0.4007080766020103,
+              0.5185931276999527,
+              -0.6039442023858682
+            ],
+            "thighLengthM": 0.28655032677946396,
+            "shinLengthM": 0.29823639058067825,
+            "shoeShiftM": 0.10982270543284389
+          },
+          {
+            "actor": 1,
+            "artSide": "L",
+            "hip": [
+              -0.19336311663680983,
+              0.7681049237528345,
+              0.6029798889582136
+            ],
+            "ankle": [
+              -0.05460401381303463,
+              0.22634512879493007,
+              0.6345450433578305
+            ],
+            "knee": [
+              -0.11524938141875664,
+              0.503960434205596,
+              0.5908487538492441
+            ],
+            "thighLengthM": 0.27571947959279086,
+            "shinLengthM": 0.2875021463000034,
+            "shoeShiftM": 0.14230406736538018
+          },
+          {
+            "actor": 1,
+            "artSide": "R",
+            "hip": [
+              -0.3910688237060597,
+              0.7185725659213854,
+              0.6263172358028911
+            ],
+            "ankle": [
+              -0.4790726645068757,
+              0.2436375498989962,
+              0.6462137150011696
+            ],
+            "knee": [
+              -0.4117311760418623,
+              0.4812848160955317,
+              0.6251305423188598
+            ],
+            "thighLengthM": 0.23818861698849259,
+            "shinLengthM": 0.24790239887851553,
+            "shoeShiftM": 0.090224973705637
+          }
+        ],
+        "scope": "Only stationary handshake illustration. Per-leg length calibrated to the static pose, not general equal anatomical leg lengths; no native force or collision proof. Non-leg meshes unchanged."
+      },
+      "support": {
+        "supportSamples": 480,
+        "maxSoleHeightErrorM": 4.586389010241554e-08,
+        "minSoleFootprintFraction": 1.0,
+        "failedSupportSamples": 0,
+        "seatedSamples": 0,
+        "failedSeatSamples": 0,
+        "supportPass": true,
+        "seatPass": null,
+        "scope": "Sampled alpha>=128 planar sole points within 15mm of lowest shoe point; footprint >=25% and height <=4mm. Seat: sampled thigh/torso within seat footprint, -3 to +15mm gap. Conservative diagnostic; not force support or volume collisions."
+      },
+      "video": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 360,
+            "height": 640,
+            "r_frame_rate": "12/1",
+            "nb_frames": "120"
+          }
+        ],
+        "format": {
+          "duration": "10.000000"
+        }
+      }
+    },
+    {
+      "style": "advanced-stickman",
+      "layerBefore": {
+        "style": "advanced-stickman",
+        "contactFrames": 37,
+        "overlapSamples": 8877,
+        "ambiguousSamples": 8877,
+        "mixedOrderFrames": 0,
+        "actor0FrontSamples": 0,
+        "actor1FrontSamples": 0,
+        "scope": "Opacity sample ray/plane order, ambiguity threshold 0.2 mm, no volume or grip certification."
+      },
+      "layerAfter": {
+        "style": "advanced-stickman",
+        "contactFrames": 37,
+        "overlapSamples": 8744,
+        "ambiguousSamples": 0,
+        "mixedOrderFrames": 0,
+        "actor0FrontSamples": 8744,
+        "actor1FrontSamples": 0,
+        "scope": "Opacity sample ray/plane order, ambiguity threshold 0.2 mm, no volume or grip certification."
+      },
+      "nativePlanAudit": {
+        "pass": false,
+        "complete": true,
+        "samples": 81,
+        "failedFrames": 25,
+        "contactFrames": 25,
+        "contactFailed": 25,
+        "maxEndpointError": 3.1308481557532944e-07,
+        "maxIntersections": 0,
+        "maxBallDepth": 0,
+        "maxFootDrift": 5.551115123125783e-17,
+        "maxContactGap": 0.1,
+        "score": 2605.855744282696
+      },
+      "nativeFailureFrames": 37,
+      "armProportionPass": true,
+      "retarget": {
+        "layoutShiftM": 0.2982751685742012,
+        "contactFrames": 37,
+        "maxContactMarkerGapM": 0.004000002360068771,
+        "unreachableFrames": 0,
+        "maxSegmentRatio": 1.0000001162366514,
+        "maxSeamM": 4.969127911778825e-08,
+        "scope": "Illustrated segment retarget with 4 mm layer depth separation; not native skin contact. Original native failures retained."
+      },
+      "neutralStance": {
+        "pass": true,
+        "style": "advanced-stickman",
+        "frames": 120,
+        "legFrameChecks": 480,
+        "maxJointSeamBeforeM": 0.4137540639719755,
+        "maxJointSeamAfterM": 4.7317869772407606e-08,
+        "maxLengthErrorM": 3.1116994869684333e-08,
+        "maxSoleHeightErrorM": 4.251019136702894e-08,
+        "maxPlantedAnkleDriftM": 1.838401500152612e-08,
+        "staticLegs": [
+          {
+            "actor": 0,
+            "artSide": "L",
+            "hip": [
+              0.13440068231601465,
+              0.7465865056765707,
+              -0.47707795205869175
+            ],
+            "ankle": [
+              0.00301989779271003,
+              0.2912415289107004,
+              -0.48163840227374966
+            ],
+            "knee": [
+              0.07463092256264003,
+              0.5187630391075344,
+              -0.4551055460221472
+            ],
+            "thighLengthM": 0.23655600336398933,
+            "shinLengthM": 0.2399961852440904,
+            "shoeShiftM": 0.1314599111825465
+          },
+          {
+            "actor": 0,
+            "artSide": "R",
+            "hip": [
+              0.2972497141253336,
+              0.8007332761525283,
+              -0.42034459370339244
+            ],
+            "ankle": [
+              0.41006022453158175,
+              0.2708359885887772,
+              -0.4532716986017076
+            ],
+            "knee": [
+              0.3491368663615588,
+              0.5343757872846994,
+              -0.40865157814510145
+            ],
+            "thighLengthM": 0.2716161170770381,
+            "shinLengthM": 0.27414564781692624,
+            "shoeShiftM": 0.1175176816275018
+          },
+          {
+            "actor": 1,
+            "artSide": "L",
+            "hip": [
+              -0.15939559770846054,
+              0.7711173425536406,
+              0.4455586650497035
+            ],
+            "ankle": [
+              -0.01551737060192443,
+              0.26762469622239565,
+              0.465878754186905
+            ],
+            "knee": [
+              -0.07953000364050092,
+              0.5225672115490209,
+              0.42947077780382653
+            ],
+            "thighLengthM": 0.2615616578443366,
+            "shinLengthM": 0.2653654914526544,
+            "shoeShiftM": 0.14530605719605708
+          },
+          {
+            "actor": 1,
+            "artSide": "R",
+            "hip": [
+              -0.33679975450901056,
+              0.7191132912566831,
+              0.42212648462176544
+            ],
+            "ankle": [
+              -0.4298352605400776,
+              0.288070619203686,
+              0.45416264882829177
+            ],
+            "knee": [
+              -0.36243412707150047,
+              0.49945127784073157,
+              0.4287824029908973
+            ],
+            "thighLengthM": 0.2212528473126589,
+            "shinLengthM": 0.2233133505132345,
+            "shoeShiftM": 0.09839675400908421
+          }
+        ],
+        "scope": "Only stationary handshake illustration. Per-leg length calibrated to the static pose, not general equal anatomical leg lengths; no native force or collision proof. Non-leg meshes unchanged."
+      },
+      "support": {
+        "supportSamples": 480,
+        "maxSoleHeightErrorM": 4.251019136702894e-08,
+        "minSoleFootprintFraction": 1.0,
+        "failedSupportSamples": 0,
+        "seatedSamples": 0,
+        "failedSeatSamples": 0,
+        "supportPass": true,
+        "seatPass": null,
+        "scope": "Sampled alpha>=128 planar sole points within 15mm of lowest shoe point; footprint >=25% and height <=4mm. Seat: sampled thigh/torso within seat footprint, -3 to +15mm gap. Conservative diagnostic; not force support or volume collisions."
+      },
+      "video": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 360,
+            "height": 640,
+            "r_frame_rate": "12/1",
+            "nb_frames": "120"
+          }
+        ],
+        "format": {
+          "duration": "10.000000"
+        }
+      }
+    }
+  ],
+  "inheritedSceneRetests": [
+    {
+      "scene": "sit-cartoon",
+      "fit": {
+        "style": "cartoon",
+        "candidateCount": 73,
+        "widthScale": 1.15,
+        "backOffsetM": -0.04,
+        "seatHeightBeforeM": 0.45283499683273143,
+        "seatHeightAfterM": 0.3866066925525665,
+        "collisionFramesBefore": 108,
+        "collisionFramesAfter": 0,
+        "seatFailuresBefore": 32,
+        "seatFailuresAfter": 0,
+        "seatSamples": 32,
+        "maxCollisionDepthAfterM": 0.0,
+        "minSeatGapM": 0.0020000000000000018,
+        "maxSeatGapM": 0.013268111202451915,
+        "scope": "Static rendered chair sizing; original native geometry/QA unchanged. No force or continuous collision validation. Sampled opaque planar geometry only."
+      },
+      "support": {
+        "supportSamples": 216,
+        "maxSoleHeightErrorM": 6.548044356735616e-08,
+        "minSoleFootprintFraction": 0.9090909090909091,
+        "failedSupportSamples": 0,
+        "seatedSamples": 32,
+        "failedSeatSamples": 0,
+        "supportPass": true,
+        "seatPass": true,
+        "scope": "Sampled alpha>=128 planar sole points within 15mm of lowest shoe point; footprint >=25% and height <=4mm. Seat: sampled thigh/torso within seat footprint, -3 to +15mm gap. Conservative diagnostic; not force support or volume collisions."
+      },
+      "nativePlanAudit": {
+        "pass": false,
+        "finite": true,
+        "coverage": true,
+        "physical": 31,
+        "seatedFrames": 24,
+        "missingSeatFrames": 2,
+        "maxJointSpeed": 0.3352367196363745,
+        "maxFloorDepth": 0.021003516753946627,
+        "maxFootDrift": 8.311521180966169e-09,
+        "maxAnkleError": 5.5226924137575515e-06,
+        "maxKneeFlex": 1.7032206846985776,
+        "maxRootError": 3.510833468576701e-16,
+        "maxBalanceOffset": 0.07605516282696956,
+        "maxSeatGap": 0.0020195700917665094,
+        "maxSeatPenetration": 0.006507106479980207,
+        "chairCollisionFrames": 2,
+        "crossingFrames": 29
+      },
+      "newFix": false
+    },
+    {
+      "scene": "sit-stickman",
+      "fit": {
+        "style": "advanced-stickman",
+        "candidateCount": 61,
+        "widthScale": 1.15,
+        "backOffsetM": 0,
+        "seatHeightBeforeM": 0.45283499683273143,
+        "seatHeightAfterM": 0.4847448994632211,
+        "collisionFramesBefore": 108,
+        "collisionFramesAfter": 0,
+        "seatFailuresBefore": 32,
+        "seatFailuresAfter": 0,
+        "seatSamples": 32,
+        "maxCollisionDepthAfterM": 0.0,
+        "minSeatGapM": 0.0019999999999999463,
+        "maxSeatGapM": 0.006254108203331443,
+        "scope": "Static rendered chair sizing; original native geometry/QA unchanged. No force or continuous collision validation. Sampled opaque planar geometry only."
+      },
+      "support": {
+        "supportSamples": 216,
+        "maxSoleHeightErrorM": 6.63689876945206e-08,
+        "minSoleFootprintFraction": 0.6363636363636364,
+        "failedSupportSamples": 0,
+        "seatedSamples": 32,
+        "failedSeatSamples": 0,
+        "supportPass": true,
+        "seatPass": true,
+        "scope": "Sampled alpha>=128 planar sole points within 15mm of lowest shoe point; footprint >=25% and height <=4mm. Seat: sampled thigh/torso within seat footprint, -3 to +15mm gap. Conservative diagnostic; not force support or volume collisions."
+      },
+      "nativePlanAudit": {
+        "pass": false,
+        "finite": true,
+        "coverage": true,
+        "physical": 31,
+        "seatedFrames": 24,
+        "missingSeatFrames": 2,
+        "maxJointSpeed": 0.3352367196363745,
+        "maxFloorDepth": 0.021003516753946627,
+        "maxFootDrift": 8.311521180966169e-09,
+        "maxAnkleError": 5.5226924137575515e-06,
+        "maxKneeFlex": 1.7032206846985776,
+        "maxRootError": 3.510833468576701e-16,
+        "maxBalanceOffset": 0.07605516282696956,
+        "maxSeatGap": 0.0020195700917665094,
+        "maxSeatPenetration": 0.006507106479980207,
+        "chairCollisionFrames": 2,
+        "crossingFrames": 29
+      },
+      "newFix": false
+    },
+    {
+      "scene": "stairs-down-stickman",
+      "fit": {
+        "style": "advanced-stickman",
+        "mode": "down",
+        "offsetM": 0.06,
+        "collisionFramesBefore": 95,
+        "collisionFramesAfter": 0,
+        "maxCollisionDepthBeforeM": 0.043310888538583114,
+        "maxCollisionDepthAfterM": 0.0,
+        "failedSoleFootprintBefore": 0,
+        "failedSoleFootprintAfter": 0,
+        "minSoleFootprintAfter": 1.0,
+        "scope": "Fixed rendered shoe offset and continuous shin-end adaptation; native solver and collision results unchanged; no force or continuous collision proof."
+      },
+      "support": {
+        "supportSamples": 222,
+        "maxSoleHeightErrorM": 6.763676835275234e-08,
+        "minSoleFootprintFraction": 1.0,
+        "failedSupportSamples": 0,
+        "seatedSamples": 0,
+        "failedSeatSamples": 0,
+        "supportPass": true,
+        "seatPass": null,
+        "scope": "Sampled alpha>=128 planar sole points within 15mm of lowest shoe point; footprint >=25% and height <=4mm. Seat: sampled thigh/torso within seat footprint, -3 to +15mm gap. Conservative diagnostic; not force support or volume collisions."
+      },
+      "nativePlanAudit": {
+        "pass": false,
+        "coverage": true,
+        "physical": 30,
+        "maxJointSpeed": 1.5825137070275908,
+        "maxStanceDrift": 8.31152103386425e-09,
+        "maxStanceGap": 7.25105198107201e-10,
+        "maxAnkleError": 6.384476647781478e-06,
+        "maxKneeFlex": 2.001163071420924,
+        "maxFloorDepth": 4.2774450648153106e-10,
+        "maxBalanceOffset": 0.2650504948949687,
+        "maxRootCorrection": 0.13983704602673153,
+        "unreachableFrames": 0,
+        "handClearanceFrames": 0,
+        "stairHitFrames": 30,
+        "crossingFrames": 0
+      },
+      "newFix": false
+    }
+  ],
+  "limits": [
+    "The native contact solver continues to fail bounded audits; illustrated hand layer separation is not interlocking grip or force contact.",
+    "The standing leg calibration is static, per leg and not shared anatomical lengths. No walking or stairs use this new correction.",
+    "Chair and stair results reproduce V3.52 presentation-only corrections. Stair shin length is not guaranteed.",
+    "No full native search, continuous collision certification, Windows benchmark or user visual approval."
+  ]
+}

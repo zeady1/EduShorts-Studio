@@ -1,0 +1,456 @@
+{
+  "version": "V3.55 balance and seat candidate",
+  "productionApproved": false,
+  "scenarios": [
+    {
+      "kind": "handshake",
+      "mode": "handshake",
+      "style": "cartoon",
+      "frames": 120,
+      "lengthChecks": 1920,
+      "maxLengthErrorM": 6.417522152579735e-08,
+      "maxSeamM": 1.0709752287716674e-07,
+      "collisionFrames": [],
+      "floorFrames": [],
+      "framingFrames": [],
+      "maxIllustratedGripMarkerGapM": 0.004000015027435278,
+      "nativeFailureFrames": 37,
+      "nativePlanPass": false,
+      "presentationPass": true,
+      "balance": {
+        "style": "cartoon",
+        "frames": 120,
+        "checks": 960,
+        "maxLengthErrorM": 6.14233170437295e-08,
+        "maxSeamM": 9.080153650796e-08,
+        "handsAndFeetUnchanged": true,
+        "actors": [
+          {
+            "actor": 0,
+            "beforeKneeBendDeg": [
+              56.3002560003842,
+              18.950052614309435
+            ],
+            "afterKneeBendDeg": [
+              56.3002560003842,
+              18.950052614309435
+            ],
+            "pelvisLevelFraction": 0,
+            "liftM": 0,
+            "rejected": "would worsen knee bend"
+          },
+          {
+            "actor": 1,
+            "beforeKneeBendDeg": [
+              35.48223214594365,
+              66.21664806093003
+            ],
+            "afterKneeBendDeg": [
+              15.985609667494161,
+              36.208308092894306
+            ],
+            "pelvisLevelFraction": 1.0,
+            "liftM": 0.051000000000000004
+          }
+        ],
+        "scope": "Static presentation-only stance; native physics unchanged; no force or grip proof."
+      },
+      "seatCorrection": null,
+      "support": {
+        "supportSamples": 480,
+        "maxSoleHeightErrorM": 4.586389010241554e-08,
+        "minSoleFootprintFraction": 1.0,
+        "failedSupportSamples": 0,
+        "seatedSamples": 0,
+        "failedSeatSamples": 0,
+        "supportPass": true,
+        "seatPass": null,
+        "scope": "Sampled alpha>=128 planar sole points within 15mm of lowest shoe point; footprint >=25% and height <=4mm. Seat: sampled thigh/torso within seat footprint, -3 to +15mm gap. Conservative diagnostic; not force support or volume collisions."
+      }
+    },
+    {
+      "kind": "handshake",
+      "mode": "handshake",
+      "style": "advanced-stickman",
+      "frames": 120,
+      "lengthChecks": 1920,
+      "maxLengthErrorM": 7.297242107795476e-08,
+      "maxSeamM": 9.447611090553817e-08,
+      "collisionFrames": [],
+      "floorFrames": [],
+      "framingFrames": [],
+      "maxIllustratedGripMarkerGapM": 0.004000014193509293,
+      "nativeFailureFrames": 37,
+      "nativePlanPass": false,
+      "presentationPass": true,
+      "balance": {
+        "style": "advanced-stickman",
+        "frames": 120,
+        "checks": 960,
+        "maxLengthErrorM": 7.297242107795476e-08,
+        "maxSeamM": 9.447611090553817e-08,
+        "handsAndFeetUnchanged": true,
+        "actors": [
+          {
+            "actor": 0,
+            "beforeKneeBendDeg": [
+              56.1903785303559,
+              18.761983223977236
+            ],
+            "afterKneeBendDeg": [
+              56.1903785303559,
+              18.761983223977236
+            ],
+            "pelvisLevelFraction": 0,
+            "liftM": 0,
+            "rejected": "would worsen knee bend"
+          },
+          {
+            "actor": 1,
+            "beforeKneeBendDeg": [
+              33.92271155002432,
+              66.34575728386194
+            ],
+            "afterKneeBendDeg": [
+              17.289835807501206,
+              37.753313944481505
+            ],
+            "pelvisLevelFraction": 1.0,
+            "liftM": 0.049
+          }
+        ],
+        "scope": "Static presentation-only stance; native physics unchanged; no force or grip proof."
+      },
+      "seatCorrection": null,
+      "support": {
+        "supportSamples": 480,
+        "maxSoleHeightErrorM": 4.251019136702894e-08,
+        "minSoleFootprintFraction": 1.0,
+        "failedSupportSamples": 0,
+        "seatedSamples": 0,
+        "failedSeatSamples": 0,
+        "supportPass": true,
+        "seatPass": null,
+        "scope": "Sampled alpha>=128 planar sole points within 15mm of lowest shoe point; footprint >=25% and height <=4mm. Seat: sampled thigh/torso within seat footprint, -3 to +15mm gap. Conservative diagnostic; not force support or volume collisions."
+      }
+    },
+    {
+      "kind": "sit",
+      "mode": "standard",
+      "style": "cartoon",
+      "frames": 108,
+      "lengthChecks": 864,
+      "maxLengthErrorM": 8.399618928178754e-08,
+      "maxSeamM": 8.128809457660635e-08,
+      "collisionFrames": [],
+      "floorFrames": [],
+      "framingFrames": [],
+      "maxIllustratedGripMarkerGapM": null,
+      "nativeFailureFrames": 42,
+      "nativePlanPass": false,
+      "presentationPass": true,
+      "balance": null,
+      "seatCorrection": null,
+      "support": {
+        "supportSamples": 216,
+        "maxSoleHeightErrorM": 6.548044356735616e-08,
+        "minSoleFootprintFraction": 0.5833333333333334,
+        "failedSupportSamples": 0,
+        "seatedSamples": 32,
+        "failedSeatSamples": 0,
+        "supportPass": true,
+        "seatPass": true,
+        "scope": "Sampled alpha>=128 planar sole points within 15mm of lowest shoe point; footprint >=25% and height <=4mm. Seat: sampled thigh/torso within seat footprint, -3 to +15mm gap. Conservative diagnostic; not force support or volume collisions."
+      }
+    },
+    {
+      "kind": "sit",
+      "mode": "standard",
+      "style": "advanced-stickman",
+      "frames": 108,
+      "lengthChecks": 864,
+      "maxLengthErrorM": 9.396712413733965e-08,
+      "maxSeamM": 9.384239937624852e-08,
+      "collisionFrames": [],
+      "floorFrames": [],
+      "framingFrames": [],
+      "maxIllustratedGripMarkerGapM": null,
+      "nativeFailureFrames": 42,
+      "nativePlanPass": false,
+      "presentationPass": true,
+      "balance": null,
+      "seatCorrection": null,
+      "support": {
+        "supportSamples": 216,
+        "maxSoleHeightErrorM": 6.63689876945206e-08,
+        "minSoleFootprintFraction": 0.6363636363636364,
+        "failedSupportSamples": 0,
+        "seatedSamples": 32,
+        "failedSeatSamples": 0,
+        "supportPass": true,
+        "seatPass": true,
+        "scope": "Sampled alpha>=128 planar sole points within 15mm of lowest shoe point; footprint >=25% and height <=4mm. Seat: sampled thigh/torso within seat footprint, -3 to +15mm gap. Conservative diagnostic; not force support or volume collisions."
+      }
+    },
+    {
+      "kind": "sit",
+      "mode": "low",
+      "style": "cartoon",
+      "frames": 108,
+      "lengthChecks": 864,
+      "maxLengthErrorM": 8.137914264683133e-08,
+      "maxSeamM": 7.839323922231462e-08,
+      "collisionFrames": [],
+      "floorFrames": [],
+      "framingFrames": [],
+      "maxIllustratedGripMarkerGapM": null,
+      "nativeFailureFrames": 44,
+      "nativePlanPass": false,
+      "presentationPass": true,
+      "balance": null,
+      "seatCorrection": {
+        "style": "cartoon",
+        "frames": 108,
+        "failedBefore": [
+          69,
+          71
+        ],
+        "failedAfter": [],
+        "collisionFramesAfter": 0,
+        "adjustedFrames": [
+          68,
+          69,
+          70,
+          71,
+          72
+        ],
+        "maxRootCorrectionM": 0.002,
+        "maxFrameDeltaM": 0.0014814814814814814,
+        "maxLengthErrorM": 8.137914264683133e-08,
+        "maxSeamM": 7.839323922231462e-08,
+        "scope": "Sampled illustrated seat support, not native physics; static chair unchanged."
+      },
+      "support": {
+        "supportSamples": 216,
+        "maxSoleHeightErrorM": 6.391324969268197e-08,
+        "minSoleFootprintFraction": 1.0,
+        "failedSupportSamples": 0,
+        "seatedSamples": 32,
+        "failedSeatSamples": 0,
+        "supportPass": true,
+        "seatPass": true,
+        "scope": "Sampled alpha>=128 planar sole points within 15mm of lowest shoe point; footprint >=25% and height <=4mm. Seat: sampled thigh/torso within seat footprint, -3 to +15mm gap. Conservative diagnostic; not force support or volume collisions."
+      }
+    },
+    {
+      "kind": "sit",
+      "mode": "low",
+      "style": "advanced-stickman",
+      "frames": 108,
+      "lengthChecks": 864,
+      "maxLengthErrorM": 7.599780993405858e-08,
+      "maxSeamM": 6.732134094483827e-08,
+      "collisionFrames": [],
+      "floorFrames": [],
+      "framingFrames": [],
+      "maxIllustratedGripMarkerGapM": null,
+      "nativeFailureFrames": 44,
+      "nativePlanPass": false,
+      "presentationPass": true,
+      "balance": null,
+      "seatCorrection": null,
+      "support": {
+        "supportSamples": 216,
+        "maxSoleHeightErrorM": 6.71767674820245e-08,
+        "minSoleFootprintFraction": 0.6363636363636364,
+        "failedSupportSamples": 0,
+        "seatedSamples": 32,
+        "failedSeatSamples": 0,
+        "supportPass": true,
+        "seatPass": true,
+        "scope": "Sampled alpha>=128 planar sole points within 15mm of lowest shoe point; footprint >=25% and height <=4mm. Seat: sampled thigh/torso within seat footprint, -3 to +15mm gap. Conservative diagnostic; not force support or volume collisions."
+      }
+    },
+    {
+      "kind": "stairs",
+      "mode": "up",
+      "style": "cartoon",
+      "frames": 156,
+      "lengthChecks": 1248,
+      "maxLengthErrorM": 1.1150551654237617e-07,
+      "maxSeamM": 1.488740011723209e-07,
+      "collisionFrames": [],
+      "floorFrames": [],
+      "framingFrames": [],
+      "maxIllustratedGripMarkerGapM": null,
+      "nativeFailureFrames": 12,
+      "nativePlanPass": false,
+      "presentationPass": true,
+      "balance": null,
+      "seatCorrection": null,
+      "support": {
+        "supportSamples": 222,
+        "maxSoleHeightErrorM": 8.897347891778651e-08,
+        "minSoleFootprintFraction": 1.0,
+        "failedSupportSamples": 0,
+        "seatedSamples": 0,
+        "failedSeatSamples": 0,
+        "supportPass": true,
+        "seatPass": null,
+        "scope": "Sampled alpha>=128 planar sole points within 15mm of lowest shoe point; footprint >=25% and height <=4mm. Seat: sampled thigh/torso within seat footprint, -3 to +15mm gap. Conservative diagnostic; not force support or volume collisions."
+      }
+    },
+    {
+      "kind": "stairs",
+      "mode": "up",
+      "style": "advanced-stickman",
+      "frames": 156,
+      "lengthChecks": 1248,
+      "maxLengthErrorM": 9.98162693610638e-08,
+      "maxSeamM": 1.3078305306115498e-07,
+      "collisionFrames": [],
+      "floorFrames": [],
+      "framingFrames": [],
+      "maxIllustratedGripMarkerGapM": null,
+      "nativeFailureFrames": 12,
+      "nativePlanPass": false,
+      "presentationPass": true,
+      "balance": null,
+      "seatCorrection": null,
+      "support": {
+        "supportSamples": 222,
+        "maxSoleHeightErrorM": 6.589635009879302e-08,
+        "minSoleFootprintFraction": 0.8181818181818182,
+        "failedSupportSamples": 0,
+        "seatedSamples": 0,
+        "failedSeatSamples": 0,
+        "supportPass": true,
+        "seatPass": null,
+        "scope": "Sampled alpha>=128 planar sole points within 15mm of lowest shoe point; footprint >=25% and height <=4mm. Seat: sampled thigh/torso within seat footprint, -3 to +15mm gap. Conservative diagnostic; not force support or volume collisions."
+      }
+    },
+    {
+      "kind": "stairs",
+      "mode": "down",
+      "style": "cartoon",
+      "frames": 156,
+      "lengthChecks": 1248,
+      "maxLengthErrorM": 8.907565368643233e-08,
+      "maxSeamM": 1.253954940028245e-07,
+      "collisionFrames": [],
+      "floorFrames": [],
+      "framingFrames": [],
+      "maxIllustratedGripMarkerGapM": null,
+      "nativeFailureFrames": 36,
+      "nativePlanPass": false,
+      "presentationPass": true,
+      "balance": null,
+      "seatCorrection": null,
+      "support": {
+        "supportSamples": 222,
+        "maxSoleHeightErrorM": 7.434324789112878e-08,
+        "minSoleFootprintFraction": 1.0,
+        "failedSupportSamples": 0,
+        "seatedSamples": 0,
+        "failedSeatSamples": 0,
+        "supportPass": true,
+        "seatPass": null,
+        "scope": "Sampled alpha>=128 planar sole points within 15mm of lowest shoe point; footprint >=25% and height <=4mm. Seat: sampled thigh/torso within seat footprint, -3 to +15mm gap. Conservative diagnostic; not force support or volume collisions."
+      }
+    },
+    {
+      "kind": "stairs",
+      "mode": "down",
+      "style": "advanced-stickman",
+      "frames": 156,
+      "lengthChecks": 1248,
+      "maxLengthErrorM": 1.1429116547612139e-07,
+      "maxSeamM": 1.4393940188561376e-07,
+      "collisionFrames": [],
+      "floorFrames": [],
+      "framingFrames": [],
+      "maxIllustratedGripMarkerGapM": null,
+      "nativeFailureFrames": 36,
+      "nativePlanPass": false,
+      "presentationPass": true,
+      "balance": null,
+      "seatCorrection": null,
+      "support": {
+        "supportSamples": 222,
+        "maxSoleHeightErrorM": 6.763676835275234e-08,
+        "minSoleFootprintFraction": 1.0,
+        "failedSupportSamples": 0,
+        "seatedSamples": 0,
+        "failedSeatSamples": 0,
+        "supportPass": true,
+        "seatPass": null,
+        "scope": "Sampled alpha>=128 planar sole points within 15mm of lowest shoe point; footprint >=25% and height <=4mm. Seat: sampled thigh/torso within seat footprint, -3 to +15mm gap. Conservative diagnostic; not force support or volume collisions."
+      }
+    }
+  ],
+  "totals": {
+    "frames": 1296,
+    "lengthChecks": 12288,
+    "maxLengthErrorM": 1.1429116547612139e-07,
+    "maxSeamM": 1.488740011723209e-07,
+    "collisionFrames": 0,
+    "floorFrames": 0,
+    "framingFrames": 0,
+    "supportSamples": 2712,
+    "failedSupportSamples": 0,
+    "seatSamples": 128,
+    "failedSeatSamples": 0,
+    "inheritedNativeFailedFrames": 342
+  },
+  "limits": [
+    "Native legacy solver untouched; native failure counts inherited, not new full search.",
+    "Planar sampled opaque artwork, not force balance or continuous collisions. Grip artwork unchanged. One actor per style retained prior stance to avoid worsening.",
+    "Windows performance and visual production approval outstanding."
+  ],
+  "fullNativeSearchAttempt": {
+    "timeoutSecondsPerScene": 18,
+    "concurrent": true,
+    "results": [
+      {
+        "scenario": "handshake-handshake",
+        "exitCode": 124,
+        "completed": false
+      },
+      {
+        "scenario": "sit-standard",
+        "exitCode": 124,
+        "completed": false
+      },
+      {
+        "scenario": "sit-low",
+        "exitCode": 124,
+        "completed": false
+      },
+      {
+        "scenario": "stairs-up",
+        "exitCode": 124,
+        "completed": false
+      },
+      {
+        "scenario": "stairs-down",
+        "exitCode": 124,
+        "completed": false
+      }
+    ],
+    "scope": "Timed out; no full-search QA conclusions."
+  },
+  "render": {
+    "durationSec": 54,
+    "width": 720,
+    "height": 640,
+    "fps": 12,
+    "frames": 648,
+    "changedClipsRerendered": 3,
+    "unchangedClipsReused": 7
+  },
+  "integrity": {
+    "priorZipEntries": 976,
+    "changedPriorFiles": 0,
+    "appendOnly": true
+  }
+}

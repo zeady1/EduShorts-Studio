@@ -1,0 +1,17 @@
+// Handshake-only search; independently calibrate each of the existing digit axes.
+// No changes to orientation, collision, contact or endpoint gates.
+export function fixSource(src,kind){
+ if(kind!=='handshake')throw Error('handshake only');
+ const rep=(a,b)=>{if(!src.includes(a))throw Error('anchor '+a);src=src.replace(a,b)};
+ rep("const joints=a=>solution.slice(0,12).map((x,i)=>x*a*(mode==='handshake'?(Array.isArray(curl)?curl[Math.floor(i/3)]:curl):1));","const joints=a=>solution.slice(0,12).map((x,i)=>a*(mode==='handshake'&&Array.isArray(curl)&&curl.length===12?curl[i]:x*(mode==='handshake'?(Array.isArray(curl)?curl[Math.floor(i/3)]:curl):1)));");
+ rep('digits:[groups.slice(0,4).filter(d=>d<=.012).length,other.slice(0,4).filter(d=>d<=.012).length]','digits:[groups.slice(0,4).filter(d=>d<=.012).length,other.slice(0,4).filter(d=>d<=.012).length],digitDistances:[groups.slice(0,4).map(d=>Math.min(d,.10)),other.slice(0,4).map(d=>Math.min(d,.10))]');
+ rep('rank:contactRank(s),staticResult:','rank:contactRank(s)+10000*Math.max(0,(s.details.palm??.1)-.012)+4000*(s.details.digitDistances||[]).reduce((sum,a)=>sum+[...a].sort((x,y)=>x-y).slice(0,2).reduce((x,y)=>x+Math.max(0,y-.012),0),0),staticResult:');
+ const a=src.indexOf('const first=plans.map'),b=src.indexOf("if(!chosen)throw Error('No handshake candidate')",a);if(a<0||b<0)throw Error('search anchors');
+ return src.slice(0,a)+`const old=JSON.parse(fs.readFileSync(new URL('../production-v356/results/handshake-handshake-grip.json',import.meta.url),'utf8')).plan.staticBest;const trial=JSON.parse(fs.readFileSync(new URL('./results/handshake-handshake.json',import.meta.url),'utf8')).plan.staticBest;
+const expand=p=>{const {rank,staticResult,...a}=p;for(const key of ['curlA','curlB'])a[key]=rightFit.slice(0,12).map((v,i)=>v*a[key][Math.floor(i/3)]);return a;};const seeds=[expand(old),expand(trial)];let staticScreen=seeds.map(staticAssess).sort(compareContact);let count=seeds.length;
+function evaluate(p){count++;const a=staticAssess(p);if(a.rank<staticScreen[0].rank){staticScreen.unshift(a);staticScreen.sort(compareContact);staticScreen=staticScreen.slice(0,8);}return a;}
+for(let iter=0;iter<3;iter++){const {rank,staticResult,...p}=staticScreen[0];const scale=[1,.5,.25][iter];for(const key of ['gap','zOffset','yOffset','rollA','rollB','spacing','offset'])for(const sign of [-1,1])evaluate({...p,[key]:p[key]+sign*scale*(key.startsWith('roll')?.22:.085)});for(const key of ['curlA','curlB'])for(const digit of [0,1,2,3]){const {rank,staticResult,...cur}=staticScreen[0];for(const axis of [0,1,2])for(const sign of [-1,1]){const c=[...cur[key]],i=digit*3+axis;c[i]=Math.max(axis===2?-.65:-1.35,Math.min(axis===2?.65:1.45,c[i]+sign*scale*(axis===2?.20:.45)));evaluate({...cur,[key]:c});}}console.log('static calibration',iter,count,staticScreen[0].rank,JSON.stringify(staticScreen[0].staticResult));}
+const refinements=[];const pathPlans=staticScreen.slice(0,2).flatMap(({rank,staticResult,...p})=>[.65,1.1].map(clearance=>({...p,clearance})));function assess(p,times){const L=layout(p);return {...p,audit:partnerAudit(times.map(t=>sample(t,p,L)),mode)};}
+const times=rate=>Array.from({length:DURATION*rate+1},(_,i)=>i/rate);const coarse=pathPlans.map(p=>assess(p,times(5))).sort(comparePartner);let chosen=null,checked=0;for(const p of coarse.slice(0,2)){const {audit,...plan}=p;const f=assess(plan,times(60));checked++;if(!chosen||comparePartner(f,chosen)<0)chosen=f;if(f.audit.pass)break;}
+`+src.slice(b);
+}

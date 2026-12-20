@@ -1,0 +1,5888 @@
+{
+  "qa": {
+    "kind": "stairs",
+    "mode": "down",
+    "style": "cartoon",
+    "frames": 156,
+    "duration": 13,
+    "nativePlanPass": false,
+    "nativePlanAudit": {
+      "pass": false,
+      "coverage": true,
+      "physical": 168,
+      "maxJointSpeed": 1.6710596615734634,
+      "maxStanceDrift": 8.311521365841547e-09,
+      "maxStanceGap": 7.25105198107201e-10,
+      "maxAnkleError": 6.539835809120888e-06,
+      "maxKneeFlex": 2.1254929187903118,
+      "maxFloorDepth": 4.277445897482579e-10,
+      "maxBalanceOffset": 0.2650504948949687,
+      "maxRootCorrection": 0.14397104787651682,
+      "unreachableFrames": 0,
+      "handClearanceFrames": 0,
+      "stairHitFrames": 168,
+      "crossingFrames": 0
+    },
+    "nativeFailureFrames": 33,
+    "framingFailures": 0,
+    "maxHandAnchorErrorM": 4.9154013875999845e-08,
+    "plantedSamples": 222,
+    "maxStanceErrorBeforeM": 0.21784584540054142,
+    "maxStanceErrorAfterM": 5.6606124787528245e-08,
+    "rejectedStanceCorrections": 0,
+    "maxStanceCorrectionM": 0.21784584540054142,
+    "artFurnitureHitFrames": 0,
+    "maxArtFurnitureDepthM": 0,
+    "artGripSamples": 0,
+    "invalidGripSamples": 0,
+    "maxArtToNativePalmMarkerM": 0,
+    "maxArtPairMarkerGapM": 0,
+    "scope": "Native legacy kinematic pose solver and sampled native geometry; full original candidate search at legacy fine rate (60 Hz). 2D alpha-sampled planar presentation against furniture boxes; not force simulation, volume or continuous contact proof.",
+    "pass": false,
+    "nativeSearch": "full",
+    "productionApproved": false
+  },
+  "results": [
+    {
+      "t": 0,
+      "tag": "ready",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.21778340384784106,
+              "after": 5.131839736494115e-08,
+              "correction": 0.21778340384784106,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.2038528524684146,
+              "after": -2.1883820477963667e-08,
+              "correction": 0.2038528524684146,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 4.509808996692018e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 0.08333333333333333,
+      "tag": "ready",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.21778340384784106,
+              "after": 5.131839736494115e-08,
+              "correction": 0.21778340384784106,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.2038528524684146,
+              "after": -2.1883820477963667e-08,
+              "correction": 0.2038528524684146,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 4.509808996692018e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 0.16666666666666666,
+      "tag": "ready",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.21778340384784106,
+              "after": 5.131839736494115e-08,
+              "correction": 0.21778340384784106,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.2038528524684146,
+              "after": -2.1883820477963667e-08,
+              "correction": 0.2038528524684146,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 4.509808996692018e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 0.25,
+      "tag": "ready",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.21778340384784106,
+              "after": 5.131839736494115e-08,
+              "correction": 0.21778340384784106,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.2038528524684146,
+              "after": -2.1883820477963667e-08,
+              "correction": 0.2038528524684146,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 4.509808996692018e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 0.3333333333333333,
+      "tag": "ready",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.21778340384784106,
+              "after": 5.131839736494115e-08,
+              "correction": 0.21778340384784106,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.2038528524684146,
+              "after": -2.1883820477963667e-08,
+              "correction": 0.2038528524684146,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 4.509808996692018e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 0.4166666666666667,
+      "tag": "ready",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.21778340384784106,
+              "after": 5.131839736494115e-08,
+              "correction": 0.21778340384784106,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.2038528524684146,
+              "after": -2.1883820477963667e-08,
+              "correction": 0.2038528524684146,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 4.509808996692018e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 0.5,
+      "tag": "ready",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.21778340384784106,
+              "after": 5.131839736494115e-08,
+              "correction": 0.21778340384784106,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.2038528524684146,
+              "after": -2.1883820477963667e-08,
+              "correction": 0.2038528524684146,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 4.509808996692018e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 0.5833333333333334,
+      "tag": "ready",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.21778340384784106,
+              "after": 5.131839736494115e-08,
+              "correction": 0.21778340384784106,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.2038528524684146,
+              "after": -2.1883820477963667e-08,
+              "correction": 0.2038528524684146,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 4.509808996692018e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 0.6666666666666666,
+      "tag": "ready",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.21778340384784106,
+              "after": 5.131839736494115e-08,
+              "correction": 0.21778340384784106,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.2038528524684146,
+              "after": -2.1883820477963667e-08,
+              "correction": 0.2038528524684146,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 4.509808996692018e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 0.75,
+      "tag": "ready",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.21778340384784106,
+              "after": 5.131839736494115e-08,
+              "correction": 0.21778340384784106,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.2038528524684146,
+              "after": -2.1883820477963667e-08,
+              "correction": 0.2038528524684146,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 4.509808996692018e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 0.8333333333333334,
+      "tag": "ready",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.21778340384784106,
+              "after": 5.131839736494115e-08,
+              "correction": 0.21778340384784106,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.2038528524684146,
+              "after": -2.1883820477963667e-08,
+              "correction": 0.2038528524684146,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 4.509808996692018e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 0.9166666666666666,
+      "tag": "ready",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.21778340384784106,
+              "after": 5.131839736494115e-08,
+              "correction": 0.21778340384784106,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.2038528524684146,
+              "after": -2.1883820477963667e-08,
+              "correction": 0.2038528524684146,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 4.509808996692018e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 1,
+      "tag": "down-1-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.21778340384784106,
+              "after": 5.131839736494115e-08,
+              "correction": 0.21778340384784106,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.2038528524684146,
+              "after": -2.1883820477963667e-08,
+              "correction": 0.2038528524684146,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 4.509808996692018e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 1.0833333333333333,
+      "tag": "down-1-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.21784584540054142,
+              "after": 2.1901049529482464e-08,
+              "correction": 0.21784584540054142,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.20430021987602315,
+              "after": -6.888450365671872e-10,
+              "correction": 0.20430021987602315,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 3.332822355003444e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5827770901467969
+    },
+    {
+      "t": 1.1666666666666667,
+      "tag": "down-1-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.4872185082397597,
+              "before": -0.21786752938875614,
+              "after": -4.8973529565010665e-08,
+              "correction": 0.21786752938875614,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.20527592022408014,
+              "after": -3.834429268545492e-08,
+              "correction": 0.20527592022408014,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 2.3157743535643587e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5465696783572407
+    },
+    {
+      "t": 1.25,
+      "tag": "down-1-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.5134625645900734,
+              "before": -0.21765024114562154,
+              "after": -5.7267955932971404e-08,
+              "correction": 0.21765024114562154,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.20632672532915858,
+              "after": 2.3104071933399695e-08,
+              "correction": 0.20632672532915858,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 2.3558190054110264e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.522207008295379
+    },
+    {
+      "t": 1.3333333333333333,
+      "tag": "down-1-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.5469897746225962,
+              "before": -0.21717508532761826,
+              "after": 4.269624875874456e-09,
+              "correction": 0.21717508532761826,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.20712736391579006,
+              "after": 1.3095645123861743e-09,
+              "correction": 0.20712736391579006,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 2.4260298743120344e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5211570749235872
+    },
+    {
+      "t": 1.4166666666666667,
+      "tag": "down-1-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.5750226757369614,
+              "before": -0.21671106866914353,
+              "after": -2.8422152853480043e-08,
+              "correction": 0.21671106866914353,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.20744327582274363,
+              "after": 1.3967185574781382e-08,
+              "correction": 0.20744327582274363,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 2.962359065711802e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5220320690655319
+    },
+    {
+      "t": 1.5,
+      "tag": "down-1-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.585,
+              "before": -0.21660658706503666,
+              "after": 2.842627533361508e-08,
+              "correction": 0.21660658706503666,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.20746135818405592,
+              "after": 3.779968388295529e-08,
+              "correction": 0.20746135818405592,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.3695451003457834e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.522122604211288
+    },
+    {
+      "t": 1.5833333333333333,
+      "tag": "down-1-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.585,
+              "before": -0.21567033660744162,
+              "after": -2.67078963389622e-08,
+              "correction": 0.21567033660744162,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.2074465538245635,
+              "after": -4.1459126687293235e-09,
+              "correction": 0.2074465538245635,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.3695451003457834e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.522122604211288
+    },
+    {
+      "t": 1.6666666666666667,
+      "tag": "down-1-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.585,
+              "before": -0.21363393437079248,
+              "after": 5.628039589922196e-09,
+              "correction": 0.21363393437079248,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.20743399131515255,
+              "after": 3.1913084952428505e-09,
+              "correction": 0.20743399131515255,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.3695450940428396e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.522122604211288
+    },
+    {
+      "t": 1.75,
+      "tag": "down-1-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.585,
+              "before": -0.21101477848738076,
+              "after": 1.7829013598813503e-08,
+              "correction": 0.21101477848738076,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.20742494393232902,
+              "after": -3.252418223631537e-09,
+              "correction": 0.20742494393232902,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.369545168864679e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5221226042112878
+    },
+    {
+      "t": 1.8333333333333333,
+      "tag": "down-1-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.585,
+              "before": -0.20833020823440412,
+              "after": 1.2953163208706542e-08,
+              "correction": 0.20833020823440412,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.20742022749366834,
+              "after": 4.849785184557476e-09,
+              "correction": 0.20742022749366834,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.3695450897271921e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.522122604211288
+    },
+    {
+      "t": 1.9166666666666667,
+      "tag": "down-1-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.585,
+              "before": -0.20609690937508474,
+              "after": -1.1623402240701353e-08,
+              "correction": 0.20609690937508474,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.20742022749366834,
+              "after": 4.849785184557476e-09,
+              "correction": 0.20742022749366834,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.3695450897271921e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.522122604211288
+    },
+    {
+      "t": 2,
+      "tag": "down-1-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.585,
+              "before": -0.20484334800790788,
+              "after": -8.57250159747025e-09,
+              "correction": 0.20484334800790788,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.20743691056024743,
+              "after": -1.8130112355851935e-08,
+              "correction": 0.20743691056024743,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 1.3695451703789513e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.522122604211288
+    },
+    {
+      "t": 2.0833333333333335,
+      "tag": "down-1-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.5683123446709497,
+              "before": -0.20508078415530911,
+              "after": 1.1413902711865376e-08,
+              "correction": 0.20508078415530911,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.20772873718504759,
+              "after": 5.346047732279757e-08,
+              "correction": 0.20772873718504759,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.3695451739374626e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5221226042112876
+    },
+    {
+      "t": 2.1666666666666665,
+      "tag": "down-1-lead",
+      "nativeFailures": [
+        "stair intersection step-0"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.49037911800122036,
+              "before": -0.20582626511245644,
+              "after": -2.161750861651157e-08,
+              "correction": 0.20582626511245644,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.20814725775062837,
+              "after": -4.593406943698142e-08,
+              "correction": 0.20814725775062837,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 3.2313885733047856e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5222143968549479
+    },
+    {
+      "t": 2.25,
+      "tag": "down-1-lead",
+      "nativeFailures": [
+        "stair intersection step-0"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.39317201081169756,
+              "before": -0.20677081038189377,
+              "after": -4.97014787659289e-08,
+              "correction": 0.20677081038189377,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.20868495178490049,
+              "after": -5.1692894076360574e-08,
+              "correction": 0.20868495178490049,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 1.3344688623276095e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5222453906691701
+    },
+    {
+      "t": 2.3333333333333335,
+      "tag": "down-1-lead",
+      "nativeFailures": [
+        "excessive pelvis reach correction",
+        "stair intersection step-0"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.32675305042651975,
+              "before": -0.20783887591670286,
+              "after": 1.378594460810234e-08,
+              "correction": 0.20783887591670286,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.20947946061898187,
+              "after": 1.6767161603592484e-08,
+              "correction": 0.20947946061898187,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 2.2249251149623106e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5222089748688981
+    },
+    {
+      "t": 2.4166666666666665,
+      "tag": "down-1-lead",
+      "nativeFailures": [
+        "stair intersection step-0"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20883725302208755,
+              "after": -5.79681919132824e-09,
+              "correction": 0.20883725302208755,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.21043785031177115,
+              "after": 2.4872487458527104e-08,
+              "correction": 0.21043785031177115,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 758
+          },
+          "grip": null,
+          "handAnchor": 1.1533972195812073e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5232893215387133
+    },
+    {
+      "t": 2.5,
+      "tag": "down-1-lead",
+      "nativeFailures": [
+        "stair intersection step-0"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20940948790858965,
+              "after": -2.8034529087062054e-08,
+              "correction": 0.20940948790858965,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.21092191926426174,
+              "after": 4.106299872352892e-08,
+              "correction": 0.21092191926426174,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 758
+          },
+          "grip": null,
+          "handAnchor": 2.0062843548166764e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5324151220165896
+    },
+    {
+      "t": 2.5833333333333335,
+      "tag": "down-1-lead",
+      "nativeFailures": [
+        "stair intersection step-0"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20964074978100877,
+              "after": 9.662993627479466e-09,
+              "correction": 0.20964074978100877,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.21102915327310484,
+              "after": 8.628262715415502e-09,
+              "correction": 0.21102915327310484,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 9.638393904922978e-09
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5551549932698312
+    },
+    {
+      "t": 2.6666666666666665,
+      "tag": "down-1-lead",
+      "nativeFailures": [
+        "stair intersection step-0"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20966493675193815,
+              "after": -3.102651052744321e-08,
+              "correction": 0.20966493675193815,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.21094337254872997,
+              "after": -4.04390924080289e-08,
+              "correction": 0.21094337254872997,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 1521
+          },
+          "grip": null,
+          "handAnchor": 3.065547986969142e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5818878558016317
+    },
+    {
+      "t": 2.75,
+      "tag": "down-1-follow",
+      "nativeFailures": [
+        "stair intersection step-0"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20958614078072663,
+              "after": 5.086659204955879e-08,
+              "correction": 0.20958614078072663,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.21081723146835912,
+              "after": -5.141797865260145e-08,
+              "correction": 0.21081723146835912,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 2.1098386494002382e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5928054766848309
+    },
+    {
+      "t": 2.8333333333333335,
+      "tag": "down-1-follow",
+      "nativeFailures": [
+        "stair intersection step-0"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20928665868035623,
+              "after": 2.747489341592413e-08,
+              "correction": 0.20928665868035623,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.48,
+              "before": -0.21044849241770375,
+              "after": 5.1083123842055045e-09,
+              "correction": 0.21044849241770375,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 3.7149783603739785e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6081929667006564
+    },
+    {
+      "t": 2.9166666666666665,
+      "tag": "down-1-follow",
+      "nativeFailures": [
+        "stair intersection step-0"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20867198333734943,
+              "after": -3.8982762573525065e-09,
+              "correction": 0.20867198333734943,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.48721850823975965,
+              "before": -0.20965641172235078,
+              "after": -1.7759302084474626e-08,
+              "correction": 0.20965641172235078,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 758
+          },
+          "grip": null,
+          "handAnchor": 4.453644414099706e-09
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.639842606665243
+    },
+    {
+      "t": 3,
+      "tag": "down-1-follow",
+      "nativeFailures": [
+        "stair intersection step-0"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20816429934696806,
+              "after": 5.018969567727183e-08,
+              "correction": 0.20816429934696806,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.5134625645900733,
+              "before": -0.20890321094057102,
+              "after": 8.034708343096497e-09,
+              "correction": 0.20890321094057102,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 2.866756061557147e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6677776461132221
+    },
+    {
+      "t": 3.0833333333333335,
+      "tag": "down-1-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.2081588642750795,
+              "after": 5.284814530437387e-08,
+              "correction": 0.2081588642750795,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.5469897746225963,
+              "before": -0.20871509067652083,
+              "after": -1.3307438817555806e-08,
+              "correction": 0.20871509067652083,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.0957814554129619e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980841
+    },
+    {
+      "t": 3.1666666666666665,
+      "tag": "down-1-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.2084082124679218,
+              "after": -5.8368643252038055e-09,
+              "correction": 0.2084082124679218,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.5750226757369613,
+              "before": -0.2088477637580325,
+              "after": -1.425847817593251e-08,
+              "correction": 0.2088477637580325,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 758
+          },
+          "grip": null,
+          "handAnchor": 1.0957815353877916e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980851
+    },
+    {
+      "t": 3.25,
+      "tag": "down-1-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20869643749155503,
+              "after": 4.607701203918069e-08,
+              "correction": 0.20869643749155503,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.585,
+              "before": -0.20908387355751262,
+              "after": 4.0627987640817764e-09,
+              "correction": 0.20908387355751262,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.0957814719293627e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980841
+    },
+    {
+      "t": 3.3333333333333335,
+      "tag": "down-1-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.2090177206237639,
+              "after": 2.795151721191047e-09,
+              "correction": 0.2090177206237639,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.585,
+              "before": -0.2084954750806795,
+              "after": 1.15429052982563e-08,
+              "correction": 0.2084954750806795,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.0957815201749699e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.676931701698085
+    },
+    {
+      "t": 3.4166666666666665,
+      "tag": "down-1-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20936618938097074,
+              "after": 5.0143347751774314e-08,
+              "correction": 0.20936618938097074,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.585,
+              "before": -0.20684361657570366,
+              "after": -3.9471748092267944e-09,
+              "correction": 0.20684361657570366,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.0957815366913732e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.676931701698085
+    },
+    {
+      "t": 3.5,
+      "tag": "down-1-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20973613598357,
+              "after": -6.197983570821464e-09,
+              "correction": 0.20973613598357,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.585,
+              "before": -0.20463329138429875,
+              "after": -5.2930158034314445e-09,
+              "correction": 0.20463329138429875,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 758
+          },
+          "grip": null,
+          "handAnchor": 1.0957814388965612e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980841
+    },
+    {
+      "t": 3.5833333333333335,
+      "tag": "down-1-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.2101207358964322,
+              "after": 6.410458941452646e-09,
+              "correction": 0.2101207358964322,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.585,
+              "before": -0.2023688718738625,
+              "after": 5.957461857164503e-09,
+              "correction": 0.2023688718738625,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.0957815271295892e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980848
+    },
+    {
+      "t": 3.6666666666666665,
+      "tag": "down-1-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.21051363425047392,
+              "after": 5.105963746254716e-08,
+              "correction": 0.21051363425047392,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.585,
+              "before": -0.20055475188037764,
+              "after": 1.2060806797720147e-09,
+              "correction": 0.20055475188037764,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.0957814951569434e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980851
+    },
+    {
+      "t": 3.75,
+      "tag": "down-1-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.21090749737666992,
+              "after": -1.9186159161410643e-08,
+              "correction": 0.21090749737666992,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.585,
+              "before": -0.19969440543688688,
+              "after": -2.187134284792336e-08,
+              "correction": 0.19969440543688688,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 758
+          },
+          "grip": null,
+          "handAnchor": 1.0957814306383609e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980841
+    },
+    {
+      "t": 3.8333333333333335,
+      "tag": "down-1-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.21129497541246894,
+              "after": 1.3369906959326272e-08,
+              "correction": 0.21129497541246894,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.5683123446709498,
+              "before": -0.2000329455420603,
+              "after": -3.1393379007482736e-09,
+              "correction": 0.2000329455420603,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.0957814799441248e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980847
+    },
+    {
+      "t": 3.9166666666666665,
+      "tag": "down-1-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.21166786897439693,
+              "after": 2.467992821220122e-08,
+              "correction": 0.21166786897439693,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.4903791180012206,
+              "before": -0.20073614253114203,
+              "after": -6.869555813082684e-09,
+              "correction": 0.20073614253114203,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.095781502949648e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980847
+    },
+    {
+      "t": 4,
+      "tag": "down-1-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.21201814267927577,
+              "after": -4.021989019609151e-08,
+              "correction": 0.21201814267927577,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.3931720108116978,
+              "before": -0.20149765995558672,
+              "after": 3.6520719171040383e-08,
+              "correction": 0.20149765995558672,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 758
+          },
+          "grip": null,
+          "handAnchor": 1.0957815596968967e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.676931701698085
+    },
+    {
+      "t": 4.083333333333333,
+      "tag": "down-1-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.2123374398116709,
+              "after": -3.150954225317193e-08,
+              "correction": 0.2123374398116709,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.32675305042652,
+              "before": -0.202098431663435,
+              "after": -2.798763831801665e-08,
+              "correction": 0.202098431663435,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 758
+          },
+          "grip": null,
+          "handAnchor": 1.0957815336187084e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980851
+    },
+    {
+      "t": 4.166666666666667,
+      "tag": "down-1-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.2127127727734724,
+              "after": -4.179872103993176e-08,
+              "correction": 0.2127127727734724,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20251791779466322,
+              "after": -1.0558813823280389e-08,
+              "correction": 0.20251791779466322,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 1521
+          },
+          "grip": null,
+          "handAnchor": 1.5919494784463494e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6728631309411125
+    },
+    {
+      "t": 4.25,
+      "tag": "down-1-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.21339953755165775,
+              "after": -3.180091989740674e-08,
+              "correction": 0.21339953755165775,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20327398184609274,
+              "after": -3.902091594287782e-09,
+              "correction": 0.20327398184609274,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 1521
+          },
+          "grip": null,
+          "handAnchor": 4.099038592136483e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6540184233361901
+    },
+    {
+      "t": 4.333333333333333,
+      "tag": "down-1-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.21419719005440202,
+              "after": 2.9419603753133572e-08,
+              "correction": 0.21419719005440202,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20416592541900241,
+              "after": 5.0120902206352014e-08,
+              "correction": 0.20416592541900241,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 3.6900208302729006e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6278010472034061
+    },
+    {
+      "t": 4.416666666666667,
+      "tag": "down-1-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.2148595297174279,
+              "after": -3.606957954538359e-08,
+              "correction": 0.2148595297174279,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.2049122469882192,
+              "after": 2.3256253312009534e-08,
+              "correction": 0.2049122469882192,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 758
+          },
+          "grip": null,
+          "handAnchor": 2.1135559582802505e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6035473021468062
+    },
+    {
+      "t": 4.5,
+      "tag": "down-2-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.21513608533832573,
+              "after": -2.1227234747733803e-08,
+              "correction": 0.21513608533832573,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.2052253067013261,
+              "after": -8.493978020940318e-09,
+              "correction": 0.2052253067013261,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 1521
+          },
+          "grip": null,
+          "handAnchor": 2.109838620440104e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5928054766848311
+    },
+    {
+      "t": 4.583333333333333,
+      "tag": "down-2-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.21547633208726374,
+              "after": 4.1237968928520274e-08,
+              "correction": 0.21547633208726374,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20561767922143992,
+              "after": -3.864948838749882e-08,
+              "correction": 0.20561767922143992,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 1.3003612241383835e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5770548201154477
+    },
+    {
+      "t": 4.666666666666667,
+      "tag": "down-2-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.3272185082397598,
+              "before": -0.21617643660249664,
+              "after": -4.69655303536598e-09,
+              "correction": 0.21617643660249664,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20646160027620758,
+              "after": -6.747128578066253e-09,
+              "correction": 0.20646160027620758,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 3.501355960393721e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5422149937454657
+    },
+    {
+      "t": 4.75,
+      "tag": "down-2-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.3534625645900734,
+              "before": -0.2167468728278008,
+              "after": -3.515849789081926e-08,
+              "correction": 0.2167468728278008,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20725103023732022,
+              "after": -4.510186751849332e-08,
+              "correction": 0.20725103023732022,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 1.843891514819957e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5245826101832362
+    },
+    {
+      "t": 4.833333333333333,
+      "tag": "down-2-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.38698977462259615,
+              "before": -0.21681153541952985,
+              "after": 5.063626795642762e-09,
+              "correction": 0.21681153541952985,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20749291912294465,
+              "after": -1.265376597947565e-08,
+              "correction": 0.20749291912294465,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 1.3695450793544475e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.522122604211288
+    },
+    {
+      "t": 4.916666666666667,
+      "tag": "down-2-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.4150226757369615,
+              "before": -0.21667682775377006,
+              "after": -1.1123900911513829e-08,
+              "correction": 0.21667682775377006,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20747739472035598,
+              "after": 5.6606124787528245e-08,
+              "correction": 0.20747739472035598,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.369545089973039e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.522122604211288
+    },
+    {
+      "t": 5,
+      "tag": "down-2-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.425,
+              "before": -0.21660658706503672,
+              "after": 2.8426275389126232e-08,
+              "correction": 0.21660658706503672,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20746135818405587,
+              "after": 3.7799683938466444e-08,
+              "correction": 0.20746135818405587,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.369545089973039e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.522122604211288
+    },
+    {
+      "t": 5.083333333333333,
+      "tag": "down-2-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.425,
+              "before": -0.21567033660744178,
+              "after": -2.6707896505495654e-08,
+              "correction": 0.21567033660744178,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20744655382456367,
+              "after": -4.145912835262777e-09,
+              "correction": 0.20744655382456367,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 1.3695450836700946e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.522122604211288
+    },
+    {
+      "t": 5.166666666666667,
+      "tag": "down-2-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.425,
+              "before": -0.2136339343707923,
+              "after": 5.628039700944498e-09,
+              "correction": 0.2136339343707923,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20743399131515255,
+              "after": 3.1913085507540018e-09,
+              "correction": 0.20743399131515255,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.3695450793544475e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.522122604211288
+    },
+    {
+      "t": 5.25,
+      "tag": "down-2-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.425,
+              "before": -0.2110147784873811,
+              "after": 1.7829013265746596e-08,
+              "correction": 0.2110147784873811,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20742494393232946,
+              "after": -3.2524186122095955e-09,
+              "correction": 0.20742494393232946,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.3695450730515031e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.522122604211288
+    },
+    {
+      "t": 5.333333333333333,
+      "tag": "down-2-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.425,
+              "before": -0.208330208234404,
+              "after": 1.2953163319728844e-08,
+              "correction": 0.208330208234404,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20742022749366834,
+              "after": 4.849785240068627e-09,
+              "correction": 0.20742022749366834,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.369545089973039e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.522122604211288
+    },
+    {
+      "t": 5.416666666666667,
+      "tag": "down-2-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.425,
+              "before": -0.20609690937508474,
+              "after": -1.1623402185190201e-08,
+              "correction": 0.20609690937508474,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20742022749366834,
+              "after": 4.849785240068627e-09,
+              "correction": 0.20742022749366834,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.369545089973039e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.522122604211288
+    },
+    {
+      "t": 5.5,
+      "tag": "down-2-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.425,
+              "before": -0.20484334800790832,
+              "after": -8.57250204155946e-09,
+              "correction": 0.20484334800790832,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20743691056024782,
+              "after": -1.8130112744429994e-08,
+              "correction": 0.20743691056024782,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 1.3695450823829956e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5221226042112882
+    },
+    {
+      "t": 5.583333333333333,
+      "tag": "down-2-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.40831234467094984,
+              "before": -0.20508078415530961,
+              "after": 1.1413902156753863e-08,
+              "correction": 0.20508078415530961,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20772873718504803,
+              "after": 5.3460476934219514e-08,
+              "correction": 0.20772873718504803,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.3695450836700946e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.522122604211288
+    },
+    {
+      "t": 5.666666666666667,
+      "tag": "down-2-lead",
+      "nativeFailures": [
+        "stair intersection step-1"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.33037911800121966,
+              "before": -0.20582626511245583,
+              "after": -2.161750806140006e-08,
+              "correction": 0.20582626511245583,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20814725775062853,
+              "after": -4.593406960351487e-08,
+              "correction": 0.20814725775062853,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 3.2313885715827114e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.522214396854948
+    },
+    {
+      "t": 5.75,
+      "tag": "down-2-lead",
+      "nativeFailures": [
+        "stair intersection step-1"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.2331720108116974,
+              "before": -0.20677081038189352,
+              "after": -4.970147862715102e-08,
+              "correction": 0.20677081038189352,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20868495178490037,
+              "after": -5.169289402084942e-08,
+              "correction": 0.20868495178490037,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 1.3344688237033592e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.52224539066917
+    },
+    {
+      "t": 5.833333333333333,
+      "tag": "down-2-lead",
+      "nativeFailures": [
+        "excessive pelvis reach correction",
+        "stair intersection step-1"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.16675305042651978,
+              "before": -0.20783887591670283,
+              "after": 1.3785944719124643e-08,
+              "correction": 0.20783887591670283,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.20947946061898176,
+              "after": 1.6767161659103635e-08,
+              "correction": 0.20947946061898176,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 2.2249251693945913e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5222089748688978
+    },
+    {
+      "t": 5.916666666666667,
+      "tag": "down-2-lead",
+      "nativeFailures": [
+        "stair intersection step-1"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.2088372530220877,
+              "after": -5.796819330106118e-09,
+              "correction": 0.2088372530220877,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.2104378503117713,
+              "after": 2.487248729199365e-08,
+              "correction": 0.2104378503117713,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 758
+          },
+          "grip": null,
+          "handAnchor": 1.1533971494353247e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5232893215387134
+    },
+    {
+      "t": 6,
+      "tag": "down-2-lead",
+      "nativeFailures": [
+        "stair intersection step-1"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.20940948790858954,
+              "after": -2.803452905930648e-08,
+              "correction": 0.20940948790858954,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.21092191926426163,
+              "after": 4.106299877904007e-08,
+              "correction": 0.21092191926426163,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 758
+          },
+          "grip": null,
+          "handAnchor": 2.0062844460506444e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.532415122016589
+    },
+    {
+      "t": 6.083333333333333,
+      "tag": "down-2-lead",
+      "nativeFailures": [
+        "stair intersection step-1"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.20964074978100888,
+              "after": 9.662993433190437e-09,
+              "correction": 0.20964074978100888,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.211029153273105,
+              "after": 8.628262548882049e-09,
+              "correction": 0.211029153273105,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 9.638394632788419e-09
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5551549932698315
+    },
+    {
+      "t": 6.166666666666667,
+      "tag": "down-2-lead",
+      "nativeFailures": [
+        "stair intersection step-1"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.20966493675193784,
+              "after": -3.1026510166620724e-08,
+              "correction": 0.20966493675193784,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.2109433725487297,
+              "after": -4.043909213047314e-08,
+              "correction": 0.2109433725487297,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 1521
+          },
+          "grip": null,
+          "handAnchor": 3.065548016123156e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5818878558016319
+    },
+    {
+      "t": 6.25,
+      "tag": "down-2-follow",
+      "nativeFailures": [
+        "stair intersection step-1"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.20958614078072654,
+              "after": 5.0866592077314365e-08,
+              "correction": 0.20958614078072654,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.21081723146835907,
+              "after": -5.14179785970903e-08,
+              "correction": 0.21081723146835907,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 2.109838626032959e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5928054766848309
+    },
+    {
+      "t": 6.333333333333333,
+      "tag": "down-2-follow",
+      "nativeFailures": [
+        "stair intersection step-1"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.20928665868035645,
+              "after": 2.7474893332657402e-08,
+              "correction": 0.20928665868035645,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.32,
+              "before": -0.21044849241770391,
+              "after": 5.108312217672051e-09,
+              "correction": 0.21044849241770391,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 3.7149782631836725e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6081929667006567
+    },
+    {
+      "t": 6.416666666666667,
+      "tag": "down-2-follow",
+      "nativeFailures": [
+        "stair intersection step-1"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.20867198333734935,
+              "after": -3.898276118574628e-09,
+              "correction": 0.20867198333734935,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.3272185082397598,
+              "before": -0.20965641172235083,
+              "after": -1.7759302139985778e-08,
+              "correction": 0.20965641172235083,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 758
+          },
+          "grip": null,
+          "handAnchor": 4.453644442096478e-09
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6398426066652431
+    },
+    {
+      "t": 6.5,
+      "tag": "down-2-follow",
+      "nativeFailures": [
+        "stair intersection step-1"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.20816429934696773,
+              "after": 5.018969592707201e-08,
+              "correction": 0.20816429934696773,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.3534625645900734,
+              "before": -0.2089032109405708,
+              "after": 8.034708509629951e-09,
+              "correction": 0.2089032109405708,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 2.866756187103243e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6677776461132218
+    },
+    {
+      "t": 6.583333333333333,
+      "tag": "down-2-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.20815886427507943,
+              "after": 5.28481453876406e-08,
+              "correction": 0.20815886427507943,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.38698977462259615,
+              "before": -0.2087150906765205,
+              "after": -1.330743854000005e-08,
+              "correction": 0.2087150906765205,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.0957814892624888e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.676931701698085
+    },
+    {
+      "t": 6.666666666666667,
+      "tag": "down-2-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.2084082124679219,
+              "after": -5.8368644639816836e-09,
+              "correction": 0.2084082124679219,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.4150226757369615,
+              "before": -0.20884776375803282,
+              "after": -1.4258478508999417e-08,
+              "correction": 0.20884776375803282,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 758
+          },
+          "grip": null,
+          "handAnchor": 1.095781531613661e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980846
+    },
+    {
+      "t": 6.75,
+      "tag": "down-2-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.2086964374915545,
+              "after": 4.607701251102547e-08,
+              "correction": 0.2086964374915545,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.425,
+              "before": -0.20908387355751218,
+              "after": 4.062799208170986e-09,
+              "correction": 0.20908387355751218,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.0957814913828157e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980847
+    },
+    {
+      "t": 6.833333333333333,
+      "tag": "down-2-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.20901772062376384,
+              "after": 2.7951517489466227e-09,
+              "correction": 0.20901772062376384,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.425,
+              "before": -0.2084954750806795,
+              "after": 1.1542905409278603e-08,
+              "correction": 0.2084954750806795,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.0957814820644503e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980847
+    },
+    {
+      "t": 6.916666666666667,
+      "tag": "down-2-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.20936618938097087,
+              "after": 5.0143347557485285e-08,
+              "correction": 0.20936618938097087,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.425,
+              "before": -0.20684361657570377,
+              "after": -3.947175031271399e-09,
+              "correction": 0.20684361657570377,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.0957814913828157e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980847
+    },
+    {
+      "t": 7,
+      "tag": "down-2-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.20973613598356988,
+              "after": -6.197983543065888e-09,
+              "correction": 0.20973613598356988,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.425,
+              "before": -0.2046332913842987,
+              "after": -5.293015747920293e-09,
+              "correction": 0.2046332913842987,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 758
+          },
+          "grip": null,
+          "handAnchor": 1.0957815453008192e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.676931701698085
+    },
+    {
+      "t": 7.083333333333333,
+      "tag": "down-2-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.21012073589643235,
+              "after": 6.410458802674768e-09,
+              "correction": 0.21012073589643235,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.425,
+              "before": -0.2023688718738626,
+              "after": 5.957461746142201e-09,
+              "correction": 0.2023688718738626,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.0957815122680125e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980848
+    },
+    {
+      "t": 7.166666666666667,
+      "tag": "down-2-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.2105136342504743,
+              "after": 5.1059637101724675e-08,
+              "correction": 0.2105136342504743,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.425,
+              "before": -0.20055475188037808,
+              "after": 1.206080291193956e-09,
+              "correction": 0.20055475188037808,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.0957814792352064e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980848
+    },
+    {
+      "t": 7.25,
+      "tag": "down-2-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.2109074973766696,
+              "after": -1.918615880058816e-08,
+              "correction": 0.2109074973766696,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.425,
+              "before": -0.19969440543688666,
+              "after": -2.18713424593453e-08,
+              "correction": 0.19969440543688666,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 758
+          },
+          "grip": null,
+          "handAnchor": 1.0957815050699741e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980851
+    },
+    {
+      "t": 7.333333333333333,
+      "tag": "down-2-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.21129497541246883,
+              "after": 1.3369906987081848e-08,
+              "correction": 0.21129497541246883,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.40831234467094984,
+              "before": -0.20003294554206025,
+              "after": -3.1393378452371223e-09,
+              "correction": 0.20003294554206025,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.0957814720371677e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980846
+    },
+    {
+      "t": 7.416666666666667,
+      "tag": "down-2-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.21166786897439704,
+              "after": 2.467992807342334e-08,
+              "correction": 0.21166786897439704,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.33037911800121966,
+              "before": -0.20073614253114125,
+              "after": -6.869555035926567e-09,
+              "correction": 0.20073614253114125,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.0957814720371677e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980845
+    },
+    {
+      "t": 7.5,
+      "tag": "down-2-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.2120181426792757,
+              "after": -4.0219890168335937e-08,
+              "correction": 0.2120181426792757,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.2331720108116974,
+              "before": -0.20149765995558624,
+              "after": 3.652071964288517e-08,
+              "correction": 0.20149765995558624,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 758
+          },
+          "grip": null,
+          "handAnchor": 1.0957814720371677e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980851
+    },
+    {
+      "t": 7.583333333333333,
+      "tag": "down-2-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.21233743981167125,
+              "after": -3.1509542669505564e-08,
+              "correction": 0.21233743981167125,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.16675305042651978,
+              "before": -0.20209843166343516,
+              "after": -2.7987638484550104e-08,
+              "correction": 0.20209843166343516,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 758
+          },
+          "grip": null,
+          "handAnchor": 1.0957815050699741e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980849
+    },
+    {
+      "t": 7.666666666666667,
+      "tag": "down-2-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.2127127727734725,
+              "after": -4.179872123422079e-08,
+              "correction": 0.2127127727734725,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.20251791779466338,
+              "after": -1.0558813962058267e-08,
+              "correction": 0.20251791779466338,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 1521
+          },
+          "grip": null,
+          "handAnchor": 1.591949448647008e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6728631309411127
+    },
+    {
+      "t": 7.75,
+      "tag": "down-2-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.21339953755165808,
+              "after": -3.1800920258229226e-08,
+              "correction": 0.21339953755165808,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.20327398184609308,
+              "after": -3.902091955110265e-09,
+              "correction": 0.20327398184609308,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 1521
+          },
+          "grip": null,
+          "handAnchor": 4.0990385181426734e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6540184233361902
+    },
+    {
+      "t": 7.833333333333333,
+      "tag": "down-2-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.21419719005440194,
+              "after": 2.9419603558844543e-08,
+              "correction": 0.21419719005440194,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.20416592541900236,
+              "after": 5.012090228961874e-08,
+              "correction": 0.20416592541900236,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 3.690020850572404e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6278010472034061
+    },
+    {
+      "t": 7.916666666666667,
+      "tag": "down-2-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.21485952971742736,
+              "after": -3.60695789625165e-08,
+              "correction": 0.21485952971742736,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.20491224698821867,
+              "after": 2.325625383936547e-08,
+              "correction": 0.20491224698821867,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 758
+          },
+          "grip": null,
+          "handAnchor": 2.113555918648718e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6035473021468063
+    },
+    {
+      "t": 8,
+      "tag": "down-3-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.21513608533832565,
+              "after": -2.122723483100053e-08,
+              "correction": 0.21513608533832565,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.20522530670132624,
+              "after": -8.493978159718196e-09,
+              "correction": 0.20522530670132624,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 1521
+          },
+          "grip": null,
+          "handAnchor": 2.1098386458538615e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.592805476684831
+    },
+    {
+      "t": 8.083333333333334,
+      "tag": "down-3-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.21547633208726366,
+              "after": 4.123796895627585e-08,
+              "correction": 0.21547633208726366,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.20561767922143984,
+              "after": -3.864948824872094e-08,
+              "correction": 0.20561767922143984,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 1.3003613629593577e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5770548201154477
+    },
+    {
+      "t": 8.166666666666666,
+      "tag": "down-3-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.1672185082397596,
+              "before": -0.21617643660249633,
+              "after": -4.696552813321375e-09,
+              "correction": 0.21617643660249633,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.20646160027620752,
+              "after": -6.747128550310677e-09,
+              "correction": 0.20646160027620752,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 3.5013559644545645e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5422149937454657
+    },
+    {
+      "t": 8.25,
+      "tag": "down-3-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.19346256459007372,
+              "before": -0.21674687282780147,
+              "after": -3.515849861246423e-08,
+              "correction": 0.21674687282780147,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.20725103023732058,
+              "after": -4.5101867823804653e-08,
+              "correction": 0.20725103023732058,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 1.8438917609783142e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5245826101832355
+    },
+    {
+      "t": 8.333333333333334,
+      "tag": "down-3-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.2269897746225965,
+              "before": -0.21681153541953035,
+              "after": 5.0636262960424006e-09,
+              "correction": 0.21681153541953035,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.20749291912294476,
+              "after": -1.265376617376468e-08,
+              "correction": 0.20749291912294476,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 1.3695450760800512e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.522122604211288
+    },
+    {
+      "t": 8.416666666666666,
+      "tag": "down-3-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.25502267573696147,
+              "before": -0.21667682775377017,
+              "after": -1.1123901022536131e-08,
+              "correction": 0.21667682775377017,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.2074773947203561,
+              "after": 5.6606124648750367e-08,
+              "correction": 0.2074773947203561,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.3695450866986427e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.522122604211288
+    },
+    {
+      "t": 8.5,
+      "tag": "down-3-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.265,
+              "before": -0.21660658706503688,
+              "after": 2.842627522259278e-08,
+              "correction": 0.21660658706503688,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.20746135818405598,
+              "after": 3.7799683799688566e-08,
+              "correction": 0.20746135818405598,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.3695450866986427e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.522122604211288
+    },
+    {
+      "t": 8.583333333333334,
+      "tag": "down-3-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.265,
+              "before": -0.21567033660744173,
+              "after": -2.6707896449984503e-08,
+              "correction": 0.21567033660744173,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.20744655382456356,
+              "after": -4.145912696484899e-09,
+              "correction": 0.20744655382456356,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 1.3695450930015869e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.522122604211288
+    },
+    {
+      "t": 8.666666666666666,
+      "tag": "down-3-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.265,
+              "before": -0.21363393437079248,
+              "after": 5.6280395344110445e-09,
+              "correction": 0.21363393437079248,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.20743399131515267,
+              "after": 3.191308467487275e-09,
+              "correction": 0.20743399131515267,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.3695450823829956e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.522122604211288
+    },
+    {
+      "t": 8.75,
+      "tag": "down-3-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.265,
+              "before": -0.21101477848738104,
+              "after": 1.7829013321257747e-08,
+              "correction": 0.21101477848738104,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.20742494393232935,
+              "after": -3.2524184734317174e-09,
+              "correction": 0.20742494393232935,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 1.3695450930015869e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.522122604211288
+    },
+    {
+      "t": 8.833333333333334,
+      "tag": "down-3-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.265,
+              "before": -0.20833020823440462,
+              "after": 1.295316270910618e-08,
+              "correction": 0.20833020823440462,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.2074202274936689,
+              "after": 4.849784657201539e-09,
+              "correction": 0.2074202274936689,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.369544910252393e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5221226042112873
+    },
+    {
+      "t": 8.916666666666666,
+      "tag": "down-3-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.265,
+              "before": -0.20609690937508535,
+              "after": -1.1623402795812865e-08,
+              "correction": 0.20609690937508535,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.2074202274936689,
+              "after": 4.849784657201539e-09,
+              "correction": 0.2074202274936689,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.369544910252393e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5221226042112873
+    },
+    {
+      "t": 9,
+      "tag": "down-3-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.265,
+              "before": -0.20484334800790827,
+              "after": -8.572501986048309e-09,
+              "correction": 0.20484334800790827,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.2074369105602477,
+              "after": -1.8130112605652116e-08,
+              "correction": 0.2074369105602477,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 1.3695450960301363e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5221226042112882
+    },
+    {
+      "t": 9.083333333333334,
+      "tag": "down-3-lead",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.2483123446709494,
+              "before": -0.2050807841553091,
+              "after": 1.14139026841098e-08,
+              "correction": 0.2050807841553091,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.20772873718504795,
+              "after": 5.346047701748624e-08,
+              "correction": 0.20772873718504795,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.369545085411545e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5221226042112882
+    },
+    {
+      "t": 9.166666666666666,
+      "tag": "down-3-lead",
+      "nativeFailures": [
+        "stair intersection step-2"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.1703791180012215,
+              "before": -0.20582626511245758,
+              "after": -2.1617509865512474e-08,
+              "correction": 0.20582626511245758,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.20814725775062842,
+              "after": -4.593406946473699e-08,
+              "correction": 0.20814725775062842,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 3.231388535191713e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5222143968549477
+    },
+    {
+      "t": 9.25,
+      "tag": "down-3-lead",
+      "nativeFailures": [
+        "stair intersection step-2"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.07317201081169741,
+              "before": -0.20677081038189368,
+              "after": -4.970147879368447e-08,
+              "correction": 0.20677081038189368,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.20868495178490054,
+              "after": -5.169289410411615e-08,
+              "correction": 0.20868495178490054,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 1.3344687636337298e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5222453906691699
+    },
+    {
+      "t": 9.333333333333334,
+      "tag": "down-3-lead",
+      "nativeFailures": [
+        "excessive pelvis reach correction",
+        "stair intersection step-2"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": false,
+              "supportY": 0.006753050426519802,
+              "before": -0.207838875916703,
+              "after": 1.378594455259119e-08,
+              "correction": 0.207838875916703,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.20947946061898193,
+              "after": 1.676716157583691e-08,
+              "correction": 0.20947946061898193,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 2.224925109953321e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5222089748688981
+    },
+    {
+      "t": 9.416666666666666,
+      "tag": "down-3-lead",
+      "nativeFailures": [
+        "stair intersection step-2"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20883725302208783,
+              "after": -5.796819468883996e-09,
+              "correction": 0.20883725302208783,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.21043785031177148,
+              "after": 2.4872487153215772e-08,
+              "correction": 0.21043785031177148,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.1533970888639927e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5232893215387128
+    },
+    {
+      "t": 9.5,
+      "tag": "down-3-lead",
+      "nativeFailures": [
+        "stair intersection step-2"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20940948790858924,
+              "after": -2.8034528753995147e-08,
+              "correction": 0.20940948790858924,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.21092191926426135,
+              "after": 4.1062999139862555e-08,
+              "correction": 0.21092191926426135,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 2.0062844545160876e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.532415122016589
+    },
+    {
+      "t": 9.583333333333334,
+      "tag": "down-3-lead",
+      "nativeFailures": [
+        "stair intersection step-2"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20964074978100905,
+              "after": 9.662993294412558e-09,
+              "correction": 0.20964074978100905,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.21102915327310515,
+              "after": 8.62826241010417e-09,
+              "correction": 0.21102915327310515,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 9.63839429899389e-09
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5551549932698314
+    },
+    {
+      "t": 9.666666666666666,
+      "tag": "down-3-lead",
+      "nativeFailures": [
+        "stair intersection step-2"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20966493675193731,
+              "after": -3.102650963926479e-08,
+              "correction": 0.20966493675193731,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.2109433725487292,
+              "after": -4.0439091603117205e-08,
+              "correction": 0.2109433725487292,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 3.0655479778950764e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5818878558016316
+    },
+    {
+      "t": 9.75,
+      "tag": "down-3-follow",
+      "nativeFailures": [
+        "stair intersection step-2"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20958614078072668,
+              "after": 5.086659193853649e-08,
+              "correction": 0.20958614078072668,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.21081723146835923,
+              "after": -5.1417978735868175e-08,
+              "correction": 0.21081723146835923,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 763
+          },
+          "grip": null,
+          "handAnchor": 2.1098386217038424e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5928054766848304
+    },
+    {
+      "t": 9.833333333333334,
+      "tag": "down-3-follow",
+      "nativeFailures": [
+        "stair intersection step-2"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20928665868035662,
+              "after": 2.7474893193879524e-08,
+              "correction": 0.20928665868035662,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0.16,
+              "before": -0.21044849241770403,
+              "after": 5.108312078894173e-09,
+              "correction": 0.21044849241770403,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 3.714978350034193e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6081929667006565
+    },
+    {
+      "t": 9.916666666666666,
+      "tag": "down-3-follow",
+      "nativeFailures": [
+        "stair intersection step-2"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20867198333734926,
+              "after": -3.8982760353079016e-09,
+              "correction": 0.20867198333734926,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.1672185082397596,
+              "before": -0.20965641172235056,
+              "after": -1.775930186243002e-08,
+              "correction": 0.20965641172235056,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 4.453643748503256e-09
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.639842606665243
+    },
+    {
+      "t": 10,
+      "tag": "down-3-follow",
+      "nativeFailures": [
+        "stair intersection step-2"
+      ],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.2081642993469681,
+              "after": 5.0189695566249526e-08,
+              "correction": 0.2081642993469681,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.19346256459007372,
+              "before": -0.20890321094057146,
+              "after": 8.034707843496136e-09,
+              "correction": 0.20890321094057146,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 2.8667561056536953e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6677776461132218
+    },
+    {
+      "t": 10.083333333333334,
+      "tag": "down-3-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20815886427507935,
+              "after": 5.2848145470907326e-08,
+              "correction": 0.20815886427507935,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.2269897746225965,
+              "before": -0.20871509067652078,
+              "after": -1.3307438817555806e-08,
+              "correction": 0.20871509067652078,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.0957814720371677e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980849
+    },
+    {
+      "t": 10.166666666666666,
+      "tag": "down-3-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20840821246792207,
+              "after": -5.836864602759562e-09,
+              "correction": 0.20840821246792207,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.25502267573696147,
+              "before": -0.20884776375803293,
+              "after": -1.425847862002172e-08,
+              "correction": 0.20884776375803293,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.0957815453008192e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980847
+    },
+    {
+      "t": 10.25,
+      "tag": "down-3-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20869643749155464,
+              "after": 4.6077012372247594e-08,
+              "correction": 0.20869643749155464,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.265,
+              "before": -0.20908387355751235,
+              "after": 4.0627990416375326e-09,
+              "correction": 0.20908387355751235,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.0957815122680125e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980846
+    },
+    {
+      "t": 10.333333333333334,
+      "tag": "down-3-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20901772062376398,
+              "after": 2.7951516101687446e-09,
+              "correction": 0.20901772062376398,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.265,
+              "before": -0.20849547508067967,
+              "after": 1.154290524274515e-08,
+              "correction": 0.20849547508067967,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.0957814720371677e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980851
+    },
+    {
+      "t": 10.416666666666666,
+      "tag": "down-3-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.2093661893809708,
+              "after": 5.014334764075201e-08,
+              "correction": 0.2093661893809708,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.265,
+              "before": -0.20684361657570371,
+              "after": -3.947174975760248e-09,
+              "correction": 0.20684361657570371,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.0957815050699741e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980847
+    },
+    {
+      "t": 10.5,
+      "tag": "down-3-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.2097361359835698,
+              "after": -6.197983459799161e-09,
+              "correction": 0.2097361359835698,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.265,
+              "before": -0.20463329138429864,
+              "after": -5.293015692409142e-09,
+              "correction": 0.20463329138429864,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.0957815050699741e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980848
+    },
+    {
+      "t": 10.583333333333334,
+      "tag": "down-3-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.21012073589643226,
+              "after": 6.410458885941495e-09,
+              "correction": 0.21012073589643226,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.265,
+              "before": -0.20236887187386254,
+              "after": 5.957461801653352e-09,
+              "correction": 0.20236887187386254,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.0957814861898221e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.676931701698085
+    },
+    {
+      "t": 10.666666666666666,
+      "tag": "down-3-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.2105136342504742,
+              "after": 5.10596371849914e-08,
+              "correction": 0.2105136342504742,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.265,
+              "before": -0.20055475188037802,
+              "after": 1.2060803467051073e-09,
+              "correction": 0.20055475188037802,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.0957815050699741e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980849
+    },
+    {
+      "t": 10.75,
+      "tag": "down-3-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.21090749737666953,
+              "after": -1.9186158717321433e-08,
+              "correction": 0.21090749737666953,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.265,
+              "before": -0.1996944054368866,
+              "after": -2.187134240383415e-08,
+              "correction": 0.1996944054368866,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.0957814720371677e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980846
+    },
+    {
+      "t": 10.833333333333334,
+      "tag": "down-3-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.21129497541246897,
+              "after": 1.336990684830397e-08,
+              "correction": 0.21129497541246897,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.2483123446709494,
+              "before": -0.20003294554205994,
+              "after": -3.1393375399257906e-09,
+              "correction": 0.20003294554205994,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.0957815122680125e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980845
+    },
+    {
+      "t": 10.916666666666666,
+      "tag": "down-3-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.21166786897439674,
+              "after": 2.4679928156690067e-08,
+              "correction": 0.21166786897439674,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.1703791180012215,
+              "before": -0.200736142531143,
+              "after": -6.869556895550133e-09,
+              "correction": 0.200736142531143,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.0957815050699741e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6769317016980847
+    },
+    {
+      "t": 11,
+      "tag": "down-3-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.21201814267927585,
+              "after": -4.0219890307113815e-08,
+              "correction": 0.21201814267927585,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.07317201081169741,
+              "before": -0.20149765995558644,
+              "after": 3.6520719531862866e-08,
+              "correction": 0.20149765995558644,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.0957815453008192e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.676931701698085
+    },
+    {
+      "t": 11.083333333333334,
+      "tag": "down-3-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.21237129975107524,
+              "after": 2.7297056337527437e-08,
+              "correction": 0.21237129975107524,
+              "valid": true
+            },
+            "R": {
+              "stance": false,
+              "supportY": 0.006753050426519802,
+              "before": -0.20206376635382944,
+              "after": -1.0056570909355855e-08,
+              "correction": 0.20206376635382944,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 4.9154013875999845e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6770599420697052
+    },
+    {
+      "t": 11.166666666666666,
+      "tag": "down-3-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.21307239424143345,
+              "after": -3.8672107738335626e-08,
+              "correction": 0.21307239424143345,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.202146130573612,
+              "after": -3.938641690570677e-08,
+              "correction": 0.202146130573612,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 2.810403030954934e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6742285878827502
+    },
+    {
+      "t": 11.25,
+      "tag": "down-3-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.2143683393399789,
+              "after": -5.3584311654475414e-08,
+              "correction": 0.2143683393399789,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20246511202808054,
+              "after": 3.666043502104088e-08,
+              "correction": 0.20246511202808054,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 4.94985056358508e-09
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6566188478788427
+    },
+    {
+      "t": 11.333333333333334,
+      "tag": "down-3-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.21595646148679137,
+              "after": 1.8296151871322053e-08,
+              "correction": 0.21595646148679137,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20310046337802046,
+              "after": 3.578528440240092e-08,
+              "correction": 0.20310046337802046,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.3749565293538258e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6321180626306226
+    },
+    {
+      "t": 11.416666666666666,
+      "tag": "down-3-follow",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.2172493528940948,
+              "after": 3.7759985305196864e-08,
+              "correction": 0.2172493528940948,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20363082442884742,
+              "after": 1.2817286121347138e-09,
+              "correction": 0.20363082442884742,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 1.7233294570058743e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.6092536501742787
+    },
+    {
+      "t": 11.5,
+      "tag": "rest",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.21778340384784084,
+              "after": 5.131839775351921e-08,
+              "correction": 0.21778340384784084,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20385285246841445,
+              "after": -2.1883820311430213e-08,
+              "correction": 0.20385285246841445,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 4.509809111526424e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 11.583333333333334,
+      "tag": "rest",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.21778340384784084,
+              "after": 5.131839775351921e-08,
+              "correction": 0.21778340384784084,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20385285246841445,
+              "after": -2.1883820311430213e-08,
+              "correction": 0.20385285246841445,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 4.509809111526424e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 11.666666666666666,
+      "tag": "rest",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.21778340384784084,
+              "after": 5.131839775351921e-08,
+              "correction": 0.21778340384784084,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20385285246841445,
+              "after": -2.1883820311430213e-08,
+              "correction": 0.20385285246841445,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 4.509809111526424e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 11.75,
+      "tag": "rest",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.21778340384784084,
+              "after": 5.131839775351921e-08,
+              "correction": 0.21778340384784084,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20385285246841445,
+              "after": -2.1883820311430213e-08,
+              "correction": 0.20385285246841445,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 4.509809111526424e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 11.833333333333334,
+      "tag": "rest",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.21778340384784084,
+              "after": 5.131839775351921e-08,
+              "correction": 0.21778340384784084,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20385285246841445,
+              "after": -2.1883820311430213e-08,
+              "correction": 0.20385285246841445,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 4.509809111526424e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 11.916666666666666,
+      "tag": "rest",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.21778340384784084,
+              "after": 5.131839775351921e-08,
+              "correction": 0.21778340384784084,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20385285246841445,
+              "after": -2.1883820311430213e-08,
+              "correction": 0.20385285246841445,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 4.509809111526424e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 12,
+      "tag": "rest",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.21778340384784084,
+              "after": 5.131839775351921e-08,
+              "correction": 0.21778340384784084,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20385285246841445,
+              "after": -2.1883820311430213e-08,
+              "correction": 0.20385285246841445,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 4.509809111526424e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 12.083333333333334,
+      "tag": "rest",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.21778340384784084,
+              "after": 5.131839775351921e-08,
+              "correction": 0.21778340384784084,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20385285246841445,
+              "after": -2.1883820311430213e-08,
+              "correction": 0.20385285246841445,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 4.509809111526424e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 12.166666666666666,
+      "tag": "rest",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.21778340384784084,
+              "after": 5.131839775351921e-08,
+              "correction": 0.21778340384784084,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20385285246841445,
+              "after": -2.1883820311430213e-08,
+              "correction": 0.20385285246841445,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 4.509809111526424e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 12.25,
+      "tag": "rest",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.21778340384784084,
+              "after": 5.131839775351921e-08,
+              "correction": 0.21778340384784084,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20385285246841445,
+              "after": -2.1883820311430213e-08,
+              "correction": 0.20385285246841445,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 4.509809111526424e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 12.333333333333334,
+      "tag": "rest",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.21778340384784084,
+              "after": 5.131839775351921e-08,
+              "correction": 0.21778340384784084,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20385285246841445,
+              "after": -2.1883820311430213e-08,
+              "correction": 0.20385285246841445,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 4.509809111526424e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 12.416666666666666,
+      "tag": "rest",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.21778340384784084,
+              "after": 5.131839775351921e-08,
+              "correction": 0.21778340384784084,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20385285246841445,
+              "after": -2.1883820311430213e-08,
+              "correction": 0.20385285246841445,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 4.509809111526424e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 12.5,
+      "tag": "rest",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.21778340384784084,
+              "after": 5.131839775351921e-08,
+              "correction": 0.21778340384784084,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20385285246841445,
+              "after": -2.1883820311430213e-08,
+              "correction": 0.20385285246841445,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 4.509809111526424e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 12.583333333333334,
+      "tag": "rest",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.21778340384784084,
+              "after": 5.131839775351921e-08,
+              "correction": 0.21778340384784084,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20385285246841445,
+              "after": -2.1883820311430213e-08,
+              "correction": 0.20385285246841445,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 4.509809111526424e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 12.666666666666666,
+      "tag": "rest",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.21778340384784084,
+              "after": 5.131839775351921e-08,
+              "correction": 0.21778340384784084,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20385285246841445,
+              "after": -2.1883820311430213e-08,
+              "correction": 0.20385285246841445,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 4.509809111526424e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 12.75,
+      "tag": "rest",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.21778340384784084,
+              "after": 5.131839775351921e-08,
+              "correction": 0.21778340384784084,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20385285246841445,
+              "after": -2.1883820311430213e-08,
+              "correction": 0.20385285246841445,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 4.509809111526424e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 12.833333333333334,
+      "tag": "rest",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.21778340384784084,
+              "after": 5.131839775351921e-08,
+              "correction": 0.21778340384784084,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20385285246841445,
+              "after": -2.1883820311430213e-08,
+              "correction": 0.20385285246841445,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 4.509809111526424e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    },
+    {
+      "t": 12.916666666666666,
+      "tag": "rest",
+      "nativeFailures": [],
+      "poses": [
+        {
+          "stance": {
+            "L": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.21778340384784084,
+              "after": 5.131839775351921e-08,
+              "correction": 0.21778340384784084,
+              "valid": true
+            },
+            "R": {
+              "stance": true,
+              "supportY": 0,
+              "before": -0.20385285246841445,
+              "after": -2.1883820311430213e-08,
+              "correction": 0.20385285246841445,
+              "valid": true
+            }
+          },
+          "furniture": {
+            "hits": [],
+            "depth": 0,
+            "points": 0
+          },
+          "grip": null,
+          "handAnchor": 4.509809111526424e-08
+        }
+      ],
+      "gripGap": null,
+      "nativePalmGap": null,
+      "maxNDC": 0.5990839285988616
+    }
+  ]
+}

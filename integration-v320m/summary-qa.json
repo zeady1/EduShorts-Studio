@@ -1,0 +1,83 @@
+{
+  "version": "3.20-mocap-diagnostic",
+  "source": {
+    "sha256": "7ba705b771ab9febcfd0bac22d7fcd4039de382cfc4a92ead264ca5c6fc1bb41",
+    "frames": 1024,
+    "frameTime": 0.0083333,
+    "duration": 8.5249662399292,
+    "bones": 31
+  },
+  "reference": {
+    "cases": 6,
+    "checks": 88776,
+    "pass": true,
+    "referenceOnly": true,
+    "maxAngularRate": 10.000175083243546,
+    "finalPelvisHeight": 1.0200000000000002
+  },
+  "physics": {
+    "gain": 0,
+    "rate": 1,
+    "cap": 650,
+    "unload": 0.9,
+    "supportStats": {
+      "loadedSteps": 2982,
+      "peakLoad": 382.2331312911519,
+      "peakInternalNm": 650.0000000000003,
+      "maxPairResidual": 0,
+      "internalWorkJ": 2633.419918602963,
+      "peakHeight": 0.24688827991485596
+    },
+    "reference": "CMU 140_03 retargeted, mirrored left, rate-limited reference",
+    "direction": "right",
+    "friction": 0.8,
+    "engine": "0.21.0",
+    "handoff": null,
+    "metrics": {
+      "impulseAssistJ": 0,
+      "actualJ": 1863.0668147000592,
+      "assistJ": 0,
+      "peakNm": 0,
+      "workJ": 5245.299438051678,
+      "positiveJ": 6946.550552699527,
+      "peakAcceleration": 3942.097218225116,
+      "depth": 0.0014731178919974164,
+      "gap": 1.2850657002834636e-05,
+      "speed": 7.566359416952846,
+      "angular": 48.75564746276573,
+      "angleError": 0.001231764240408502,
+      "accelerationPeak": {
+        "t": 4.696354166666667,
+        "part": "footL",
+        "before": [
+          0.25463613867759705,
+          -1.8443676233291626,
+          -0.8340248465538025
+        ],
+        "after": [
+          -0.17660263180732727,
+          0.11806721985340118,
+          -0.41163545846939087
+        ],
+        "previousGroundGap": 0.00048673584657976665,
+        "groundGap": 9.527285858013101e-07,
+        "assistNm": 0
+      }
+    },
+    "deltaJ": -40.83378555233416,
+    "finalHeight": 0.1338386833667755
+  },
+  "physicsChecks": {
+    "floor": true,
+    "jointGap": true,
+    "speed": false,
+    "angular": false,
+    "angleError": true,
+    "noDirectTorsoAssist": true,
+    "pairedTorque": true,
+    "handoff": false
+  },
+  "scope": "One completed actual Rapier recovery trial at right/0.8; reference cases are not six physical tests. Inherited supplemental normal contact impulses remain. No claim of native mesh safety or physical success. Raw acceleration reported; no new acceptance threshold. No visual approval.",
+  "fullEngineeringPass": false,
+  "visualApproval": false
+}

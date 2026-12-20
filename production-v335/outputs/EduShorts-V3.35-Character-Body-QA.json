@@ -1,0 +1,45 @@
+{
+  "version": "3.35-character-body-preview",
+  "pass": true,
+  "visualMode": "2d-in-3d",
+  "audio": false,
+  "render": {
+    "mode": "CPU triangle depth raster",
+    "workingResolution": "240x426",
+    "deliveryResolution": "540x960",
+    "fps": 30,
+    "frames": 420,
+    "durationSeconds": 14
+  },
+  "media": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 540,
+        "height": 960,
+        "r_frame_rate": "30/1",
+        "nb_frames": "420"
+      }
+    ],
+    "format": {
+      "duration": "14.000000"
+    }
+  },
+  "features": [
+    "anatomical torso silhouette with shoulders, waist and pelvis",
+    "tapered upper/lower arms and legs",
+    "hands with four fingers and thumb",
+    "shaped shoes, cuffs, socks and clothing seams",
+    "four reusable body profiles",
+    "front/side/back facial view adaptation",
+    "per-part depth and per-frame visibility"
+  ],
+  "limits": [
+    "Procedural illustrated artwork; not bespoke hand-drawn sprite sheets yet.",
+    "Native WebGL and user PC performance remain unverified.",
+    "Motion source and physics remain existing hidden GLB/Rapier systems.",
+    "Audio intentionally deferred."
+  ]
+}

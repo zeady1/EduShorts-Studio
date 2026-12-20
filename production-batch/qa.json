@@ -1,0 +1,12 @@
+{
+  "pass": true,
+  "checks": 5047,
+  "samples": 420,
+  "actors": 2,
+  "source": "actual RobotExpressive GLB, Walking animation plus synthetic tilt; planned camera; no native physics rerun or WebGL render",
+  "limits": [
+    "2D flat ellipses are draft artwork",
+    "single depth plane per actor; occlusion and floor contact not certified",
+    "no actual word audio alignment"
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "project": "EduShorts Studio",
+  "version": "3.35.1-skills-integrated-candidate",
+  "baseVersion": "3.35-character-body-candidate",
+  "sourceBundle": "EduShorts-Skills-PreFinal-v1(2).zip",
+  "integrationType": "agent-guidance-only; no runtime engine or dependency changes",
+  "projectSnapshot": {
+    "mountedSource": "/mnt/data/v335-work/character-interaction-v3.26-two-actor",
+    "developmentCopy": "/mnt/data/edushort-skills-integration/dev-v3.35-skills",
+    "lastUserConfirmedWindowsRoot": "D:\\ChatGPT\\ThreeJS",
+    "windowsProjectDirectlyMounted": false,
+    "sourceArchive": "EduShorts-v3.35-character-body-candidate.zip",
+    "sourceArchiveEntries": 695,
+    "mountedFolderFiles": 722,
+    "preExistingAgentsFolder": false,
+    "gitRepositoryPresent": false
+  },
+  "bundleAudit": {
+    "zipEntries": 44,
+    "pathTraversalEntries": 0,
+    "symlinks": 0,
+    "runtimeBinaries": 0,
+    "newRuntimeDependencies": 0,
+    "licenses": {
+      "riskBasedTesting": "MIT",
+      "visualTesting": "MIT",
+      "bugReproduction": "MIT",
+      "testPlanning": "MIT",
+      "gameFeel": "Apache-2.0",
+      "physicsTuning": "Apache-2.0",
+      "gameVisuals": "Apache-2.0",
+      "createGameAssets": "Apache-2.0",
+      "threejsGltfLoading": "Apache-2.0"
+    },
+    "licenseFilesPreserved": [
+      ".agents/licenses/QA-Skills-MIT-LICENSE.txt",
+      ".agents/licenses/GameDev-Agent-Skills-Apache-2.0-LICENSE.txt"
+    ]
+  },
+  "skills": {
+    "risk-based-testing": {
+      "status": "installed",
+      "files": 2,
+      "use": "project-specific risk register created"
+    },
+    "visual-testing": {
+      "status": "installed",
+      "files": 2,
+      "use": "local FFmpeg frame review and pixel-diff run; hosted providers disabled"
+    },
+    "bug-reproduction": {
+      "status": "installed",
+      "files": 7,
+      "use": "guidance installed; helper --help tested; execution blocked because project snapshot has no .git"
+    },
+    "test-planning": {
+      "status": "installed",
+      "files": 4,
+      "use": "project-specific test plan created"
+    },
+    "game-feel": {
+      "status": "installed",
+      "files": 2,
+      "use": "principles adapted to visual layer only; no code tuning"
+    },
+    "physics-tuning": {
+      "status": "installed",
+      "files": 2,
+      "use": "existing Rapier regression exercised; no engine code or parameters changed"
+    },
+    "game-visuals": {
+      "status": "installed",
+      "files": 4,
+      "use": "CPU-renderer-compatible visual constraints documented"
+    },
+    "create-game-assets": {
+      "status": "installed",
+      "files": 11,
+      "use": "asset_report and preview-sheet helpers executed successfully"
+    },
+    "threejs-gltf-loading": {
+      "status": "installed",
+      "files": 2,
+      "use": "existing GLTFLoader/GLB path covered by V3.35 tests; no decoder or package added"
+    }
+  },
+  "baseline": {
+    "regressionSuitesPassed": 9,
+    "regressionSuitesTotal": 9,
+    "node": "v22.16.0",
+    "python": "3.13.5",
+    "pillow": "12.3.0",
+    "numpy": "2.3.5",
+    "numba": "0.65.1",
+    "ffmpeg": "7.1.5",
+    "threeRevision": 187,
+    "rapier": "0.21.0 documented by project integration notes; runtime bundle exports no version constant"
+  },
+  "postInstall": {
+    "regressionSuitesPassed": 9,
+    "regressionSuitesTotal": 9,
+    "allSuitesSamePassStateAsBaseline": true,
+    "originalFiles": 722,
+    "missingOriginalFiles": 0,
+    "modifiedOriginalFiles": 0,
+    "newFiles": 56,
+    "threeRevision": 187,
+    "noPackageOrLockfileChanges": true,
+    "cameraFilesChanged": 0,
+    "physicsFilesChanged": 0,
+    "rendererFilesChanged": 0,
+    "newSkillAndDocumentationFiles": 53,
+    "verifiedOutputFiles": 3
+  },
+  "visual": {
+    "freshBuild": "PASS",
+    "renderer": "existing CPU triangle depth raster",
+    "video": "dist-skills-verified/EduShorts-V3.35-Character-Body-Preview.mp4",
+    "codec": "h264",
+    "width": 540,
+    "height": 960,
+    "fps": 30,
+    "frames": 420,
+    "durationSeconds": 14,
+    "audio": false,
+    "baselineAndPostVideoByteIdentical": true,
+    "sampledFramesPixelIdentical": true,
+    "sampledFrames": [
+      0,
+      65,
+      200,
+      419
+    ],
+    "turnaroundSheet": {
+      "file": "dist-skills-verified/EduShorts-V3.35-Character-Turnaround-Sheet.jpg",
+      "width": 1600,
+      "height": 900
+    },
+    "contactSheetHelper": "PASS",
+    "assetReportHelper": "PASS",
+    "visualInspection": "CPU frames inspected; not final art approval or WebGL certification"
+  },
+  "performance": {
+    "environment": "Linux container, not user's Windows PC",
+    "buildElapsedSeconds": 35.45,
+    "maxResidentSetSizeKB": 439388,
+    "cpuPercent": 143,
+    "userPCBenchmark": "NOT TESTED",
+    "warning": "Container Python startup emitted an unrelated artifact_tool spreadsheet warmup traceback; the project build exited 0 and FFprobe passed."
+  },
+  "blockedOrNotTested": [
+    "regression-check.mjs full execution: BLOCKED; no .git repository in project snapshot",
+    "native WebGL/browser rendering: NOT TESTED; existing environment previously had EGL initialization failure",
+    "Windows i5-4570 / 8GB / GeForce 210 performance: NOT TESTED",
+    "full 2-actor physics certification: NOT TESTED / inherited incomplete suite",
+    "per-pixel 2D/3D contact, occlusion and hand grip: NOT CERTIFIED",
+    "legacy pusher floor-clearance issue: inherited known failure, not changed by skill integration"
+  ],
+  "deferred": {
+    "Rigby2D": "deferred to separate proof-of-concept; not installed in production path",
+    "threejs-materials-lighting": "deferred until WebGL or supported CPU lighting route is verified",
+    "threejs-scene-setup": "deferred; existing scene path preserved",
+    "camera-systems": "deferred; Camera Engine V2 protected",
+    "audio-design": "deferred to final audio stage",
+    "release-readiness": "deferred until full integrated candidate exists",
+    "playwright-automation": "deferred until browser path is verified",
+    "performance-optimization": "deferred until a repeatable user-PC benchmark identifies bottleneck"
+  },
+  "overall": "PASS_WITH_LIMITATIONS",
+  "distribution": {
+    "baseArchiveEntries": 695,
+    "addedSkillDocumentationAndReports": 53,
+    "includedVerifiedOutputs": 3,
+    "excludedMountedFolderGeneratedExtras": 27,
+    "excludedReason": "generated preview frames, local renderer caches and duplicate intermediate renders; not source/runtime files"
+  }
+}

@@ -1,0 +1,7 @@
+import R from '@dimforge/rapier3d-compat';
+import {DURATION,DT,MASS,pushForce} from './reaction-motion.mjs';
+await R.init();
+// One-dimensional inertial root proxy. Ground recovery is represented by linear damping,
+// not by forces from articulated feet. Applied force is gated by the initial contact fit.
+export function simulateReaction(mode,enabled=true){const world=new R.World({x:0,y:0,z:0});world.timestep=DT;world.numSolverIterations=12;world.maxCcdSubsteps=8;try{const body=world.createRigidBody(R.RigidBodyDesc.dynamic().setLinearDamping(4.5).setCcdEnabled(true));body.lockRotations(true,true);body.setEnabledTranslations(false,false,true,true);world.createCollider(R.ColliderDesc.ball(.18).setMass(MASS),body);const frames=[];let impulse=0;for(let i=0;i<=DURATION/DT;i++){const t=i*DT,z=body.translation().z,v=body.linvel().z,force=pushForce(t,mode,enabled);frames.push({t,z,v,force});if(i<DURATION/DT){body.resetForces(true);if(force)body.addForce({x:0,y:0,z:force},true);impulse+=force*DT;world.step();}}const final=frames.at(-1).z,peakSpeed=Math.max(...frames.map(f=>Math.abs(f.v))),finite=frames.every(f=>Object.values(f).every(Number.isFinite));return {frames,final,report:{pass:finite&&Math.abs(frames.at(-1).v)<.01&&(enabled?final>0&&final<.6:Math.abs(final)<1e-8),enabled,mass:MASS,impulse,final,peakSpeed,dt:DT}};}finally{world.free();}}
+export function samplePhysics(sim,t){const f=Math.max(0,Math.min(sim.frames.length-1,t/DT)),i=Math.floor(f),j=Math.min(i+1,sim.frames.length-1),u=f-i;return sim.frames[i].z*(1-u)+sim.frames[j].z*u;}

@@ -1,0 +1,108 @@
+{
+  "schema": "edushort-rigby-native-map-v1",
+  "rigbyVersion": "0.6.2",
+  "description": "Map Rigby2D bone names (left) to existing hidden GLB skeleton joints (right). Rename Rigby bones in the editor to the canonical names or update rigbyBone values after export.",
+  "unitsPerMeter": "auto-from-rigby-pose-height-and-native-GLB-bounds",
+  "bones": [
+    {
+      "rigbyBone": "pelvis",
+      "nativeBone": "Body",
+      "childBone": "Torso_1"
+    },
+    {
+      "rigbyBone": "torso",
+      "nativeBone": "Torso_1",
+      "childBone": "Head"
+    },
+    {
+      "rigbyBone": "head",
+      "nativeBone": "Head",
+      "axis": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "rigbyBone": "upperarm_l",
+      "nativeBone": "UpperArmL",
+      "childBone": "LowerArmL"
+    },
+    {
+      "rigbyBone": "forearm_l",
+      "nativeBone": "LowerArmL",
+      "childBone": "Palm2L"
+    },
+    {
+      "rigbyBone": "hand_l",
+      "nativeBone": "Palm2L",
+      "axis": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "rigbyBone": "upperarm_r",
+      "nativeBone": "UpperArmR",
+      "childBone": "LowerArmR"
+    },
+    {
+      "rigbyBone": "forearm_r",
+      "nativeBone": "LowerArmR",
+      "childBone": "Palm2R"
+    },
+    {
+      "rigbyBone": "hand_r",
+      "nativeBone": "Palm2R",
+      "axis": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "rigbyBone": "thigh_l",
+      "nativeBone": "UpperLegL",
+      "childBone": "LowerLegL"
+    },
+    {
+      "rigbyBone": "shin_l",
+      "nativeBone": "LowerLegL",
+      "childBone": "FootL"
+    },
+    {
+      "rigbyBone": "foot_l",
+      "nativeBone": "FootL",
+      "axis": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "rigbyBone": "thigh_r",
+      "nativeBone": "UpperLegR",
+      "childBone": "LowerLegR"
+    },
+    {
+      "rigbyBone": "shin_r",
+      "nativeBone": "LowerLegR",
+      "childBone": "FootR"
+    },
+    {
+      "rigbyBone": "foot_r",
+      "nativeBone": "FootR",
+      "axis": [
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "notes": [
+    "This is a mapping template, not a certified map for an arbitrary Rigby export.",
+    "Confirm the actual bone names in the exported EduShorts skeleton JSON before enabling nativePoseBridge.",
+    "The bridge maps projected 3D joint transforms into the Rigby 2D plane; it does not create true volumetric 3D character rotation."
+  ]
+}

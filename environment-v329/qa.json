@@ -1,0 +1,249 @@
+{
+  "version": "3.29-environment-catalog",
+  "pass": true,
+  "assertions": 755,
+  "presets": 15,
+  "propTypes": 22,
+  "framesPerPreset": 420,
+  "totalFrameChecks": 6300,
+  "scope": "Existing left0.8 approved sampled actor bounds against each static layout; Three.js box geometry; independent Rapier ball-floor and representative prop impacts; local static GLB parse and proxy fit. Not character/environment integrated physics, external asset import or WebGL review.",
+  "cases": [
+    {
+      "preset": "studio",
+      "objects": 1,
+      "frames": 420,
+      "clearance": null,
+      "floorEdge": 4.70039439201355,
+      "settledBallY": 0.19993017613887787,
+      "floorContacts": 1,
+      "obstacleContact": null,
+      "pass": true
+    },
+    {
+      "preset": "room",
+      "objects": 10,
+      "frames": 420,
+      "clearance": 3.0257673978805544,
+      "floorEdge": 4.70039439201355,
+      "settledBallY": 0.19993017613887787,
+      "floorContacts": 1,
+      "obstacleContact": {
+        "id": "bench-seat",
+        "contactSamples": 86,
+        "finalX": -5.069999694824219
+      },
+      "pass": true
+    },
+    {
+      "preset": "living-room",
+      "objects": 18,
+      "frames": 420,
+      "clearance": 1.968510240717992,
+      "floorEdge": 4.70039439201355,
+      "settledBallY": 0.19993017613887787,
+      "floorContacts": 1,
+      "obstacleContact": {
+        "id": "sofa-0",
+        "contactSamples": 86,
+        "finalX": -5.420000076293945
+      },
+      "pass": true
+    },
+    {
+      "preset": "bedroom",
+      "objects": 19,
+      "frames": 420,
+      "clearance": 2.008388561718685,
+      "floorEdge": 4.70039439201355,
+      "settledBallY": 0.19993017613887787,
+      "floorContacts": 1,
+      "obstacleContact": {
+        "id": "bed-0",
+        "contactSamples": 86,
+        "finalX": -6.070000171661377
+      },
+      "pass": true
+    },
+    {
+      "preset": "kitchen",
+      "objects": 17,
+      "frames": 420,
+      "clearance": 1.8085774642772994,
+      "floorEdge": 4.70039439201355,
+      "settledBallY": 0.19993017613887787,
+      "floorContacts": 1,
+      "obstacleContact": {
+        "id": "counter-0",
+        "contactSamples": 86,
+        "finalX": -5.319999694824219
+      },
+      "pass": true
+    },
+    {
+      "preset": "office",
+      "objects": 26,
+      "frames": 420,
+      "clearance": 2.0032774865664056,
+      "floorEdge": 4.70039439201355,
+      "settledBallY": 0.19993017613887787,
+      "floorContacts": 1,
+      "obstacleContact": {
+        "id": "desk-0",
+        "contactSamples": 86,
+        "finalX": -5.019999980926514
+      },
+      "pass": true
+    },
+    {
+      "preset": "school",
+      "objects": 28,
+      "frames": 420,
+      "clearance": 2.291200690198807,
+      "floorEdge": 4.70039439201355,
+      "settledBallY": 0.19993017613887787,
+      "floorContacts": 1,
+      "obstacleContact": {
+        "id": "board-0",
+        "contactSamples": 86,
+        "finalX": -1.4700000286102295
+      },
+      "pass": true
+    },
+    {
+      "preset": "hospital",
+      "objects": 18,
+      "frames": 420,
+      "clearance": 1.7638564981673395,
+      "floorEdge": 4.70039439201355,
+      "settledBallY": 0.19993017613887787,
+      "floorContacts": 1,
+      "obstacleContact": {
+        "id": "bed-0",
+        "contactSamples": 86,
+        "finalX": -5.944999694824219
+      },
+      "pass": true
+    },
+    {
+      "preset": "street",
+      "objects": 20,
+      "frames": 420,
+      "clearance": 1.9657645152668066,
+      "floorEdge": 4.70039439201355,
+      "settledBallY": 0.19993017613887787,
+      "floorContacts": 1,
+      "obstacleContact": {
+        "id": "b1-0",
+        "contactSamples": 86,
+        "finalX": -6.170000076293945
+      },
+      "pass": true
+    },
+    {
+      "preset": "park",
+      "objects": 18,
+      "frames": 420,
+      "clearance": 1.203503969674142,
+      "floorEdge": 4.70039439201355,
+      "settledBallY": 0.19993017613887787,
+      "floorContacts": 1,
+      "obstacleContact": {
+        "id": "tree1-0",
+        "contactSamples": 86,
+        "finalX": -5.080000400543213
+      },
+      "pass": true
+    },
+    {
+      "preset": "supermarket",
+      "objects": 30,
+      "frames": 420,
+      "clearance": 1.7816308021545408,
+      "floorEdge": 4.70039439201355,
+      "settledBallY": 0.19993017613887787,
+      "floorContacts": 1,
+      "obstacleContact": {
+        "id": "shelf1-0",
+        "contactSamples": 86,
+        "finalX": -5.320000171661377
+      },
+      "pass": true
+    },
+    {
+      "preset": "gym",
+      "objects": 19,
+      "frames": 420,
+      "clearance": 2.3625054836273196,
+      "floorEdge": 4.70039439201355,
+      "settledBallY": 0.19993017613887787,
+      "floorContacts": 1,
+      "obstacleContact": {
+        "id": "t1-0",
+        "contactSamples": 86,
+        "finalX": -5.945000171661377
+      },
+      "pass": true
+    },
+    {
+      "preset": "desert",
+      "objects": 15,
+      "frames": 420,
+      "clearance": 1.5010752959997737,
+      "floorEdge": 4.70039439201355,
+      "settledBallY": 0.19993017613887787,
+      "floorContacts": 1,
+      "obstacleContact": {
+        "id": "c1-0",
+        "contactSamples": 86,
+        "finalX": -4.789999961853027
+      },
+      "pass": true
+    },
+    {
+      "preset": "factory",
+      "objects": 18,
+      "frames": 420,
+      "clearance": 2.4951860307789544,
+      "floorEdge": 4.70039439201355,
+      "settledBallY": 0.19993017613887787,
+      "floorContacts": 1,
+      "obstacleContact": {
+        "id": "m1-0",
+        "contactSamples": 86,
+        "finalX": -5.71999979019165
+      },
+      "pass": true
+    },
+    {
+      "preset": "lab",
+      "objects": 18,
+      "frames": 420,
+      "clearance": 2.8507673978805537,
+      "floorEdge": 4.70039439201355,
+      "settledBallY": 0.19993017613887787,
+      "floorContacts": 1,
+      "obstacleContact": {
+        "id": "bench1-0",
+        "contactSamples": 86,
+        "finalX": -5.820000171661377
+      },
+      "pass": true
+    }
+  ],
+  "glbImport": {
+    "pass": true,
+    "fixture": "locally generated static chair",
+    "meshes": 6,
+    "fit": true
+  },
+  "externalAssetsBundled": false,
+  "runtimeActorEnvironmentPhysics": false,
+  "visualApproval": false,
+  "legacyV328Retest": {
+    "pass": true,
+    "assertions": 48
+  },
+  "browserModuleSyntaxCheck": true,
+  "preservedOriginalFiles": 587,
+  "changedOriginalFiles": []
+}

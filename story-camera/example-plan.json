@@ -1,0 +1,354 @@
+{
+  "sourceVersion": "3.30",
+  "scene": {
+    "id": "approved-two-actor",
+    "preset": "room",
+    "dir": "left",
+    "mu": 0.8
+  },
+  "rig": "3d",
+  "duration": 14,
+  "timingStatus": "draft",
+  "claimsVerified": false,
+  "script": "وش يصير إذا اختل التوازن؟ الجسم يميل وتبدأ حركة السقوط. بعد السقوط تبدأ حركة النهوض. وبعدها يرجع يمشي ثم يوقف.",
+  "words": [
+    {
+      "word": "وش",
+      "start": 0.12,
+      "end": 0.44699999999999995
+    },
+    {
+      "word": "يصير",
+      "start": 0.472,
+      "end": 0.7989999999999999
+    },
+    {
+      "word": "إذا",
+      "start": 0.824,
+      "end": 1.1510000000000002
+    },
+    {
+      "word": "اختل",
+      "start": 1.1760000000000002,
+      "end": 1.5030000000000001
+    },
+    {
+      "word": "التوازن؟",
+      "start": 1.528,
+      "end": 1.855
+    },
+    {
+      "word": "الجسم",
+      "start": 2.12,
+      "end": 2.6870000000000003
+    },
+    {
+      "word": "يميل",
+      "start": 2.712,
+      "end": 3.2790000000000004
+    },
+    {
+      "word": "وتبدأ",
+      "start": 3.3040000000000003,
+      "end": 3.871
+    },
+    {
+      "word": "حركة",
+      "start": 3.896,
+      "end": 4.462999999999999
+    },
+    {
+      "word": "السقوط.",
+      "start": 4.4879999999999995,
+      "end": 5.055
+    },
+    {
+      "word": "بعد",
+      "start": 5.32,
+      "end": 6.207
+    },
+    {
+      "word": "السقوط",
+      "start": 6.232,
+      "end": 7.119
+    },
+    {
+      "word": "تبدأ",
+      "start": 7.144,
+      "end": 8.031
+    },
+    {
+      "word": "حركة",
+      "start": 8.056000000000001,
+      "end": 8.943
+    },
+    {
+      "word": "النهوض.",
+      "start": 8.968,
+      "end": 9.854999999999999
+    },
+    {
+      "word": "وبعدها",
+      "start": 10.12,
+      "end": 10.847
+    },
+    {
+      "word": "يرجع",
+      "start": 10.872,
+      "end": 11.598999999999998
+    },
+    {
+      "word": "يمشي",
+      "start": 11.623999999999999,
+      "end": 12.350999999999999
+    },
+    {
+      "word": "ثم",
+      "start": 12.376,
+      "end": 13.103
+    },
+    {
+      "word": "يوقف.",
+      "start": 13.128,
+      "end": 13.854999999999999
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot-1",
+      "beat": "hook",
+      "start": 0,
+      "end": 2,
+      "say": "وش يصير إذا اختل التوازن؟",
+      "scene_id": "approved-two-actor",
+      "visible_entities": [
+        "recipient",
+        "pusher",
+        "floor",
+        "back-wall",
+        "left-wall",
+        "right-wall",
+        "back-trim",
+        "bench-seat",
+        "bench-leg-l",
+        "bench-leg-r",
+        "cabinet",
+        "cabinet-top"
+      ],
+      "excluded_entities": [],
+      "action": "اقتراب الشخصيتين",
+      "initial_state": "stand",
+      "final_state": "contact-ready",
+      "cutaway": false,
+      "camera": {
+        "framing": "wide",
+        "move": "push",
+        "easing": "smoothstep",
+        "start": {
+          "position": [
+            -1.25,
+            5,
+            16
+          ],
+          "target": [
+            -1.25,
+            0.75,
+            0.35
+          ]
+        },
+        "end": {
+          "position": [
+            -1.25,
+            5,
+            14.8
+          ],
+          "target": [
+            -1.25,
+            0.75,
+            0.35
+          ]
+        }
+      },
+      "transition": "cut",
+      "sfx": [],
+      "continuity_notes": "Same existing actor models, scale and motion timeline; no new animation requested."
+    },
+    {
+      "id": "shot-2",
+      "beat": "problem",
+      "start": 2,
+      "end": 5.2,
+      "say": "الجسم يميل وتبدأ حركة السقوط.",
+      "scene_id": "approved-two-actor",
+      "visible_entities": [
+        "recipient",
+        "pusher",
+        "floor",
+        "back-wall",
+        "left-wall",
+        "right-wall",
+        "back-trim",
+        "bench-seat",
+        "bench-leg-l",
+        "bench-leg-r",
+        "cabinet",
+        "cabinet-top"
+      ],
+      "excluded_entities": [],
+      "action": "دفع وسقوط من المشهد الحالي",
+      "initial_state": "contact-ready",
+      "final_state": "grounded",
+      "cutaway": false,
+      "camera": {
+        "framing": "wide",
+        "move": "hold",
+        "easing": "smoothstep",
+        "start": {
+          "position": [
+            -0.15,
+            5,
+            20
+          ],
+          "target": [
+            -0.15,
+            0.75,
+            0.35
+          ]
+        },
+        "end": {
+          "position": [
+            -0.15,
+            5,
+            20
+          ],
+          "target": [
+            -0.15,
+            0.75,
+            0.35
+          ]
+        }
+      },
+      "transition": "cut",
+      "sfx": [],
+      "continuity_notes": "Same existing actor models, scale and motion timeline; no new animation requested."
+    },
+    {
+      "id": "shot-3",
+      "beat": "response",
+      "start": 5.2,
+      "end": 10,
+      "say": "بعد السقوط تبدأ حركة النهوض.",
+      "scene_id": "approved-two-actor",
+      "visible_entities": [
+        "recipient",
+        "pusher",
+        "floor",
+        "back-wall",
+        "left-wall",
+        "right-wall",
+        "back-trim",
+        "bench-seat",
+        "bench-leg-l",
+        "bench-leg-r",
+        "cabinet",
+        "cabinet-top"
+      ],
+      "excluded_entities": [],
+      "action": "النهوض الهجين الموجود",
+      "initial_state": "grounded",
+      "final_state": "standing",
+      "cutaway": false,
+      "camera": {
+        "framing": "wide",
+        "move": "push",
+        "easing": "smoothstep",
+        "start": {
+          "position": [
+            -0.15,
+            5,
+            20
+          ],
+          "target": [
+            -0.15,
+            0.75,
+            0.35
+          ]
+        },
+        "end": {
+          "position": [
+            -0.15,
+            5,
+            19.5
+          ],
+          "target": [
+            -0.15,
+            0.75,
+            0.35
+          ]
+        }
+      },
+      "transition": "cut",
+      "sfx": [],
+      "continuity_notes": "Same existing actor models, scale and motion timeline; no new animation requested."
+    },
+    {
+      "id": "shot-4",
+      "beat": "payoff",
+      "start": 10,
+      "end": 14,
+      "say": "وبعدها يرجع يمشي ثم يوقف.",
+      "scene_id": "approved-two-actor",
+      "visible_entities": [
+        "recipient",
+        "pusher",
+        "floor",
+        "back-wall",
+        "left-wall",
+        "right-wall",
+        "back-trim",
+        "bench-seat",
+        "bench-leg-l",
+        "bench-leg-r",
+        "cabinet",
+        "cabinet-top"
+      ],
+      "excluded_entities": [],
+      "action": "المشي والتوقف الموجودان",
+      "initial_state": "standing",
+      "final_state": "stopped",
+      "cutaway": false,
+      "camera": {
+        "framing": "wide",
+        "move": "pull",
+        "easing": "smoothstep",
+        "start": {
+          "position": [
+            -1.05,
+            5,
+            17
+          ],
+          "target": [
+            -1.05,
+            0.75,
+            0.35
+          ]
+        },
+        "end": {
+          "position": [
+            -1.05,
+            5,
+            18
+          ],
+          "target": [
+            -1.05,
+            0.75,
+            0.35
+          ]
+        }
+      },
+      "transition": "cut",
+      "sfx": [],
+      "continuity_notes": "Same existing actor models, scale and motion timeline; no new animation requested."
+    }
+  ]
+}

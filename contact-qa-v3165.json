@@ -1,0 +1,156 @@
+{
+  "audit": {
+    "pass": true,
+    "finite": true,
+    "coverage": true,
+    "samples": 841,
+    "failedFrames": 0,
+    "braceFrames": 150,
+    "handContactFailed": 0,
+    "maxHandGap": 0.002011182610880513,
+    "maxHandDrift": 2.570615780667135e-7,
+    "maxFloorDepth": 0.000004609912730796362,
+    "maxFootError": 0.000006602298096037758,
+    "maxSupportGap": 0,
+    "maxStepLift": 0.13398359242732835,
+    "maxAnkleError": 0.00000660090917171468,
+    "maxEndpointError": 2.7256999247801424e-7,
+    "maxStableBalance": 0,
+    "maxTransientBalance": 0.4808153531170771,
+    "minHeadClearance": 0.09214973226570689,
+    "maxPitch": 1.24,
+    "maxDrop": 0.34,
+    "crossingFrames": 0
+  },
+  "motion": {
+    "valid": true,
+    "samples": 841,
+    "maxStep": 0.02483220901760735,
+    "peakSpeed": 2.9798650821128927,
+    "peakSpeedJoint": "Palm2L",
+    "peakAcceleration": 20.50508133452601,
+    "peakAccelJoint": "LowerArmL",
+    "peakAngularSpeed": 6.914972275330502,
+    "peakAngularJoint": "LowerArmR",
+    "peakAngularAcceleration": 43.090649634227645,
+    "units": "m, m/s, m/s^2, rad/s, rad/s^2 (angular speed-magnitude change)",
+    "reviewFlags": [],
+    "reviewThresholdsAreHeuristic": true,
+    "visualApprovalRequired": true,
+    "warningEvents": 0,
+    "topEvents": []
+  },
+  "firstFailures": [],
+  "targets": [
+    [
+      -0.6877718448933937,
+      0.12315966796875,
+      -1.0781920688496656
+    ],
+    [
+      0.6764550585433315,
+      0.1216220703125,
+      -1.0855141267511415
+    ]
+  ],
+  "shift": -0.43,
+  "views": [
+    {
+      "time": 1.86,
+      "toeLift": [
+        -0.000004131215622232842,
+        0.1339945110105929
+      ],
+      "heelSlip": [
+        0.000004369101148610356,
+        0.000006373848514515149
+      ],
+      "contacts": [
+        0,
+        0
+      ],
+      "gaps": [
+        0.5124571873728929,
+        0.4896589559953447
+      ]
+    },
+    {
+      "time": 2.19,
+      "toeLift": [
+        0.03989674921379613,
+        0.001105536380749561
+      ],
+      "heelSlip": [
+        0.000005116915187527499,
+        0.000006439045060515122
+      ],
+      "contacts": [
+        0,
+        0
+      ],
+      "gaps": [
+        0.11666368833803598,
+        0.10395032116050873
+      ]
+    },
+    {
+      "time": 2.6,
+      "toeLift": [
+        0.06248610971955729,
+        -0.000004436676615315882
+      ],
+      "heelSlip": [
+        0.000005075016441572012,
+        0.000006508814057634519
+      ],
+      "contacts": [
+        3,
+        3
+      ],
+      "gaps": [
+        0.002011182610880513,
+        0.0019881598140253365
+      ]
+    },
+    {
+      "time": 2.6,
+      "toeLift": [
+        0.06248610971955729,
+        -0.000004436676615315882
+      ],
+      "heelSlip": [
+        0.000005075016441572012,
+        0.000006508814057634519
+      ],
+      "contacts": [
+        3,
+        3
+      ],
+      "gaps": [
+        0.002011182610880513,
+        0.0019881598140253365
+      ]
+    },
+    {
+      "time": 4.31,
+      "toeLift": [
+        -0.0000033963899215838644,
+        0.0523894395524174
+      ],
+      "heelSlip": [
+        0.00000506658625677461,
+        0.000006578948941500053
+      ],
+      "contacts": [
+        0,
+        0
+      ],
+      "gaps": [
+        0.16641458368061246,
+        0.15137144915863043
+      ]
+    }
+  ],
+  "errors": [],
+  "pass": true
+}

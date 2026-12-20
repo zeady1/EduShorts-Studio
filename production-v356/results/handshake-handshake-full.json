@@ -1,0 +1,734 @@
+{
+  "kind": "handshake",
+  "mode": "handshake",
+  "search": "full",
+  "plan": {
+    "pass": false,
+    "complete": true,
+    "samples": 601,
+    "failedFrames": 181,
+    "contactFrames": 181,
+    "contactFailed": 181,
+    "maxEndpointError": 3.1378745852570014e-7,
+    "maxIntersections": 0,
+    "maxBallDepth": 0,
+    "maxFootDrift": 5.551115123125783e-17,
+    "maxContactGap": 0.07460711840044003,
+    "score": 18176.39735442538
+  },
+  "frames": 120,
+  "failedFrames": 37,
+  "samples": [
+    {
+      "t": 0,
+      "tag": "ready",
+      "failures": []
+    },
+    {
+      "t": 0.08333333333333333,
+      "tag": "ready",
+      "failures": []
+    },
+    {
+      "t": 0.16666666666666666,
+      "tag": "ready",
+      "failures": []
+    },
+    {
+      "t": 0.25,
+      "tag": "ready",
+      "failures": []
+    },
+    {
+      "t": 0.3333333333333333,
+      "tag": "ready",
+      "failures": []
+    },
+    {
+      "t": 0.4166666666666667,
+      "tag": "ready",
+      "failures": []
+    },
+    {
+      "t": 0.5,
+      "tag": "ready",
+      "failures": []
+    },
+    {
+      "t": 0.5833333333333334,
+      "tag": "ready",
+      "failures": []
+    },
+    {
+      "t": 0.6666666666666666,
+      "tag": "ready",
+      "failures": []
+    },
+    {
+      "t": 0.75,
+      "tag": "ready",
+      "failures": []
+    },
+    {
+      "t": 0.8333333333333334,
+      "tag": "ready",
+      "failures": []
+    },
+    {
+      "t": 0.9166666666666666,
+      "tag": "ready",
+      "failures": []
+    },
+    {
+      "t": 1,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 1.0833333333333333,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 1.1666666666666667,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 1.25,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 1.3333333333333333,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 1.4166666666666667,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 1.5,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 1.5833333333333333,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 1.6666666666666667,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 1.75,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 1.8333333333333333,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 1.9166666666666667,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 2,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 2.0833333333333335,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 2.1666666666666665,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 2.25,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 2.3333333333333335,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 2.4166666666666665,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 2.5,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 2.5833333333333335,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 2.6666666666666665,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 2.75,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 2.8333333333333335,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 2.9166666666666665,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 3,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 3.0833333333333335,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 3.1666666666666665,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 3.25,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 3.3333333333333335,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 3.4166666666666665,
+      "tag": "approach",
+      "failures": []
+    },
+    {
+      "t": 3.5,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 3.5833333333333335,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 3.6666666666666665,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 3.75,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 3.8333333333333335,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 3.9166666666666665,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 4,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 4.083333333333333,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 4.166666666666667,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 4.25,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 4.333333333333333,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 4.416666666666667,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 4.5,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 4.583333333333333,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 4.666666666666667,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 4.75,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 4.833333333333333,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 4.916666666666667,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 5,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 5.083333333333333,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 5.166666666666667,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 5.25,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 5.333333333333333,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 5.416666666666667,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 5.5,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 5.583333333333333,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 5.666666666666667,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 5.75,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 5.833333333333333,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 5.916666666666667,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 6,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 6.083333333333333,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 6.166666666666667,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 6.25,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 6.333333333333333,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 6.416666666666667,
+      "tag": "shake",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 6.5,
+      "tag": "open",
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ]
+    },
+    {
+      "t": 6.583333333333333,
+      "tag": "open",
+      "failures": []
+    },
+    {
+      "t": 6.666666666666667,
+      "tag": "open",
+      "failures": []
+    },
+    {
+      "t": 6.75,
+      "tag": "open",
+      "failures": []
+    },
+    {
+      "t": 6.833333333333333,
+      "tag": "open",
+      "failures": []
+    },
+    {
+      "t": 6.916666666666667,
+      "tag": "open",
+      "failures": []
+    },
+    {
+      "t": 7,
+      "tag": "open",
+      "failures": []
+    },
+    {
+      "t": 7.083333333333333,
+      "tag": "open",
+      "failures": []
+    },
+    {
+      "t": 7.166666666666667,
+      "tag": "open",
+      "failures": []
+    },
+    {
+      "t": 7.25,
+      "tag": "open",
+      "failures": []
+    },
+    {
+      "t": 7.333333333333333,
+      "tag": "open",
+      "failures": []
+    },
+    {
+      "t": 7.416666666666667,
+      "tag": "withdraw",
+      "failures": []
+    },
+    {
+      "t": 7.5,
+      "tag": "withdraw",
+      "failures": []
+    },
+    {
+      "t": 7.583333333333333,
+      "tag": "withdraw",
+      "failures": []
+    },
+    {
+      "t": 7.666666666666667,
+      "tag": "withdraw",
+      "failures": []
+    },
+    {
+      "t": 7.75,
+      "tag": "withdraw",
+      "failures": []
+    },
+    {
+      "t": 7.833333333333333,
+      "tag": "withdraw",
+      "failures": []
+    },
+    {
+      "t": 7.916666666666667,
+      "tag": "withdraw",
+      "failures": []
+    },
+    {
+      "t": 8,
+      "tag": "withdraw",
+      "failures": []
+    },
+    {
+      "t": 8.083333333333334,
+      "tag": "withdraw",
+      "failures": []
+    },
+    {
+      "t": 8.166666666666666,
+      "tag": "withdraw",
+      "failures": []
+    },
+    {
+      "t": 8.25,
+      "tag": "withdraw",
+      "failures": []
+    },
+    {
+      "t": 8.333333333333334,
+      "tag": "withdraw",
+      "failures": []
+    },
+    {
+      "t": 8.416666666666666,
+      "tag": "withdraw",
+      "failures": []
+    },
+    {
+      "t": 8.5,
+      "tag": "withdraw",
+      "failures": []
+    },
+    {
+      "t": 8.583333333333334,
+      "tag": "withdraw",
+      "failures": []
+    },
+    {
+      "t": 8.666666666666666,
+      "tag": "withdraw",
+      "failures": []
+    },
+    {
+      "t": 8.75,
+      "tag": "withdraw",
+      "failures": []
+    },
+    {
+      "t": 8.833333333333334,
+      "tag": "withdraw",
+      "failures": []
+    },
+    {
+      "t": 8.916666666666666,
+      "tag": "withdraw",
+      "failures": []
+    },
+    {
+      "t": 9,
+      "tag": "rest",
+      "failures": []
+    },
+    {
+      "t": 9.083333333333334,
+      "tag": "rest",
+      "failures": []
+    },
+    {
+      "t": 9.166666666666666,
+      "tag": "rest",
+      "failures": []
+    },
+    {
+      "t": 9.25,
+      "tag": "rest",
+      "failures": []
+    },
+    {
+      "t": 9.333333333333334,
+      "tag": "rest",
+      "failures": []
+    },
+    {
+      "t": 9.416666666666666,
+      "tag": "rest",
+      "failures": []
+    },
+    {
+      "t": 9.5,
+      "tag": "rest",
+      "failures": []
+    },
+    {
+      "t": 9.583333333333334,
+      "tag": "rest",
+      "failures": []
+    },
+    {
+      "t": 9.666666666666666,
+      "tag": "rest",
+      "failures": []
+    },
+    {
+      "t": 9.75,
+      "tag": "rest",
+      "failures": []
+    },
+    {
+      "t": 9.833333333333334,
+      "tag": "rest",
+      "failures": []
+    },
+    {
+      "t": 9.916666666666666,
+      "tag": "rest",
+      "failures": []
+    }
+  ]
+}

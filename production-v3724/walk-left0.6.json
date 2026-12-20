@@ -1,0 +1,91 @@
+{
+  "id": "left0.6",
+  "mode": "cached",
+  "frames": 720,
+  "walkSlip": 0.00001635552524840484,
+  "walkIntersections": 0,
+  "transitionJump": 0.00030975845657188635,
+  "walkSpeed": 3.6760527827475062,
+  "walkSpeedFrame": {
+    "i": 532,
+    "part": 13,
+    "gait": {
+      "blend": 0.8278410065157752,
+      "phase": 0.371,
+      "displacement": 0.27074618108105153,
+      "travel": [
+        -0.007752641141385214,
+        0.2706351623963642
+      ],
+      "supportWeights": [
+        1,
+        0
+      ],
+      "rootResidual": 0
+    }
+  },
+  "walkAngular": 4.999833369317055,
+  "handMin": 0.10242552534982874,
+  "walkWorst": {
+    "i": 539,
+    "support": {
+      "footL": {
+        "contacts": 15,
+        "continuingContacts": 15,
+        "slip": 0.00001635552524840484,
+        "clearance": 0
+      },
+      "footR": {
+        "contacts": 0,
+        "continuingContacts": 0,
+        "slip": 0,
+        "clearance": 0.03957625065290299
+      },
+      "handR": {
+        "contacts": 0,
+        "continuingContacts": 0,
+        "slip": 0,
+        "clearance": 0.42408272378434453
+      },
+      "handL": {
+        "contacts": 0,
+        "continuingContacts": 0,
+        "slip": 0,
+        "clearance": 0.5284386388730442
+      }
+    }
+  },
+  "walkDistance": 1.5855804476215254,
+  "travel": [
+    -0.004952524199678399,
+    1.5855727130547272
+  ],
+  "depth": 5.777292422237679e-9,
+  "gap": 5.978733960281817e-16,
+  "extent": 0.8042080731515001,
+  "slip": 0.0009100877682205638,
+  "intersections": 0,
+  "recoveryIntersections": 0,
+  "pairs": {},
+  "v": 3.6760527827475062,
+  "w": 4.999833369317055,
+  "accel": 154.01482712272013,
+  "stance": 0.00007360484634855169,
+  "maxDiff": 0,
+  "maxRotationDiff": 0,
+  "gates": {
+    "handsClear": true,
+    "walkDistance": true,
+    "transition": true,
+    "floor": true,
+    "joint": true,
+    "framing": true,
+    "slip": true,
+    "surface": true,
+    "speed": true,
+    "angular": true,
+    "stance": true
+  },
+  "pass": true,
+  "scope": "CPU GLB native vertex audit, cached fall + recovery then native Walking at 60 Hz; framing only checked before walking. Adjacent groups excluded; no exhaustive containment or inter-frame tests; no rendered visual."
+}

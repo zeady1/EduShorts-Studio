@@ -1,0 +1,140 @@
+{
+  "version": "3.48-turnaround-contact-anchor-candidate",
+  "pass": true,
+  "baselineFilesUnchanged": 846,
+  "changedBaselineFiles": [],
+  "paidServiceCalls": 0,
+  "regression": {
+    "passed": 9,
+    "total": 9
+  },
+  "frontRegression": {
+    "pass": true,
+    "checks": 101998,
+    "samples": 838,
+    "styleCounts": {
+      "cartoon": 419,
+      "advanced-stickman": 419
+    },
+    "maxProjectedAnchorGapNDC": 7.620453747538565e-08,
+    "maxTargetAxisErrorDegrees": 2.2263692832568243e-05,
+    "wavePeakSamples": 136,
+    "handPoses": [
+      "relaxed",
+      "open",
+      "fist",
+      "point",
+      "thumbs-up",
+      "grip",
+      "handshake",
+      "flat",
+      "pinch"
+    ],
+    "scope": "2D projected anchors and authored front-facing wave only; no proof of new body physical contacts, skinning, 4 views or visual approval."
+  },
+  "viewAndContactProjection": {
+    "pass": true,
+    "checks": 3480,
+    "viewSamples": 146,
+    "contactSamples": 480,
+    "viewCategories": [
+      "back",
+      "quarter-back",
+      "side",
+      "quarter",
+      "front"
+    ],
+    "maxLegacyProjectedAnchorGapNDC": 0.3511076806514802,
+    "maxContactProjectedAnchorGapNDC": 3.025261030450687e-08,
+    "scope": "Angle artwork selection, projected continuity, and opt-in exact wrist/ankle projection only. No physical grip, handshake, furniture clearance or new collider certification."
+  },
+  "renders": [
+    {
+      "file": "EduShorts-V3.48-Cartoon-Turn.mp4",
+      "geometryQA": {
+        "nonfinite": 0,
+        "framingFailures": 0,
+        "visibleMin": 29,
+        "frames": 144,
+        "duration": 12,
+        "style": "cartoon"
+      },
+      "media": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 360,
+            "height": 640,
+            "r_frame_rate": "12/1",
+            "nb_frames": "144"
+          }
+        ],
+        "format": {
+          "duration": "12.000000"
+        }
+      }
+    },
+    {
+      "file": "EduShorts-V3.48-Stickman-Turn.mp4",
+      "geometryQA": {
+        "nonfinite": 0,
+        "framingFailures": 0,
+        "visibleMin": 29,
+        "frames": 144,
+        "duration": 12,
+        "style": "advanced-stickman"
+      },
+      "media": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 360,
+            "height": 640,
+            "r_frame_rate": "12/1",
+            "nb_frames": "144"
+          }
+        ],
+        "format": {
+          "duration": "12.000000"
+        }
+      }
+    },
+    {
+      "file": "EduShorts-V3.48-Sleep24-Preview.mp4",
+      "geometryQA": {
+        "nonfinite": 0,
+        "framingFailures": 0,
+        "visibleMin": 17,
+        "frames": 900,
+        "duration": 60,
+        "style": "cartoon"
+      },
+      "media": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 360,
+            "height": 640,
+            "r_frame_rate": "15/1",
+            "nb_frames": "900"
+          }
+        ],
+        "format": {
+          "duration": "60.000000"
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "Discrete view switches; rear-quarter reuses rear artwork; front expressions only; side/back hands still use prior art",
+    "Contact mode verifies projection only; physical grip, handshake, push, furniture and stairs not certified for new artwork",
+    "Rigby2D retarget and real voice/caption alignment remain pending",
+    "No user-PC performance test; no final visual approval"
+  ]
+}

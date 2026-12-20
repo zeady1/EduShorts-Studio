@@ -1,0 +1,23 @@
+{
+  "pass": true,
+  "checks": 922,
+  "plan": {
+    "pass": true,
+    "words": 20,
+    "shots": 4,
+    "duration": 14,
+    "warnings": [
+      "Draft timestamps: no narration alignment, not production-ready",
+      "Editorial verification pending"
+    ]
+  },
+  "framing": {
+    "samples": 420,
+    "maxX": 0.7850675944332219,
+    "minY": -0.2171477949049564,
+    "maxY": 0.35289370882697885,
+    "failedFrames": 0,
+    "scope": "30 fps sampled AABB from approved left0.8 baseline, not rendered frames or occlusion"
+  },
+  "capability": "3D existing motion; draft timestamps, no audio, cutaway or 2D rig; browser and user PC not tested"
+}

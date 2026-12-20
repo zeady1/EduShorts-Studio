@@ -1,0 +1,209 @@
+{
+  "version": "3.23-live-candidate",
+  "preservedFiles": 523,
+  "changedOriginalFiles": [],
+  "freshRapierCases": [
+    {
+      "id": "left0.6",
+      "physicsPass": true,
+      "settledAt": 3.1,
+      "steps": 15361,
+      "clip": "left0.6",
+      "mode": "aligned-reference",
+      "fit": {
+        "maxPos": 0,
+        "maxAngle": 0,
+        "yaw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      },
+      "depth": 0.00100058624033246,
+      "gap": 7.46172565949462e-07,
+      "speed": 2.5024661784749527,
+      "angular": 4.7743603578959055,
+      "standing": true,
+      "handOffExact": true,
+      "pass": true,
+      "ms": 25577.020287
+    },
+    {
+      "id": "left0.8",
+      "physicsPass": true,
+      "settledAt": 3.1666666666666665,
+      "steps": 15361,
+      "clip": "left0.8",
+      "mode": "aligned-reference",
+      "fit": {
+        "maxPos": 0,
+        "maxAngle": 2.9802322387695312e-08,
+        "yaw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      },
+      "depth": 0.0010074160056877945,
+      "gap": 2.952675494712851e-07,
+      "speed": 2.936386226243635,
+      "angular": 6.463520462272573,
+      "standing": true,
+      "handOffExact": true,
+      "pass": true,
+      "ms": 17720.279130000003
+    },
+    {
+      "id": "left1.05",
+      "physicsPass": true,
+      "settledAt": 3.216666666666667,
+      "steps": 15361,
+      "clip": "left1.05",
+      "mode": "aligned-reference",
+      "fit": {
+        "maxPos": 0,
+        "maxAngle": 0,
+        "yaw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      },
+      "depth": 0.0009984725521442195,
+      "gap": 5.462037976530299e-06,
+      "speed": 2.825169661286948,
+      "angular": 7.8466825742176995,
+      "standing": true,
+      "handOffExact": true,
+      "pass": true,
+      "ms": 31934.108737
+    },
+    {
+      "id": "right0.6",
+      "physicsPass": true,
+      "settledAt": 3.1,
+      "steps": 15361,
+      "clip": "right0.6",
+      "mode": "aligned-reference",
+      "fit": {
+        "maxPos": 0,
+        "maxAngle": 0,
+        "yaw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      },
+      "depth": 0.000997410136858029,
+      "gap": 4.357380424756143e-07,
+      "speed": 2.503814318627672,
+      "angular": 5.095760533685433,
+      "standing": true,
+      "handOffExact": true,
+      "pass": true,
+      "ms": 30851.191128000002
+    },
+    {
+      "id": "right0.8",
+      "physicsPass": true,
+      "settledAt": 3.1666666666666665,
+      "steps": 15361,
+      "clip": "right0.8",
+      "mode": "aligned-reference",
+      "fit": {
+        "maxPos": 0,
+        "maxAngle": 0,
+        "yaw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      },
+      "depth": 0.0013952780814665833,
+      "gap": 3.795957603584626e-07,
+      "speed": 2.9220007408859265,
+      "angular": 6.593438305274922,
+      "standing": true,
+      "handOffExact": true,
+      "pass": true,
+      "ms": 31580.440443000003
+    },
+    {
+      "id": "right1.05",
+      "physicsPass": true,
+      "settledAt": 3.216666666666667,
+      "steps": 15361,
+      "clip": "right1.05",
+      "mode": "aligned-reference",
+      "fit": {
+        "maxPos": 0,
+        "maxAngle": 0,
+        "yaw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      },
+      "depth": 0.0013413076707864124,
+      "gap": 5.437367866785612e-07,
+      "speed": 2.977101187131982,
+      "angular": 7.579547716122373,
+      "standing": true,
+      "handOffExact": true,
+      "pass": true,
+      "ms": 30039.494857
+    }
+  ],
+  "freshPhysicsSteps": 92166,
+  "poseRegression": {
+    "pass": true,
+    "checks": 86628,
+    "cases": 18,
+    "log": "left0.6 original: true floor=0.00100 gap=0.00000 speed=2.50 angular=4.77 stand=true\nleft0.6 aligned: true floor=0.00100 gap=0.00000 speed=2.19 angular=4.77 stand=true\nleft0.6 blend: true floor=0.00100 gap=0.00000 speed=2.19 angular=4.77 stand=true\nleft0.8 original: true floor=0.00101 gap=0.00000 speed=2.94 angular=6.46 stand=true\nleft0.8 aligned: true floor=0.00101 gap=0.00000 speed=2.94 angular=6.46 stand=true\nleft0.8 blend: true floor=0.00101 gap=0.00000 speed=2.94 angular=6.46 stand=true\nleft1.05 original: true floor=0.00100 gap=0.00001 speed=2.83 angular=7.85 stand=true\nleft1.05 aligned: true floor=0.00100 gap=0.00000 speed=2.83 angular=7.85 stand=true\nleft1.05 blend: true floor=0.00100 gap=0.00000 speed=2.83 angular=7.85 stand=true\nright0.6 original: true floor=0.00100 gap=0.00000 speed=2.50 angular=5.10 stand=true\nright0.6 aligned: true floor=0.00100 gap=0.00000 speed=2.03 angular=5.10 stand=true\nright0.6 blend: true floor=0.00100 gap=0.00000 speed=2.03 angular=5.10 stand=true\nright0.8 original: true floor=0.00140 gap=0.00000 speed=2.92 angular=6.59 stand=true\nright0.8 aligned: true floor=0.00100 gap=0.00000 speed=2.92 angular=6.59 stand=true\nright0.8 blend: true floor=0.00100 gap=0.00000 speed=2.92 angular=6.59 stand=true\nright1.05 original: true floor=0.00134 gap=0.00000 speed=2.98 angular=7.58 stand=true\nright1.05 aligned: true floor=0.00098 gap=0.00000 speed=2.98 angular=7.58 stand=true\nright1.05 blend: true floor=0.00098 gap=0.00000 speed=2.98 angular=7.58 stand=true\nchecks 86628 pass true\n"
+  },
+  "browser": {
+    "pass": false,
+    "blocker": "ERR_BLOCKED_BY_ADMINISTRATOR; local server port was also already occupied; no rendered review"
+  },
+  "walkingIntegrated": false,
+  "freshNativeMeshAudit": false,
+  "interactiveRealtime": false,
+  "releaseApproved": false,
+  "scope": "six deterministic side falls, fresh physics generated offline before animation playback. Recorded assisted-origin recovery; no runtime get-up torque. No arbitrary fall or terrain certification."
+}

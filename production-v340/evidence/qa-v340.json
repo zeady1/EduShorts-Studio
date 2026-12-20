@@ -1,0 +1,100 @@
+{
+  "version": "3.40-character-body-refinement-candidate",
+  "status": "PASS_WITH_LIMITATIONS",
+  "baseline": {
+    "archive": "EduShorts-v3.39-integrated-preview-candidate.zip",
+    "files": 772,
+    "unchanged": 772,
+    "modified": [],
+    "missing": []
+  },
+  "newCharacter": {
+    "pass": true,
+    "checks": 6056,
+    "samples": 1008,
+    "profiles": 4,
+    "parts": 86,
+    "clips": [
+      "Idle",
+      "Wave",
+      "Walking",
+      "Sitting",
+      "Standing",
+      "Death",
+      "ThumbsUp"
+    ],
+    "views": [
+      "front",
+      "side-left",
+      "back",
+      "side-right"
+    ],
+    "scope": "native GLB pose read-only and finite vector transforms; not contact, Rigby runtime or full motion/physics certification"
+  },
+  "regression": {
+    "passed": 9,
+    "total": 9,
+    "pass": true
+  },
+  "rigbyAdapterMock": {
+    "pass": true,
+    "checks": 25,
+    "scope": "adapter geometry transfer, single Three renderer path, native joint retarget contract, scaling, disposal; fake Rigby mesh data, not browser runtime certification"
+  },
+  "render": {
+    "qa": {
+      "nonfinite": 0,
+      "framingFailures": 0,
+      "visibleMin": 87,
+      "frames": 900,
+      "duration": 60,
+      "style": "cartoon"
+    },
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 360,
+          "height": 640,
+          "avg_frame_rate": "15/1",
+          "nb_frames": "900"
+        }
+      ],
+      "format": {
+        "duration": "60.000000"
+      }
+    },
+    "secondsElapsedLinux": 31.85,
+    "maxResidentSetKBReported": 270976,
+    "audio": false,
+    "story": "same structured V3.39 Sleep24 storyboard",
+    "visualReview": "sampled rendered frames inspected; body silhouette improved relative to V3.39, art approval pending"
+  },
+  "preservation": "existing camera, physics, motion, renderer, environment and dependency files unchanged",
+  "limitations": [
+    "New character uses native GLB-driven planar vector meshes, not a live Rigby2D character. Rigby import, real retargeting and browser export remain unverified.",
+    "Native bone transforms invariant in 1008 sampled poses; visible dimensions changed and physical contacts/grip/sit and multi-character occlusion are not certified.",
+    "Character proportions are constrained by original robot-derived skeleton.",
+    "No Windows performance test. No final voice/caption synchronization."
+  ],
+  "newFiles": [
+    "README-V340-AR.md",
+    "production-v340/build.mjs",
+    "production-v340/character.mjs",
+    "production-v340/evidence/qa-v340.json",
+    "production-v340/evidence/v340-character-qa.json",
+    "production-v340/evidence/v340-regression.json",
+    "production-v340/evidence/v340-rigby-qa.json",
+    "production-v340/export-body-sheet.mjs",
+    "production-v340/export-story.mjs",
+    "production-v340/outputs/EduShorts-V3.40-Before-After.jpg",
+    "production-v340/outputs/EduShorts-V3.40-Character-Sheet.jpg",
+    "production-v340/outputs/EduShorts-V3.40-Sleep24-Preview.mp4",
+    "production-v340/sample.json",
+    "production-v340/test-character.mjs",
+    "start-v340.ps1"
+  ]
+}

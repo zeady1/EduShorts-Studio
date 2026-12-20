@@ -1,0 +1,22 @@
+import assert from 'node:assert/strict';
+import {fitFingers,knobLoss,rankFits,gripSummary,rankPaths} from './push-grip.mjs';
+const m=(gap=0,overlap=0)=>({gaps:[gap,0,0,0,0],normals:[[0,0,1],[0,0,1],[1,0,0],[0,0,-1],[0,0,-1]],depth:0,contacts:gap>.003?3:4,palmGap:0,crossings:overlap,pathCrossings:0,anchorMiss:0});
+let n=0;function check(c,msg){assert.ok(c,msg);n++;}
+check(knobLoss(m(.03))>knobLoss(m()),'penalize visibly loose fingers');
+check(rankFits({m:m()},{m:m(.03)})<0,'prefer tighter fit');
+check(rankFits({m:m()},{m:m(0,1)})<0,'reject intersecting fingers');
+const seed=Array(16).fill(0);seed[12]=.187;seed[13]=.985;seed[14]=.188;seed[15]=.42;
+const evaluate=x=>m(Math.abs(x[0]-.31)*.1);
+const result=fitFingers(seed,evaluate);
+check(result.score<knobLoss(evaluate(seed)),'refit improves synthetic gap');
+check(result.x.slice(12).every((v,i)=>v===seed[i+12]),'fixed anchor');
+check(seed[0]===0,'seed not mutated');
+check(result.x.slice(0,12).every((v,i)=>Math.abs(v)<=(i%3===2?.55:1.65)),'joint bounds');
+const s={engaged:true,contact:true,strict:true,metrics:[m(),m()]},g=gripSummary([s,{...s,engaged:false,metrics:[m(.1)]}]);
+check(g.heldFrames===1&&g.missingContact===0&&g.maxFingerGap===0,'held-frame metrics exclude approach');
+const a={audit:{geometryPass:true,physical:0,missingContactFrames:0,strictGripFrames:0,maxDepth:0},gripAudit:g};
+const b={...a,audit:{...a.audit,geometryPass:false,physical:1}};
+check(rankPaths(a,b)<0,'physical gate cannot be traded for grip');
+const c={...a,audit:{...a.audit,strictGripFrames:1}};
+check(rankPaths(a,c)<0,'strict grip prioritized');
+console.log(`PASS: ${n} synthetic grip-specific assertions (not real model)`);

@@ -1,0 +1,122 @@
+{
+  "version": "3.39-integrated-preview-candidate",
+  "overall": "PARTIAL_PASS_NOT_RELEASE",
+  "base": "V3.36.1 archive + V3.36.4 occlusion runtime patch",
+  "baseline": {
+    "files": 756,
+    "changed": [
+      "production-v336/runtime/main.js"
+    ],
+    "unchanged": 755
+  },
+  "legacy_regression": {
+    "baselineRegression": "PASS",
+    "rigbyThreeAdapterContract": "PASS",
+    "originalFilesUnchanged": "PASS",
+    "noPixiRendererCreatedByAdapter": "PASS",
+    "browserRigbyRuntime": "NOT_RUN_HERE",
+    "customEduShortsRigImport": "PENDING",
+    "nativeGLBToRigbyRetarget": "MOCK_CONTRACT_ONLY",
+    "offlineMP4Export": "NOT_IMPLEMENTED"
+  },
+  "v337": {
+    "cartoon": {
+      "nonfinite": 0,
+      "framingFailures": 0,
+      "visibleMin": 120,
+      "frames": 900,
+      "duration": 60,
+      "style": "cartoon"
+    },
+    "classic": {
+      "nonfinite": 0,
+      "framingFailures": 0,
+      "visibleMin": 41,
+      "frames": 75,
+      "duration": 5,
+      "style": "classic-stickman"
+    },
+    "advanced": {
+      "nonfinite": 0,
+      "framingFailures": 0,
+      "visibleMin": 47,
+      "frames": 75,
+      "duration": 5,
+      "style": "advanced-stickman"
+    },
+    "rigbyOriginalNativeRetarget": "NOT_TESTED",
+    "scope": "GLB native clips and flat presentation, not physical interaction certification"
+  },
+  "v338": {
+    "video": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 360,
+          "height": 640,
+          "avg_frame_rate": "15/1",
+          "nb_frames": "900"
+        }
+      ],
+      "format": {
+        "duration": "60.000000"
+      }
+    },
+    "sfxPreview": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 360,
+          "height": 640,
+          "avg_frame_rate": "15/1",
+          "nb_frames": "900"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408"
+        }
+      ],
+      "format": {
+        "duration": "60.000000"
+      }
+    },
+    "shots": 12,
+    "environmentPresets": 4,
+    "claimsSources": [
+      "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
+      "https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod3/03.html",
+      "https://pubmed.ncbi.nlm.nih.gov/22044791/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204879/"
+    ],
+    "timing": "draft",
+    "structuredStoryboardOnly": true
+  },
+  "v339": {
+    "syntheticAudioMix": {
+      "pass": true,
+      "words": 2,
+      "duration": 3.0,
+      "timingStatus": "synthetic-test",
+      "speechCertified": false
+    },
+    "narration": "NOT_GENERATED; account billing tier unverified; no paid call",
+    "sfx": "locally synthesized",
+    "actualWordAlignment": "NOT_TESTED"
+  },
+  "blockers": [
+    "V3.36.4 browser occlusion retest on Windows not supplied",
+    "Rigby original art live bone map, retarget, multi-actor occlusion and export not certified",
+    "Full physical sit/grip/carry and pusher floor issue remain",
+    "Existing procedural cartoon artwork needs visual approval",
+    "No live benchmark on Windows for the new video",
+    "No automatic arbitrary text-to-scenes or genuine speech synchronization"
+  ]
+}

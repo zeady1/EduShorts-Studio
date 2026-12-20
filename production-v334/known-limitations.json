@@ -1,0 +1,47 @@
+{
+  "version": "3.34",
+  "status": "silent-batch-candidate; not final production sign-off",
+  "audio": "intentionally deferred",
+  "passed": {
+    "quick_regression_suite": "8/8 tests",
+    "new_adapter_assertions": 483,
+    "environment_presets": 15,
+    "environment_style_assertions": 350,
+    "environment_placement_assertions": 20,
+    "sit_state_synthetic_assertions": 139281,
+    "seat_support_synthetic_assertions": 12,
+    "contact_walk_extended_manual": true,
+    "main_video": {"duration_seconds": 14, "frames": 420, "fps": 30, "resolution": "540x960", "audio": false},
+    "balance_cutaway": {"duration_seconds": 3, "frames": 90, "fps": 30, "resolution": "540x960", "audio": false}
+  },
+  "known_failures_or_unverified": [
+    {
+      "test": "production-v326/test-pusher.mjs",
+      "status": "known inherited failure",
+      "details": "Both directions report maxFloor approximately 0.1204 m and fail the legacy 0.003 m floor-clearance gate. The pusher engine was not modified in this batch."
+    },
+    {
+      "test": "production-v327/test-two-actor.mjs",
+      "status": "not completed",
+      "details": "The exhaustive test exceeded the available execution window; no new pass claim is made for it."
+    },
+    {
+      "test": "native WebGL browser viewer",
+      "status": "not verified",
+      "details": "A V3.34 preview page and adapter are included, but this environment did not run the native browser/WebGL path."
+    },
+    {
+      "test": "user Windows PC performance",
+      "status": "not measured",
+      "details": "No benchmark was run on the user's i5/GeForce 210 machine."
+    }
+  ],
+  "remaining_non_audio_work": [
+    "final bespoke character art and consistent multi-angle 2D sprite sheets",
+    "full rendered sit, grip, carry and prop interaction scenes",
+    "exact per-pixel 2D/3D contact and exhaustive two-character collision certification",
+    "arbitrary free-text-to-storyboard and scene generation",
+    "native browser playback verification and user-PC benchmark",
+    "scientific fact review and editorial approval"
+  ]
+}

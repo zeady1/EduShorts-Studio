@@ -1,0 +1,4 @@
+V3.18.4 — diagnostic hard-contact / distal inertia calibration (not approved)
+Run node test-ragdoll-v3184.mjs then node run-ragdoll-v3184.mjs.
+Report: ragdoll-v3184-qa.json. No changes to inherited files.
+Original 15 cuboids, 65 kg, original joint anchors and limits, original handoff, exact original QA thresholds. Six candidate profiles, six direction/friction tests per profile until first universal pass. Independent 1 kg and 65 kg contact probes report raw depth and are diagnostic only. Rapier contact stiffness, prediction distance and internal PGS sweeps are calibrated. Distal inertial tensor is calibrated within cuboid bounds while mass and geometry are unchanged; actual mass properties checked upon release. No external predictive impulses or skins. No native mesh/get-up integration or human biomechanics validation. No runtime test in build environment.

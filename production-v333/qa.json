@@ -1,0 +1,105 @@
+{
+  "version": "3.33-silent-production-candidate",
+  "pass": true,
+  "scope": "Tested silent visual proof and separate cutaway, not full production approval",
+  "inheritedFiles": 637,
+  "inheritedChanged": [],
+  "tests": {
+    "new": {
+      "pass": true,
+      "checks": 1742
+    },
+    "oldRig": {
+      "pass": true,
+      "checks": 5047
+    },
+    "oldCamera": {
+      "pass": true,
+      "checks": 922
+    },
+    "oldEnvironment": {
+      "pass": true,
+      "checks": 350
+    },
+    "oldPlacement": {
+      "pass": true,
+      "checks": 20
+    }
+  },
+  "totalChecks": 8081,
+  "fullScene": {
+    "frames": 420,
+    "maxExtent": 0.8651695809605914,
+    "nonfinite": 0,
+    "source": "measured-proxy-impact",
+    "case": "left0.8",
+    "exactHandoff": true
+  },
+  "video": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 540,
+        "height": 960,
+        "r_frame_rate": "30/1",
+        "nb_frames": "420"
+      }
+    ],
+    "format": {
+      "duration": "14.000000"
+    }
+  },
+  "cutaway": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 540,
+        "height": 960,
+        "r_frame_rate": "30/1",
+        "nb_frames": "90"
+      }
+    ],
+    "format": {
+      "duration": "3.000000"
+    }
+  },
+  "sequence": {
+    "pass": true,
+    "clips": 2,
+    "duration": 17,
+    "audio": false
+  },
+  "oneCommand": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 540,
+        "height": 960,
+        "r_frame_rate": "30/1",
+        "nb_frames": "420"
+      }
+    ],
+    "format": {
+      "duration": "14.000000"
+    }
+  },
+  "decodePassed": true,
+  "audioDeferred": true,
+  "limits": [
+    "One actual physical case left0.8, measured proxy impulse, not full two-body dynamics",
+    "2D visual floor contact, occlusion and grip not certified; stylized prototype",
+    "Draft captions not aligned with audio",
+    "Cutaway illustrative, not fluid simulation",
+    "No native browser or user PC benchmark",
+    "No arbitrary-script automatic scene generation or sit/grasp/carry integration in 2D",
+    "CPU preview lacks full texture mapping, cast shadows and post-processing"
+  ]
+}

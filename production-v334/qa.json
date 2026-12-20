@@ -1,0 +1,163 @@
+{
+  "version": "3.34-full-silent-batch-candidate",
+  "pass": true,
+  "buildMode": "validated-cached-preview",
+  "plan": {
+    "pass": true,
+    "words": 20,
+    "shots": 4,
+    "duration": 14,
+    "warnings": [
+      "Draft timestamps: no narration alignment, not production-ready",
+      "Editorial verification pending"
+    ],
+    "visualMode": "2d-in-3d",
+    "audioDeferred": true,
+    "actionKeys": [
+      "approach",
+      "fall",
+      "recover",
+      "walk-stop"
+    ]
+  },
+  "visualMode": "2d-in-3d",
+  "audioDeferred": true,
+  "artwork": {
+    "type": "illustrated flat 2D meshes",
+    "nativeMotionSource": "existing GLB skeleton",
+    "perLimbDepth": true,
+    "facialFeatures": true,
+    "expressions": [
+      "neutral",
+      "surprised",
+      "happy",
+      "angry"
+    ]
+  },
+  "renderer": {
+    "workingResolution": "main cached 360x640; cutaway cached 360x640",
+    "deliveryResolution": "540x960 H.264",
+    "fps": 30,
+    "softContactShadows": true,
+    "depthOrderAgainst3DWorld": "per-triangle z-buffer in the included validated preview; per-part painter approximation only in the optional quick rebuild"
+  },
+  "outputs": {
+    "main": {
+      "file": "EduShorts-V3.34-Full-Silent-Preview.mp4",
+      "codec": "h264",
+      "width": 540,
+      "height": 960,
+      "fps": "30/1",
+      "frames": 420,
+      "duration": 14,
+      "audio": false
+    },
+    "balanceCutaway": {
+      "file": "EduShorts-V3.34-Balance-Cutaway.mp4",
+      "codec": "h264",
+      "width": 540,
+      "height": 960,
+      "fps": "30/1",
+      "frames": 90,
+      "duration": 3,
+      "audio": false
+    }
+  },
+  "limits": [
+    "The 2D art is a procedural illustrated prototype, not final bespoke character artwork.",
+    "The quick rebuild uses a low-resolution CPU painter preview upscaled to 540x960; the included cached main preview was rendered with the 360x640 CPU depth raster.",
+    "No native WebGL/browser verification in this environment.",
+    "No benchmark on the user PC.",
+    "Sit/grasp/carry adapters reuse existing pose states and native hand bones; not all actions have a finished rendered scene.",
+    "Caption times remain draft because audio is deferred.",
+    "Scientific fact review remains editorial input."
+  ],
+  "userPCBenchmark": "not measured",
+  "regressionSuite": {
+    "pass": true,
+    "passed": 8,
+    "total": 8,
+    "results": [
+      {
+        "file": "production-v334/test.mjs",
+        "label": "new 2D/interaction/camera/cutaway adapters",
+        "pass": true
+      },
+      {
+        "file": "production-v333/test.mjs",
+        "label": "previous 2D/cutaway/story baseline",
+        "pass": true
+      },
+      {
+        "file": "production-v322/test.mjs",
+        "label": "recovery regression",
+        "pass": true
+      },
+      {
+        "file": "production-v324/test-walk.mjs",
+        "label": "walk regression",
+        "pass": true
+      },
+      {
+        "file": "environment-v330/test.mjs",
+        "label": "environment styling regression",
+        "pass": true
+      },
+      {
+        "file": "environment-v330/test-placement.mjs",
+        "label": "environment placement regression",
+        "pass": true
+      },
+      {
+        "file": "test-sit.mjs",
+        "label": "sit-state synthetic regression",
+        "pass": true
+      },
+      {
+        "file": "test-seat-support.mjs",
+        "label": "seat-support synthetic regression",
+        "pass": true
+      }
+    ]
+  },
+  "extendedChecks": {
+    "contactWalkManualPass": true,
+    "contactWalkScope": "Native GLB contact-triggered fall, recovery, native walking, and geometry audit; not full second-actor audit."
+  },
+  "baselinePreservation": {
+    "v333Files": 651,
+    "missing": 0,
+    "modified": 0,
+    "method": "SHA-256 comparison against every file in V3.33 archive"
+  },
+  "knownLimitations": [
+    {
+      "test": "production-v326/test-pusher.mjs",
+      "status": "known inherited failure",
+      "details": "Both directions report maxFloor approximately 0.1204 m and fail the legacy 0.003 m floor-clearance gate. The pusher engine was not modified in this batch."
+    },
+    {
+      "test": "production-v327/test-two-actor.mjs",
+      "status": "not completed",
+      "details": "The exhaustive test exceeded the available execution window; no new pass claim is made for it."
+    },
+    {
+      "test": "native WebGL browser viewer",
+      "status": "not verified",
+      "details": "A V3.34 preview page and adapter are included, but this environment did not run the native browser/WebGL path."
+    },
+    {
+      "test": "user Windows PC performance",
+      "status": "not measured",
+      "details": "No benchmark was run on the user's i5/GeForce 210 machine."
+    }
+  ],
+  "remainingNonAudioWork": [
+    "final bespoke character art and consistent multi-angle 2D sprite sheets",
+    "full rendered sit, grip, carry and prop interaction scenes",
+    "exact per-pixel 2D/3D contact and exhaustive two-character collision certification",
+    "arbitrary free-text-to-storyboard and scene generation",
+    "native browser playback verification and user-PC benchmark",
+    "scientific fact review and editorial approval"
+  ]
+}

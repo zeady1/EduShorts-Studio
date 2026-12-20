@@ -1,0 +1,98 @@
+{
+  "id": "left0.8",
+  "mode": "fresh",
+  "physicsPass": true,
+  "geometryPass": true,
+  "impactImpulse": 7.854545902401753,
+  "energyGain": 0.012521289663093738,
+  "physicsSteps": 15361,
+  "exactHandoff": true,
+  "clip": "left0.8",
+  "frames": 720,
+  "walkSlip": 0.00006095091367176068,
+  "walkIntersections": 0,
+  "transitionJump": 0.0003101246390263693,
+  "walkSpeed": 3.681467436100459,
+  "walkSpeedFrame": {
+    "i": 532,
+    "part": 13,
+    "gait": {
+      "blend": 0.8278410065157752,
+      "phase": 0.371,
+      "displacement": 0.269243193627332,
+      "travel": [
+        -0.01026668704489149,
+        0.26904737956681024
+      ],
+      "supportWeights": [
+        1,
+        0
+      ],
+      "rootResidual": 0
+    }
+  },
+  "walkAngular": 5.000514701320865,
+  "handMin": 0.10249940187642004,
+  "walkWorst": {
+    "i": 675,
+    "support": {
+      "footL": {
+        "contacts": 24,
+        "continuingContacts": 24,
+        "slip": 0.00006095091367176068,
+        "clearance": 0
+      },
+      "footR": {
+        "contacts": 0,
+        "continuingContacts": 0,
+        "slip": 0,
+        "clearance": 0.0376476042770201
+      },
+      "handR": {
+        "contacts": 0,
+        "continuingContacts": 0,
+        "slip": 0,
+        "clearance": 0.32750435233725583
+      },
+      "handL": {
+        "contacts": 0,
+        "continuingContacts": 0,
+        "slip": 0,
+        "clearance": 0.39554746301071797
+      }
+    }
+  },
+  "walkDistance": 1.5819502702838792,
+  "travel": [
+    -0.005391209590762003,
+    1.5819410837671506
+  ],
+  "depth": 5.856451990027267e-9,
+  "gap": 7.108895957933346e-16,
+  "extent": 0.8064728927431543,
+  "slip": 0.0008283948749975554,
+  "intersections": 0,
+  "recoveryIntersections": 0,
+  "pairs": {},
+  "v": 3.681467436100459,
+  "w": 5.000514701320865,
+  "accel": 154.38726720355274,
+  "stance": 0.00017078702689571346,
+  "maxDiff": 0,
+  "maxRotationDiff": 0,
+  "gates": {
+    "handsClear": true,
+    "walkDistance": true,
+    "transition": true,
+    "floor": true,
+    "joint": true,
+    "framing": true,
+    "slip": true,
+    "surface": true,
+    "speed": true,
+    "angular": true,
+    "stance": true
+  },
+  "pass": true,
+  "scope": "CPU GLB native vertex audit, measured proxy contact impulse at animated release, fresh Rapier fall + recovery then native Walking at 60 Hz; no second full mesh in this audit; camera follows walking. Adjacent groups excluded; no exhaustive containment or inter-frame tests; no rendered visual."
+}

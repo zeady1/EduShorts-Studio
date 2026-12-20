@@ -1,0 +1,71 @@
+import fs from 'node:fs'
+import * as T from '../.vite-v319/deps/three.js'
+import {chromium} from 'playwright'
+import {execFileSync} from 'node:child_process'
+import {fileURLToPath} from 'node:url'
+process.chdir(fileURLToPath(new URL('.',import.meta.url)))
+const ff='D:/ChatGPT/EduShorts-Remotion/node_modules/@remotion/compositor-win32-x64-msvc/ffmpeg.exe'
+const browser=await chromium.launch({args:['--disable-gpu']})
+try{
+const page=await browser.newPage()
+await page.setContent('<canvas width="640" height="720"></canvas>')
+const sets=[]
+for(const style of ['cartoon','advanced-stickman']){
+ const path='../production-v3710/raw/'+style+'/',m=JSON.parse(fs.readFileSync(path+'meta.json'))
+ const data=[path+'vertices.bin',style+'.bin'].map(f=>new Float32Array(Uint8Array.from(fs.readFileSync(f)).buffer))
+ const src='data:image/png;base64,'+fs.readFileSync('../production-v349/art/'+style+'.png').toString('base64')
+ await page.evaluate(async src=>{window.images??=[];const im=new Image();im.src=src;await im.decode();images.push(im)},src)
+ sets.push((n,after)=>{
+ const f=m.frames[n],c=new T.PerspectiveCamera(m.fov,1,.02,80)
+ c.position.fromArray(f.camera.position);c.lookAt(new T.Vector3(...f.camera.target));c.updateMatrixWorld()
+ return f.visibleParts.map(i=>{const p=m.parts[i],q=Array.from({length:4},(_,j)=>new T.Vector3().fromArray(data[after],n*m.count*3+12*i+3*j).project(c));return {name:p.name,actor:p.actor,uv:p.uv,pts:q.map(v=>[320+v.x*290,174-v.y*290]),z:q.reduce((s,v)=>s+v.z,0)}}).sort((a,b)=>b.z-a.z)
+ })
+}
+async function draw(n,after){
+const url=await page.evaluate(({rows,n,after})=>{
+ const c=document.querySelector('canvas'),g=c.getContext('2d')
+ rows.forEach((parts,i)=>{
+ const im=images[i];g.save();g.translate(0,i*360);g.beginPath();g.rect(0,0,640,360);g.clip()
+ const rect=(x,y,w,h,color)=>{g.fillStyle=color;g.fillRect(x,y,w,h)}
+ const oval=(x,y,w,h,col,a=0)=>{g.fillStyle=col;g.beginPath();g.ellipse(x,y,w,h,a,0,Math.PI*2);g.fill()}
+ const grad=g.createLinearGradient(0,0,0,360);grad.addColorStop(0,i?'#c2d7df':'#f6e6cc');grad.addColorStop(1,i?'#f1f4ec':'#fffbef');rect(0,0,640,360,grad)
+ for(const x of [-26,460]){
+ rect(x+5,26,201,183,'#324e5a18');rect(x,22,200,182,'#fffef2');rect(x+7,29,186,167,i?'#aacddd':'#b6dce0')
+ oval(x+71,79,37,9,'#ffffff99');oval(x+88,73,18,11,'#ffffff99')
+ for(let j=0;j<6;j++){const h=25+((j*71)%63);rect(x+7+j*31,196-h,31,h,j%2?'#8cb7c4':'#93bfc0')}
+ for(let j=0;j<8;j++)oval(x+18+j*23,184,12,11+j%3*6,j%2?'#85b4a0':'#6ba391')
+ rect(x+97,26,6,171,'#fffdf3');rect(x+5,113,190,5,'#fffdf3');rect(x-6,199,212,8,'#fffdf3')
+ }
+ rect(0,244,640,16,'#fff8eb');rect(0,260,640,100,i?'#b0c0c3':'#dcb994')
+ for(let j=0;j<13;j++){g.strokeStyle='#5a52391f';g.beginPath();g.moveTo(j*54,260);g.lineTo(j*82-170,360);g.stroke()}
+ for(let j of [262,279,304,341])rect(0,j,640,1,'#5a523926')
+ for(let x of [64,574]){
+ oval(x,301,36,5,'#34464125')
+ for(let j=-3;j<=3;j++)oval(x+j*9,212+Math.abs(j)*7,10,48-Math.abs(j)*3,j%2?'#337668':'#50957b',j*.32)
+ rect(x-21,251,42,48,'#ad6048');rect(x-25,246,50,11,'#da8860');rect(x-18,258,8,39,'#ce7750')
+ }
+ for(const {name,pts} of parts)if(name.startsWith('foot')){
+ const y=Math.max(...pts.map(p=>p[1]))-5,x=pts.reduce((a,p)=>a+p[0]/4,0)
+ oval(x,y,38,5,'#3038412b')
+ }
+ for(const {uv,pts,name,actor} of parts){
+ const [[x,y],[u,v],,[w,h]]=pts
+ g.save();g.transform(u-x,v-y,w-x,h-y,x,y)
+ const sx=uv[0]*im.width,sy=(1-uv[1])*im.height,sw=(uv[2]-uv[0])*im.width,sh=(uv[1]-uv[5])*im.height
+ g.drawImage(im,sx,sy,sw,sh,0,0,1,1)
+ g.restore()
+ }
+ rect(0,358,640,2,'#233748');g.restore()
+ });return c.toDataURL('image/jpeg',.96).split(',')[1]
+},{rows:sets.map(f=>f(n,after)),n,after})
+return Buffer.from(url,'base64')
+}
+for(const n of [0,41,56,79]){
+ for(const after of [0,1]){const file=after?'frames/'+n+'.jpg':'before-'+n+'.jpg';if(!fs.existsSync(file))fs.writeFileSync(file,await draw(n,after))}
+}
+if(process.argv.includes('--check'))console.log('preview frames ready')
+else{
+ for(let n=0;n<120;n++)if(!fs.existsSync('frames/'+n+'.jpg'))fs.writeFileSync('frames/'+n+'.jpg',await draw(n,1))
+ execFileSync(ff,['-n','-loglevel','error','-f','image2','-framerate','12','-i','frames/%d.jpg','-c:v','libx264','-threads','2','-pix_fmt','yuv420p','review.mp4'])
+}
+}finally{await browser.close()}

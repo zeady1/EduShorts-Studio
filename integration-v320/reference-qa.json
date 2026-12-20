@@ -1,0 +1,60 @@
+{
+  "threeRevision": "187",
+  "scope": "Reference clip interpolation only; not a physics or visual approval.",
+  "results": [
+    {
+      "id": "left0.6",
+      "tracks": 13,
+      "keyframeChecks": 3835,
+      "midpointChecks": 3835,
+      "maxKeyframeErrorRad": 1.4526223401926494e-7,
+      "duration": 4.900000095367432,
+      "pass": true
+    },
+    {
+      "id": "left0.8",
+      "tracks": 13,
+      "keyframeChecks": 3783,
+      "midpointChecks": 3783,
+      "maxKeyframeErrorRad": 2.430362303310824e-7,
+      "duration": 4.833333492279053,
+      "pass": true
+    },
+    {
+      "id": "left1.05",
+      "tracks": 13,
+      "keyframeChecks": 3744,
+      "midpointChecks": 3744,
+      "maxKeyframeErrorRad": 2.0452463065162893e-7,
+      "duration": 4.7833333015441895,
+      "pass": true
+    },
+    {
+      "id": "right0.6",
+      "tracks": 13,
+      "keyframeChecks": 3835,
+      "midpointChecks": 3835,
+      "maxKeyframeErrorRad": 2.1689625892817205e-7,
+      "duration": 4.900000095367432,
+      "pass": true
+    },
+    {
+      "id": "right0.8",
+      "tracks": 13,
+      "keyframeChecks": 3783,
+      "midpointChecks": 3783,
+      "maxKeyframeErrorRad": 2.3692601064304917e-7,
+      "duration": 4.833333492279053,
+      "pass": true
+    },
+    {
+      "id": "right1.05",
+      "tracks": 13,
+      "keyframeChecks": 3744,
+      "midpointChecks": 3744,
+      "maxKeyframeErrorRad": 2.169494492408695e-7,
+      "duration": 4.7833333015441895,
+      "pass": true
+    }
+  ]
+}

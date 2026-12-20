@@ -1,0 +1,5 @@
+# CMU 140_03 experimental retargeting adapter
+
+User-supplied BVH from https://github.com/una-dinosauria/cmu-mocap/blob/master/data/140/140_03.bvh ; original CMU motion capture data, subject 140. Retain attribution and verify original data terms before redistribution. Raw capture SHA-256 in reference-qa.json.
+
+Run from the version directory: `node integration-v320m/test.mjs` (reference only), then `EDUSHORTS_BUNDLED=1 node active-v320m.mjs right0.8 1 650 0.9` (PowerShell: `$env:EDUSHORTS_BUNDLED='1'` before running node). Uses existing bundled Three.js BVHLoader and Rapier. Source time window 1–6.3 s retimed; initial simulated pose blended for 0.45 s, neutral standing blended at end, joint limits clamped, quaternion targets rate-limited to 10 rad/s. FK support placement is only a reference, not a physics test. No pose snapping in trial; inherited normal contact supplements remain. Not approved for production; the dynamic recovery trial failed. Original beta files retained byte-for-byte, including prior diagnostics. Keep approved recovery path unchanged.

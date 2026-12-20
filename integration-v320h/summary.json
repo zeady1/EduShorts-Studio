@@ -1,0 +1,819 @@
+{
+  "version": "3.20-hybrid-candidate",
+  "preservedFiles": 480,
+  "mocapCandidate": {
+    "version": "3.20-hybrid-candidate",
+    "source": {
+      "sha256": "7ba705b771ab9febcfd0bac22d7fcd4039de382cfc4a92ead264ca5c6fc1bb41",
+      "frames": 1024,
+      "frameTime": 0.0083333,
+      "duration": 8.5249662399292,
+      "bones": 31
+    },
+    "engine": "0.21.0",
+    "scope": "Saved raw physical fall + time-warped FK CMU recovery. Rapier nonadjacent box contact queries, geometry floor and joints, temporal support root least squares. No force-driven recovery or independent IK yet; no full mesh or front/back proof. Raw fall results reused, not rerun.",
+    "results": [
+      {
+        "id": "left0.6",
+        "base": 186,
+        "frames": 721,
+        "rawPass": true,
+        "maxDepth": 0.00037622750587498754,
+        "maxGap": 4.577566798522237e-16,
+        "maxSpeed": 6.705548878419805,
+        "maxAngular": 18.577387618818406,
+        "maxAcc": 508.7094300032714,
+        "maxSlip": 0.030063160286988414,
+        "overlapFrames": 181,
+        "overlapPairs": {
+          "footL/footR": {
+            "frames": 50,
+            "maxDepth": 0.0043052430264651775
+          },
+          "torso/thighR": {
+            "frames": 47,
+            "maxDepth": 0.09992098808288574
+          },
+          "forearmR/thighR": {
+            "frames": 47,
+            "maxDepth": 0.09396615624427795
+          },
+          "torso/thighL": {
+            "frames": 76,
+            "maxDepth": 0.04991888254880905
+          },
+          "handR/thighR": {
+            "frames": 21,
+            "maxDepth": 0.04264301806688309
+          },
+          "forearmR/shinR": {
+            "frames": 21,
+            "maxDepth": 0.059954896569252014
+          },
+          "handR/shinR": {
+            "frames": 8,
+            "maxDepth": 0.04590601846575737
+          },
+          "torso/forearmL": {
+            "frames": 18,
+            "maxDepth": 0.01989869587123394
+          },
+          "forearmL/thighL": {
+            "frames": 24,
+            "maxDepth": 0.14905977249145508
+          },
+          "upperArmL/thighL": {
+            "frames": 5,
+            "maxDepth": 0.01971488445997238
+          },
+          "forearmL/shinL": {
+            "frames": 15,
+            "maxDepth": 0.07389159500598907
+          }
+        },
+        "contactFrames": 719,
+        "groundContacts": {
+          "footL": 1195,
+          "handR": 106,
+          "footR": 747
+        },
+        "peakOffset": 0.009000000000000001,
+        "rapierQueries": 65520,
+        "standingFeet": [
+          4.85722573273506e-17,
+          4.85722573273506e-17
+        ],
+        "finalHeight": 1.0200000000000002,
+        "finalDrift": 0,
+        "handoff": 0,
+        "gates": {
+          "savedFall": true,
+          "floor": true,
+          "joints": true,
+          "speed": false,
+          "angular": true,
+          "supportSlip": false,
+          "proxyIntersections": false,
+          "stand": true,
+          "handoff": true
+        },
+        "pass": false
+      },
+      {
+        "id": "left0.8",
+        "base": 190,
+        "frames": 721,
+        "rawPass": true,
+        "maxDepth": 0.0004230268955073557,
+        "maxGap": 4.577566798522237e-16,
+        "maxSpeed": 6.705548878419802,
+        "maxAngular": 18.577387618818406,
+        "maxAcc": 510.1673133843018,
+        "maxSlip": 0.030063160286988414,
+        "overlapFrames": 178,
+        "overlapPairs": {
+          "footL/footR": {
+            "frames": 47,
+            "maxDepth": 0.004058070480823517
+          },
+          "torso/thighR": {
+            "frames": 47,
+            "maxDepth": 0.09992098808288574
+          },
+          "forearmR/thighR": {
+            "frames": 47,
+            "maxDepth": 0.09396615624427795
+          },
+          "torso/thighL": {
+            "frames": 76,
+            "maxDepth": 0.04991890490055084
+          },
+          "handR/thighR": {
+            "frames": 21,
+            "maxDepth": 0.04264301806688309
+          },
+          "forearmR/shinR": {
+            "frames": 21,
+            "maxDepth": 0.059954896569252014
+          },
+          "handR/shinR": {
+            "frames": 8,
+            "maxDepth": 0.04590603709220886
+          },
+          "torso/forearmL": {
+            "frames": 18,
+            "maxDepth": 0.019898680970072746
+          },
+          "forearmL/thighL": {
+            "frames": 24,
+            "maxDepth": 0.14905977249145508
+          },
+          "upperArmL/thighL": {
+            "frames": 5,
+            "maxDepth": 0.019714858382940292
+          },
+          "forearmL/shinL": {
+            "frames": 15,
+            "maxDepth": 0.07389156520366669
+          }
+        },
+        "contactFrames": 719,
+        "groundContacts": {
+          "footL": 1196,
+          "handR": 110,
+          "footR": 747
+        },
+        "peakOffset": 0.009000000000000003,
+        "rapierQueries": 65520,
+        "standingFeet": [
+          4.85722573273506e-17,
+          4.85722573273506e-17
+        ],
+        "finalHeight": 1.0200000000000002,
+        "finalDrift": 0,
+        "handoff": 0,
+        "gates": {
+          "savedFall": true,
+          "floor": true,
+          "joints": true,
+          "speed": false,
+          "angular": true,
+          "supportSlip": false,
+          "proxyIntersections": false,
+          "stand": true,
+          "handoff": true
+        },
+        "pass": false
+      },
+      {
+        "id": "left1.05",
+        "base": 193,
+        "frames": 721,
+        "rawPass": true,
+        "maxDepth": 0.00040920776856170904,
+        "maxGap": 4.585973723508303e-16,
+        "maxSpeed": 6.705548878419805,
+        "maxAngular": 18.577387618818406,
+        "maxAcc": 510.0535912741071,
+        "maxSlip": 0.03006316028698838,
+        "overlapFrames": 131,
+        "overlapPairs": {
+          "torso/thighR": {
+            "frames": 47,
+            "maxDepth": 0.09992098808288574
+          },
+          "forearmR/thighR": {
+            "frames": 47,
+            "maxDepth": 0.09396615624427795
+          },
+          "torso/thighL": {
+            "frames": 76,
+            "maxDepth": 0.04991888999938965
+          },
+          "handR/thighR": {
+            "frames": 21,
+            "maxDepth": 0.04264301806688309
+          },
+          "forearmR/shinR": {
+            "frames": 21,
+            "maxDepth": 0.059954896569252014
+          },
+          "handR/shinR": {
+            "frames": 8,
+            "maxDepth": 0.045906029641628265
+          },
+          "torso/forearmL": {
+            "frames": 18,
+            "maxDepth": 0.019898680970072746
+          },
+          "forearmL/thighL": {
+            "frames": 24,
+            "maxDepth": 0.14905977249145508
+          },
+          "upperArmL/thighL": {
+            "frames": 5,
+            "maxDepth": 0.019714852795004845
+          },
+          "forearmL/shinL": {
+            "frames": 15,
+            "maxDepth": 0.07389159500598907
+          }
+        },
+        "contactFrames": 719,
+        "groundContacts": {
+          "footL": 1194,
+          "handR": 107,
+          "footR": 747
+        },
+        "peakOffset": 0.009000000000000001,
+        "rapierQueries": 65520,
+        "standingFeet": [
+          4.85722573273506e-17,
+          4.85722573273506e-17
+        ],
+        "finalHeight": 1.0200000000000002,
+        "finalDrift": 0,
+        "handoff": 0,
+        "gates": {
+          "savedFall": true,
+          "floor": true,
+          "joints": true,
+          "speed": false,
+          "angular": true,
+          "supportSlip": false,
+          "proxyIntersections": false,
+          "stand": true,
+          "handoff": true
+        },
+        "pass": false
+      },
+      {
+        "id": "right0.6",
+        "base": 186,
+        "frames": 721,
+        "rawPass": true,
+        "maxDepth": 0.00048119909213495404,
+        "maxGap": 4.577566798522237e-16,
+        "maxSpeed": 6.705548878419805,
+        "maxAngular": 18.577387618818406,
+        "maxAcc": 508.4120387280598,
+        "maxSlip": 0.030063160286988414,
+        "overlapFrames": 179,
+        "overlapPairs": {
+          "footL/footR": {
+            "frames": 48,
+            "maxDepth": 0.004085985012352467
+          },
+          "torso/thighL": {
+            "frames": 47,
+            "maxDepth": 0.09992098808288574
+          },
+          "forearmL/thighL": {
+            "frames": 47,
+            "maxDepth": 0.09396614879369736
+          },
+          "torso/thighR": {
+            "frames": 76,
+            "maxDepth": 0.04991890490055084
+          },
+          "handL/thighL": {
+            "frames": 21,
+            "maxDepth": 0.04264301806688309
+          },
+          "forearmL/shinL": {
+            "frames": 21,
+            "maxDepth": 0.059954896569252014
+          },
+          "handL/shinL": {
+            "frames": 8,
+            "maxDepth": 0.04590603709220886
+          },
+          "torso/forearmR": {
+            "frames": 18,
+            "maxDepth": 0.019898666068911552
+          },
+          "forearmR/thighR": {
+            "frames": 24,
+            "maxDepth": 0.14905978739261627
+          },
+          "upperArmR/thighR": {
+            "frames": 5,
+            "maxDepth": 0.01971486583352089
+          },
+          "forearmR/shinR": {
+            "frames": 15,
+            "maxDepth": 0.07389159500598907
+          }
+        },
+        "contactFrames": 719,
+        "groundContacts": {
+          "handL": 111,
+          "footR": 1195,
+          "footL": 747
+        },
+        "peakOffset": 0.009000000000000001,
+        "rapierQueries": 65520,
+        "standingFeet": [
+          4.85722573273506e-17,
+          4.85722573273506e-17
+        ],
+        "finalHeight": 1.0200000000000002,
+        "finalDrift": 0,
+        "handoff": 0,
+        "gates": {
+          "savedFall": true,
+          "floor": true,
+          "joints": true,
+          "speed": false,
+          "angular": true,
+          "supportSlip": false,
+          "proxyIntersections": false,
+          "stand": true,
+          "handoff": true
+        },
+        "pass": false
+      },
+      {
+        "id": "right0.8",
+        "base": 190,
+        "frames": 721,
+        "rawPass": true,
+        "maxDepth": 0.00042782594433418697,
+        "maxGap": 4.577566798522237e-16,
+        "maxSpeed": 6.705548878419805,
+        "maxAngular": 18.577387618818406,
+        "maxAcc": 510.0172844589486,
+        "maxSlip": 0.030063160286988414,
+        "overlapFrames": 181,
+        "overlapPairs": {
+          "footL/footR": {
+            "frames": 50,
+            "maxDepth": 0.00432189553976059
+          },
+          "torso/thighL": {
+            "frames": 47,
+            "maxDepth": 0.09992098808288574
+          },
+          "forearmL/thighL": {
+            "frames": 47,
+            "maxDepth": 0.09396614879369736
+          },
+          "torso/thighR": {
+            "frames": 76,
+            "maxDepth": 0.04991890490055084
+          },
+          "handL/thighL": {
+            "frames": 21,
+            "maxDepth": 0.04264301806688309
+          },
+          "forearmL/shinL": {
+            "frames": 21,
+            "maxDepth": 0.05995487794280052
+          },
+          "handL/shinL": {
+            "frames": 8,
+            "maxDepth": 0.04590604454278946
+          },
+          "torso/forearmR": {
+            "frames": 18,
+            "maxDepth": 0.019898666068911552
+          },
+          "forearmR/thighR": {
+            "frames": 24,
+            "maxDepth": 0.14905977249145508
+          },
+          "upperArmR/thighR": {
+            "frames": 5,
+            "maxDepth": 0.01971486583352089
+          },
+          "forearmR/shinR": {
+            "frames": 15,
+            "maxDepth": 0.07389158755540848
+          }
+        },
+        "contactFrames": 719,
+        "groundContacts": {
+          "handL": 110,
+          "footR": 1196,
+          "footL": 747
+        },
+        "peakOffset": 0.009000000000000001,
+        "rapierQueries": 65520,
+        "standingFeet": [
+          4.85722573273506e-17,
+          4.85722573273506e-17
+        ],
+        "finalHeight": 1.0200000000000002,
+        "finalDrift": 0,
+        "handoff": 0,
+        "gates": {
+          "savedFall": true,
+          "floor": true,
+          "joints": true,
+          "speed": false,
+          "angular": true,
+          "supportSlip": false,
+          "proxyIntersections": false,
+          "stand": true,
+          "handoff": true
+        },
+        "pass": false
+      },
+      {
+        "id": "right1.05",
+        "base": 193,
+        "frames": 721,
+        "rawPass": true,
+        "maxDepth": 0.000400617819275334,
+        "maxGap": 4.611102534756203e-16,
+        "maxSpeed": 6.705548878419802,
+        "maxAngular": 18.577387618818406,
+        "maxAcc": 510.8277568513939,
+        "maxSlip": 0.03006316028698838,
+        "overlapFrames": 181,
+        "overlapPairs": {
+          "footL/footR": {
+            "frames": 50,
+            "maxDepth": 0.004257598891854286
+          },
+          "torso/thighL": {
+            "frames": 47,
+            "maxDepth": 0.09992098808288574
+          },
+          "forearmL/thighL": {
+            "frames": 47,
+            "maxDepth": 0.09396615624427795
+          },
+          "torso/thighR": {
+            "frames": 76,
+            "maxDepth": 0.04991890490055084
+          },
+          "handL/thighL": {
+            "frames": 21,
+            "maxDepth": 0.042643021792173386
+          },
+          "forearmL/shinL": {
+            "frames": 21,
+            "maxDepth": 0.059954896569252014
+          },
+          "handL/shinL": {
+            "frames": 8,
+            "maxDepth": 0.04590603709220886
+          },
+          "torso/forearmR": {
+            "frames": 18,
+            "maxDepth": 0.019898680970072746
+          },
+          "forearmR/thighR": {
+            "frames": 24,
+            "maxDepth": 0.14905978739261627
+          },
+          "upperArmR/thighR": {
+            "frames": 5,
+            "maxDepth": 0.019714895635843277
+          },
+          "forearmR/shinR": {
+            "frames": 15,
+            "maxDepth": 0.07389159500598907
+          }
+        },
+        "contactFrames": 719,
+        "groundContacts": {
+          "handL": 110,
+          "footR": 1195,
+          "footL": 747
+        },
+        "peakOffset": 0.009000000000000001,
+        "rapierQueries": 65520,
+        "standingFeet": [
+          4.85722573273506e-17,
+          4.85722573273506e-17
+        ],
+        "finalHeight": 1.0200000000000002,
+        "finalDrift": 0,
+        "handoff": 0,
+        "gates": {
+          "savedFall": true,
+          "floor": true,
+          "joints": true,
+          "speed": false,
+          "angular": true,
+          "supportSlip": false,
+          "proxyIntersections": false,
+          "stand": true,
+          "handoff": true
+        },
+        "pass": false
+      }
+    ],
+    "pass": false,
+    "visualApproval": false
+  },
+  "cachedRecovery": {
+    "version": "3.20-hybrid",
+    "assertions": 8664,
+    "engine": "0.21.0",
+    "scope": "Exact replay of approved 3.19.8 saved fall and assisted-origin recovery. No runtime recovery torque. Tests are frame-equivalence, sampled proxy limits, new nonadjacent cuboid contact queries, and matching prior saved QA. Proxy contact is additional diagnostic; native mesh/browser not rerun. For six exact recorded states only. Not spontaneous self-powered recovery or arbitrary-pose support.",
+    "cases": [
+      {
+        "id": "left0.6",
+        "mode": "cached-assisted-origin",
+        "frames": 481,
+        "exactLegacyPlayback": true,
+        "prior": {
+          "raw": true,
+          "native": true,
+          "geometry": true,
+          "active": true
+        },
+        "maxDepth": 0.0010005857546859787,
+        "maxGap": 7.46172565949462e-07,
+        "maxSpeed": 2.5024661784749527,
+        "maxAngular": 4.7742070982791684,
+        "maxAcc": 114.10065101743918,
+        "queries": 26754,
+        "overlapFrames": 157,
+        "maxOverlap": 0.016937851905822754,
+        "previousNativeSlip": 0.0009100877682205638,
+        "previousNativeFrames": 480,
+        "pass": true
+      },
+      {
+        "id": "left0.8",
+        "mode": "cached-assisted-origin",
+        "frames": 481,
+        "exactLegacyPlayback": true,
+        "prior": {
+          "raw": true,
+          "native": true,
+          "geometry": true,
+          "active": true
+        },
+        "maxDepth": 0.0010074129012226651,
+        "maxGap": 2.952675494712851e-07,
+        "maxSpeed": 2.936386226243635,
+        "maxAngular": 6.463283732755862,
+        "maxAcc": 129.2647890125567,
+        "queries": 26390,
+        "overlapFrames": 159,
+        "maxOverlap": 0.016855651512742043,
+        "previousNativeSlip": 0.0008283948760810877,
+        "previousNativeFrames": 480,
+        "pass": true
+      },
+      {
+        "id": "left1.05",
+        "mode": "cached-assisted-origin",
+        "frames": 481,
+        "exactLegacyPlayback": true,
+        "prior": {
+          "raw": true,
+          "native": true,
+          "geometry": true,
+          "active": true
+        },
+        "maxDepth": 0.0009984751050992474,
+        "maxGap": 5.462037976530299e-06,
+        "maxSpeed": 2.825169661286948,
+        "maxAngular": 7.846597529760789,
+        "maxAcc": 121.23248734976497,
+        "queries": 26117,
+        "overlapFrames": 155,
+        "maxOverlap": 0.01678067445755005,
+        "previousNativeSlip": 0.001405474742358972,
+        "previousNativeFrames": 480,
+        "pass": true
+      },
+      {
+        "id": "right0.6",
+        "mode": "cached-assisted-origin",
+        "frames": 481,
+        "exactLegacyPlayback": true,
+        "prior": {
+          "raw": true,
+          "native": true,
+          "geometry": true,
+          "active": true
+        },
+        "maxDepth": 0.0009974097628956957,
+        "maxGap": 4.357380424756143e-07,
+        "maxSpeed": 2.503814318627672,
+        "maxAngular": 5.095715444804071,
+        "maxAcc": 128.05338334158455,
+        "queries": 26754,
+        "overlapFrames": 157,
+        "maxOverlap": 0.016810361295938492,
+        "previousNativeSlip": 0.0008685401582930248,
+        "previousNativeFrames": 480,
+        "pass": true
+      },
+      {
+        "id": "right0.8",
+        "mode": "cached-assisted-origin",
+        "frames": 481,
+        "exactLegacyPlayback": true,
+        "prior": {
+          "raw": true,
+          "native": true,
+          "geometry": true,
+          "active": true
+        },
+        "maxDepth": 0.0013952780814665833,
+        "maxGap": 3.795957603584626e-07,
+        "maxSpeed": 2.922000740885926,
+        "maxAngular": 6.593254929442729,
+        "maxAcc": 137.38601262925707,
+        "queries": 26390,
+        "overlapFrames": 159,
+        "maxOverlap": 0.01683700457215309,
+        "previousNativeSlip": 0.0006906879842865983,
+        "previousNativeFrames": 480,
+        "pass": true
+      },
+      {
+        "id": "right1.05",
+        "mode": "cached-assisted-origin",
+        "frames": 481,
+        "exactLegacyPlayback": true,
+        "prior": {
+          "raw": true,
+          "native": true,
+          "geometry": true,
+          "active": true
+        },
+        "maxDepth": 0.0013413076707864124,
+        "maxGap": 5.437367866785612e-07,
+        "maxSpeed": 2.9771011871319826,
+        "maxAngular": 7.579494935251944,
+        "maxAcc": 135.11184370443286,
+        "queries": 26117,
+        "overlapFrames": 162,
+        "maxOverlap": 0.016477877274155617,
+        "previousNativeSlip": 0.0006767850405777229,
+        "previousNativeFrames": 480,
+        "pass": true
+      }
+    ],
+    "exactReplayPass": true,
+    "newProxyContactPass": false,
+    "nativeRerun": false,
+    "frontBackTested": false,
+    "fullEngineeringPass": false,
+    "visualApproval": false
+  },
+  "nativeCpuAudit": [
+    {
+      "id": "left0.6",
+      "mode": "cached",
+      "frames": 480,
+      "depth": 5.777291756103864e-09,
+      "gap": 6.753223014464259e-16,
+      "extent": 0.8042080731515001,
+      "slip": 0.0009100877682205638,
+      "intersections": 0,
+      "recoveryIntersections": 0,
+      "pairs": {},
+      "v": 2.7438900670823174,
+      "w": 2.1314483007721585,
+      "accel": 55.66352525333252,
+      "stance": 7.35372182007199e-05,
+      "maxDiff": 1.6165091241761062e-15,
+      "maxRotationDiff": 9.222205069512407e-16,
+      "gates": {
+        "floor": true,
+        "joint": true,
+        "framing": true,
+        "slip": true,
+        "surface": true,
+        "speed": true,
+        "angular": true,
+        "stance": true
+      },
+      "pass": true,
+      "scope": "CPU GLB native vertex audit; same 60 Hz retarget and sampled surface triangle tests as legacy. Adjacent groups excluded; no exhaustive containment or inter-frame tests; no rendered visual."
+    },
+    {
+      "id": "left0.8",
+      "mode": "cached",
+      "frames": 480,
+      "depth": 5.856452212071872e-09,
+      "gap": 6.866350197783356e-16,
+      "extent": 0.8184582614736902,
+      "slip": 0.0008283948760810877,
+      "intersections": 0,
+      "recoveryIntersections": 0,
+      "pairs": {},
+      "v": 2.6647763148116326,
+      "w": 2.632564663846311,
+      "accel": 64.15587753681291,
+      "stance": 0.00017071857971595605,
+      "maxDiff": 2.022922624776835e-15,
+      "maxRotationDiff": 1.3083633603934286e-15,
+      "gates": {
+        "floor": true,
+        "joint": true,
+        "framing": true,
+        "slip": true,
+        "surface": true,
+        "speed": true,
+        "angular": true,
+        "stance": true
+      },
+      "pass": true,
+      "scope": "CPU GLB native vertex audit; same 60 Hz retarget and sampled surface triangle tests as legacy. Adjacent groups excluded; no exhaustive containment or inter-frame tests; no rendered visual."
+    },
+    {
+      "id": "left1.05",
+      "mode": "cached",
+      "frames": 480,
+      "depth": 5.8887024145803935e-09,
+      "gap": 5.978733960281817e-16,
+      "extent": 0.8207971263107603,
+      "slip": 0.001405474742358972,
+      "intersections": 0,
+      "recoveryIntersections": 0,
+      "pairs": {},
+      "v": 2.5543217223714882,
+      "w": 2.547299253545223,
+      "accel": 68.51789035173134,
+      "stance": 0.00013666803757472756,
+      "maxDiff": 1.0934428697813143e-15,
+      "maxRotationDiff": 1.2863743655007717e-15,
+      "gates": {
+        "floor": true,
+        "joint": true,
+        "framing": true,
+        "slip": true,
+        "surface": true,
+        "speed": true,
+        "angular": true,
+        "stance": true
+      },
+      "pass": true,
+      "scope": "CPU GLB native vertex audit; same 60 Hz retarget and sampled surface triangle tests as legacy. Adjacent groups excluded; no exhaustive containment or inter-frame tests; no rendered visual."
+    },
+    {
+      "id": "right0.6",
+      "mode": "cached",
+      "frames": 480,
+      "depth": 4.388454488690741e-09,
+      "gap": 6.304854800243424e-16,
+      "extent": 0.8139689187785222,
+      "slip": 0.0008685401582930248,
+      "intersections": 0,
+      "recoveryIntersections": 0,
+      "pairs": {},
+      "v": 2.7672078641558504,
+      "w": 2.137709869090149,
+      "accel": 59.04859961831591,
+      "stance": 7.454044443300223e-05,
+      "maxDiff": 9.836601059614785e-16,
+      "maxRotationDiff": 8.968100940422724e-16,
+      "gates": {
+        "floor": true,
+        "joint": true,
+        "framing": true,
+        "slip": true,
+        "surface": true,
+        "speed": true,
+        "angular": true,
+        "stance": true
+      },
+      "pass": true,
+      "scope": "CPU GLB native vertex audit; same 60 Hz retarget and sampled surface triangle tests as legacy. Adjacent groups excluded; no exhaustive containment or inter-frame tests; no rendered visual."
+    }
+  ],
+  "nativeCompletedCases": 4,
+  "nativeCachedPassed": 4,
+  "nativeCachedExpected": 6,
+  "fullEngineeringPass": false,
+  "visualApproval": false,
+  "limitations": [
+    "CMU direct path rejected by support slip, speed and nonadjacent proxy overlap.",
+    "Cached 3.19.8 recovery exactly replays assisted-origin traces; no torque applied during replay, not autonomous physical recovery.",
+    "Nonadjacent box proxy overlaps detected also for cached replay; sampled native mesh surface tests distinct.",
+    "CPU mesh audit completed cases only; remaining runs exceeded execution timeout.",
+    "Chromium browser navigation blocked by administrator, no new rendered video.",
+    "No front/back hybrid tests; no independent limb IK or arbitrary-pose certification."
+  ]
+}

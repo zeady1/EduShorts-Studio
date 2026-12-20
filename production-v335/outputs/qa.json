@@ -1,0 +1,101 @@
+{
+  "version": "3.35-character-body-candidate",
+  "pass": true,
+  "visualMode": "2d-characters-in-3d-world",
+  "audio": "deferred-final-stage",
+  "characterArt": {
+    "profiles": [
+      {
+        "id": "athletic-blue",
+        "label": "Athletic"
+      },
+      {
+        "id": "relaxed-orange",
+        "label": "Relaxed"
+      },
+      {
+        "id": "slim-green",
+        "label": "Slim"
+      },
+      {
+        "id": "stocky-purple",
+        "label": "Stocky"
+      }
+    ],
+    "features": [
+      "anatomical torso silhouette with shoulders, chest, tapered waist and pelvis bridge",
+      "tapered upper/lower arms and legs",
+      "four-finger hands and thumb",
+      "shaped shoes, soles, cuffs and socks",
+      "collar, pocket, belt, buckle and clothing seams",
+      "jaw-shaped head, hair styles, ears and facial details",
+      "front/side/back face and hair presentation",
+      "per-frame part visibility in CPU export"
+    ],
+    "turnaroundSheet": {
+      "file": "EduShorts-V3.35-Character-Turnaround-Sheet.jpg",
+      "profiles": 4,
+      "views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "actors": 12,
+      "vectorParts": 1440,
+      "vertices": 95652,
+      "resolution": "1600x900"
+    }
+  },
+  "tests": {
+    "suitesPassed": 9,
+    "suitesTotal": 9,
+    "newBodyDesignChecks": 129,
+    "testedViews": [
+      "front",
+      "side",
+      "back"
+    ]
+  },
+  "media": {
+    "file": "EduShorts-V3.35-Character-Body-Preview.mp4",
+    "codec": "h264",
+    "width": 540,
+    "height": 960,
+    "fps": "30/1",
+    "frames": 420,
+    "durationSeconds": 14.0,
+    "audio": false,
+    "renderMode": "CPU triangle depth raster",
+    "workingResolution": "240x426"
+  },
+  "baselineIntegrity": {
+    "originalFiles": 681,
+    "unchangedFiles": 676,
+    "missingFiles": 0,
+    "modifiedExistingFiles": [
+      "production-v334/render-2d.py",
+      "production-v334/render-painter.py",
+      "production-v334/rig-depth.mjs",
+      "production-v334/rig2d-styled.mjs",
+      "production-v334/export-2d.mjs"
+    ],
+    "missing": [],
+    "note": "Only the 2D presentation rig/depth adapter and export/render visibility path were changed. Existing motion, physics, environment and story engine files were not modified."
+  },
+  "engineFilesUnchanged": [
+    "production-v322",
+    "production-v324",
+    "production-v327",
+    "environment-v330",
+    "story-camera",
+    "integration-v320"
+  ],
+  "limitations": [
+    "Procedural vector character artwork, not final hand-drawn sprite sheets.",
+    "Native WebGL/browser playback not verified.",
+    "Performance not measured on the user PC.",
+    "Full per-pixel 2D/3D contact and exhaustive two-actor collision certification remain incomplete.",
+    "The legacy pusher floor-clearance issue remains inherited and unchanged.",
+    "Audio intentionally deferred."
+  ]
+}

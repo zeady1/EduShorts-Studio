@@ -1,0 +1,42 @@
+{
+  "light": {
+    "pass": true,
+    "finite": true,
+    "mass": 5,
+    "friction": 0.32,
+    "forceLimit": 85,
+    "peakForce": 16.707066991874907,
+    "peakSpeed": 0.13730596005916595,
+    "maxZ": 0.17098639905452728,
+    "minZ": -0.011054226197302341,
+    "finalZ": -0.011054226197302341,
+    "finalSpeed": 0,
+    "maxDepth": 0.00001481175422668457,
+    "contacts": 2641,
+    "pushImpulse": 31.568735321319995,
+    "pullImpulse": 31.571462801896228,
+    "dt": 0.004166666666666667,
+    "steps": 2640,
+    "lateralDrift": 0
+  },
+  "heavy": {
+    "pass": true,
+    "finite": true,
+    "mass": 18,
+    "friction": 0.32,
+    "forceLimit": 85,
+    "peakForce": 60.145442578909396,
+    "peakSpeed": 0.13730598986148834,
+    "maxZ": 0.17098641395568848,
+    "minZ": -0.011054210364818573,
+    "finalZ": -0.011054210364818573,
+    "finalSpeed": 0,
+    "maxDepth": 0.00001481175422668457,
+    "contacts": 2641,
+    "pushImpulse": 113.64744614227607,
+    "pullImpulse": 113.65726747845919,
+    "dt": 0.004166666666666667,
+    "steps": 2640,
+    "lateralDrift": 0
+  }
+}

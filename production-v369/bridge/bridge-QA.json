@@ -1,0 +1,80 @@
+{
+  "productionApproved": false,
+  "scope": "Offline bridge; two prior V3.41 silent diagnostic clips; no Remotion execution, no visual or physics approval",
+  "passed": 17,
+  "total": 17,
+  "tests": [
+    {
+      "test": "ordered frame-accurate timeline",
+      "pass": true
+    },
+    {
+      "test": "review only",
+      "pass": true
+    },
+    {
+      "test": "first install copies exactly two real clips",
+      "pass": true
+    },
+    {
+      "test": "repeat reuses both and identical entry",
+      "pass": true
+    },
+    {
+      "test": "resequence creates new entry, reuses media",
+      "pass": true
+    },
+    {
+      "test": "media bytes and timestamps unchanged",
+      "pass": true
+    },
+    {
+      "test": "source cache untouched",
+      "pass": true
+    },
+    {
+      "test": "existing Remotion source untouched",
+      "pass": true
+    },
+    {
+      "test": "duplicate shot blocked",
+      "pass": true
+    },
+    {
+      "test": "path traversal blocked",
+      "pass": true
+    },
+    {
+      "test": "empty order blocked",
+      "pass": true
+    },
+    {
+      "test": "unknown shot blocked",
+      "pass": true
+    },
+    {
+      "test": "wrong frame count blocked",
+      "pass": true
+    },
+    {
+      "test": "tampered source blocked",
+      "pass": true
+    },
+    {
+      "test": "tampered destination blocked",
+      "pass": true
+    },
+    {
+      "test": "generator does not overwrite existing damaged asset",
+      "pass": true
+    },
+    {
+      "test": "source fps and dimensions preserved",
+      "pass": true
+    }
+  ],
+  "sources": [
+    "Cartoon-Preview.mp4",
+    "Stickman-Preview.mp4"
+  ]
+}

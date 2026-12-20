@@ -1,0 +1,23 @@
+{
+  "pass": true,
+  "checks": 6056,
+  "samples": 1008,
+  "profiles": 4,
+  "parts": 86,
+  "clips": [
+    "Idle",
+    "Wave",
+    "Walking",
+    "Sitting",
+    "Standing",
+    "Death",
+    "ThumbsUp"
+  ],
+  "views": [
+    "front",
+    "side-left",
+    "back",
+    "side-right"
+  ],
+  "scope": "native GLB pose read-only and finite vector transforms; not contact, Rigby runtime or full motion/physics certification"
+}

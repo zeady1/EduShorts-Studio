@@ -1,0 +1,7 @@
+# EduShorts V3.23 Live candidate
+
+The six known side-fall benchmarks are now simulated from their initial animated lean using bundled Rapier on each run; the fresh settled pose is sent to the bounded V3.22 recovery planner. The six reference recovery clips are still recorded, assisted-origin tracks. No recovery torque is used at runtime. This is an offline generated sequence (computed synchronously before playback), not interactive arbitrary collision handling. Physics falls retain the original progressive-11 ground correction and motor profile. Unsupported directions, poses, friction values, terrain and obstacles are not certified.
+
+Run `python -m http.server 8765 --bind 127.0.0.1` in this folder, then open `http://127.0.0.1:8765/production-v323.html?dir=left&mu=0.8`. Alternate dir=right, mu=0.6 or 1.05. Calculation may take time before playback starts. The page fails closed on a failed physical benchmark or unmatched pose. The older V3.22 page remains intact. Browser execution here was blocked by administrator policy; the new browser page has not been visually validated.
+
+Node tests: `node production-v323/test-live.mjs left 0.8` (repeat for six cases). `node production-v322/test.mjs` reruns existing pose regression. The current six fresh tests pass all proxy gates and the exact handoff. Native skin audit of fresh frames, standing-to-walking integration, front/back live cases and visual sign-off are pending; prior native skin results do not certify the new live path.

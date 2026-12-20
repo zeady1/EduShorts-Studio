@@ -1,0 +1,9 @@
+import {mkdir,readFile,writeFile,rename} from 'node:fs/promises';
+import {join,dirname} from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {createHash} from 'node:crypto';
+import {SOURCES} from './reaction-hybrid-v31413.mjs';
+const root='https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/master/data/';
+export function validateBVH(buf){const t=buf.toString('utf8');const m=t.match(/\bMOTION\s*Frames:\s*(\d+)\s*Frame Time:\s*([\d.eE+-]+)/i);if(!/^\s*HIERARCHY\b/.test(t)||!m||+m[1]<3||!(+m[2]>0))throw Error('Invalid BVH file');const lines=t.slice(m.index+m[0].length).trim().split(/\r?\n/).filter(x=>x.trim());if(lines.length!==+m[1])throw Error('BVH frame count mismatch');const channels=[...t.slice(0,m.index).matchAll(/\bCHANNELS\s+(\d+)/g)].reduce((s,x)=>s+Number(x[1]),0);if(!channels||lines.some(l=>{const v=l.trim().split(/\s+/);return v.length!==channels||v.some(x=>!Number.isFinite(Number(x)));}))throw Error('Invalid BVH frame values');return {frames:+m[1],frameTime:+m[2],channels};}
+export async function ensureCaptures(dir){const out=[];const folder=join(dir,'assets','mocap');await mkdir(folder,{recursive:true});for(const src of Object.values(SOURCES)){const path=join(folder,src.id+'.bvh'),url=root+src.path;let b;try{b=await readFile(path);validateBVH(b);}catch{b=null;}if(!b){console.log('Downloading free CMU capture '+src.id);const r=await fetch(url,{signal:AbortSignal.timeout(60000)});if(!r.ok)throw Error(`Capture ${src.id} HTTP ${r.status}; download ${url} into ${path}`);b=Buffer.from(await r.arrayBuffer());validateBVH(b);await writeFile(path+'.part',b);await rename(path+'.part',path);}out.push({...src,url,...validateBVH(b),sha256:createHash('sha256').update(b).digest('hex')});}return out;}
+if(process.argv[1]&&fileURLToPath(import.meta.url)===process.argv[1])console.log(JSON.stringify(await ensureCaptures(dirname(fileURLToPath(import.meta.url))),null,2));

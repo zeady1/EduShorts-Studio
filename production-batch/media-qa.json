@@ -1,0 +1,11 @@
+{
+  "pass": true,
+  "checks": 10,
+  "streams": [
+    "video",
+    "audio",
+    "subtitle"
+  ],
+  "duration": 14,
+  "scope": "Synthetic silence/black video and draft word intervals as test fixtures only; soft subtitle track; no real narration, no forced alignment, no final render"
+}

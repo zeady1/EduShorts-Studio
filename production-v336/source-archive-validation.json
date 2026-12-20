@@ -1,0 +1,15 @@
+{
+  "archive": "EduShorts-RigbyAdapterSource.zip",
+  "archiveEntries": 740,
+  "filePayloadEntries": 740,
+  "emptyDirectoryEntries": [
+    ".agents/skills"
+  ],
+  "pathTraversalOrAbsoluteEntries": [],
+  "symlinks": [],
+  "extractedProjectFiles": 739,
+  "baselineVersion": "3.35-character-body-candidate",
+  "developmentCopy": true,
+  "originalFilesChanged": 0,
+  "newFilesAddedUnder": "production-v336"
+}

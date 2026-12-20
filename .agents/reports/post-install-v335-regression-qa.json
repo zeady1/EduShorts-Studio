@@ -1,0 +1,91 @@
+{
+  "version": "3.35-character-body-candidate",
+  "pass": true,
+  "passed": 9,
+  "total": 9,
+  "results": [
+    {
+      "file": "production-v334/test.mjs",
+      "label": "2D rig, interaction, camera and cutaway adapters",
+      "pass": true,
+      "status": 0,
+      "error": null,
+      "stdout": "{\n  \"pass\": true,\n  \"checks\": 483,\n  \"plan\": {\n    \"pass\": true,\n    \"words\": 20,\n    \"shots\": 4,\n    \"duration\": 14,\n    \"warnings\": [\n      \"Draft timestamps: no narration alignment, not production-ready\",\n      \"Editorial verification pending\"\n    ],\n    \"visualMode\": \"2d-in-3d\",\n    \"audioDeferred\": true,\n    \"actionKeys\": [\n      \"approach\",\n      \"fall\",\n      \"recover\",\n      \"walk-stop\"\n    ]\n  },\n  \"visualMode\": \"2d-in-3d\",\n  \"audioDeferred\": true,\n  \"frames\": 120,\n  \"cutawayFrames\": 90,\n  \"environmentPresets\": 15,\n  \"scope\": \"2D artwork driven by existing GLB skeleton; environment and cutaway geometry; interaction/camera adapters. Native WebGL and user-PC performance are not certified.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "file": "production-v333/test.mjs",
+      "label": "previous 2D/cutaway/story baseline",
+      "pass": true,
+      "status": 0,
+      "error": null,
+      "stdout": "{\"pass\":true,\"checks\":1742,\"scope\":\"cutaway geometry and animated markers, depth adapter with native walking, existing planner; not fluid simulation or full contact certification\"}\n",
+      "stderr": ""
+    },
+    {
+      "file": "production-v322/test.mjs",
+      "label": "recovery regression",
+      "pass": true,
+      "status": 0,
+      "error": null,
+      "stdout": "left0.6 original: true floor=0.00100 gap=0.00000 speed=2.50 angular=4.77 stand=true\nleft0.6 aligned: true floor=0.00100 gap=0.00000 speed=2.19 angular=4.77 stand=true\nleft0.6 blend: true floor=0.00100 gap=0.00000 speed=2.19 angular=4.77 stand=true\nleft0.8 original: true floor=0.00101 gap=0.00000 speed=2.94 angular=6.46 stand=true\nleft0.8 aligned: true floor=0.00101 gap=0.00000 speed=2.94 angular=6.46 stand=true\nleft0.8 blend: true floor=0.00101 gap=0.00000 speed=2.94 angular=6.46 stand=true\nleft1.05 original: true floor=0.00100 gap=0.00001 speed=2.83 angular=7.85 stand=true\nleft1.05 aligned: true floor=0.00100 gap=0.00000 speed=2.83 angular=7.85 stand=true\nleft1.05 blend: true floor=0.00100 gap=0.00000 speed=2.83 angular=7.85 stand=true\nright0.6 original: true floor=0.00100 gap=0.00000 speed=2.50 angular=5.10 stand=true\nright0.6 aligned: true floor=0.00100 gap=0.00000 speed=2.03 angular=5.10 stand=true\nright0.6 blend: true floor=0.00100 gap=0.00000 speed=2.03 angular=5.10 stand=true\nright0.8 original: true floor=0.00140 gap=0.00000 speed=2.92 angular=6.59 stand=true\nright0.8 aligned: true floor=0.00100 gap=0.00000 speed=2.92 angular=6.59 stand=true\nright0.8 blend: true floor=0.00100 gap=0.00000 speed=2.92 angular=6.59 stand=true\nright1.05 original: true floor=0.00134 gap=0.00000 speed=2.98 angular=7.58 stand=true\nright1.05 aligned: true floor=0.00098 gap=0.00000 speed=2.98 angular=7.58 stand=true\nright1.05 blend: true floor=0.00098 gap=0.00000 speed=2.98 angular=7.58 stand=true\nchecks \u001b[33m86628\u001b[39m pass \u001b[33mtrue\u001b[39m\n",
+      "stderr": ""
+    },
+    {
+      "file": "production-v324/test-walk.mjs",
+      "label": "walk regression",
+      "pass": true,
+      "status": 0,
+      "error": null,
+      "stdout": "{\"id\":\"left0.8\",\"mode\":\"cached\",\"frames\":720,\"walkSlip\":0.000016742678280676955,\"walkIntersections\":0,\"transitionJump\":0.0003071863436586377,\"walkSpeed\":3.675535883680723,\"walkSpeedFrame\":{\"i\":532,\"part\":13,\"gait\":{\"blend\":0.8278410065157752,\"phase\":0.371,\"displacement\":0.2709649460049497,\"travel\":[-0.007877412930627103,0.27085041688907496],\"supportWeights\":[1,0],\"rootResidual\":0}},\"walkAngular\":5.000444269955209,\"handMin\":0.10249940155768678,\"walkWorst\":{\"i\":539,\"support\":{\"footL\":{\"contacts\":15,\"continuingContacts\":15,\"slip\":0.000016742678280676955,\"clearance\":0},\"footR\":{\"contacts\":0,\"continuingContacts\":0,\"slip\":0,\"clearance\":0.03957392097591128},\"handR\":{\"contacts\":0,\"continuingContacts\":0,\"slip\":0,\"clearance\":0.42407508860822296},\"handL\":{\"contacts\":0,\"continuingContacts\":0,\"slip\":0,\"clearance\":0.5284127209622462}}},\"walkDistance\":1.585979445695001,\"travel\":[-0.004973207027322998,1.5859716483527964],\"depth\":5.856452212071872e-9,\"gap\":6.866350197783356e-16,\"extent\":0.8184582614736903,\"slip\":0.0008283948760813162,\"intersections\":0,\"recoveryIntersections\":0,\"pairs\":{},\"v\":3.675535883680723,\"w\":5.000444269955209,\"accel\":153.95810573685165,\"stance\":0.00017078589579855308,\"maxDiff\":0,\"maxRotationDiff\":0,\"gates\":{\"handsClear\":true,\"walkDistance\":true,\"transition\":true,\"floor\":true,\"joint\":true,\"framing\":true,\"slip\":true,\"surface\":true,\"speed\":true,\"angular\":true,\"stance\":true},\"pass\":true,\"scope\":\"CPU GLB native vertex audit, cached fall + recovery then native Walking at 60 Hz; framing only checked before walking. Adjacent groups excluded; no exhaustive containment or inter-frame tests; no rendered visual.\"}\n",
+      "stderr": ""
+    },
+    {
+      "file": "environment-v330/test.mjs",
+      "label": "environment styling regression",
+      "pass": true,
+      "status": 0,
+      "error": null,
+      "stdout": "{\n  \"pass\": true,\n  \"checks\": 350,\n  \"presets\": [\n    {\n      \"preset\": \"studio\",\n      \"rounded\": 0,\n      \"organic\": 0,\n      \"textured\": true,\n      \"objects\": 1,\n      \"maxExcess\": 1.4901161138336505e-9\n    },\n    {\n      \"preset\": \"room\",\n      \"rounded\": 5,\n      \"organic\": 0,\n      \"textured\": true,\n      \"objects\": 10,\n      \"maxExcess\": 9.536743128535363e-8\n    },\n    {\n      \"preset\": \"living-room\",\n      \"rounded\": 14,\n      \"organic\": 0,\n      \"textured\": true,\n      \"objects\": 18,\n      \"maxExcess\": 2.1457672083613488e-8\n    },\n    {\n      \"preset\": \"bedroom\",\n      \"rounded\": 15,\n      \"organic\": 0,\n      \"textured\": true,\n      \"objects\": 19,\n      \"maxExcess\": 2.3841858265427618e-8\n    },\n    {\n      \"preset\": \"kitchen\",\n      \"rounded\": 13,\n      \"organic\": 0,\n      \"textured\": true,\n      \"objects\": 17,\n      \"maxExcess\": 4.768371586472142e-8\n    },\n    {\n      \"preset\": \"office\",\n      \"rounded\": 22,\n      \"organic\": 0,\n      \"textured\": true,\n      \"objects\": 26,\n      \"maxExcess\": 1.4305114759416426e-8\n    },\n    {\n      \"preset\": \"school\",\n      \"rounded\": 24,\n      \"organic\": 0,\n      \"textured\": true,\n      \"objects\": 28,\n      \"maxExcess\": 2.3841857821338408e-8\n    },\n    {\n      \"preset\": \"hospital\",\n      \"rounded\": 14,\n      \"organic\": 0,\n      \"textured\": true,\n      \"objects\": 18,\n      \"maxExcess\": 3.814697269177714e-8\n    },\n    {\n      \"preset\": \"street\",\n      \"rounded\": 17,\n      \"organic\": 2,\n      \"textured\": true,\n      \"objects\": 20,\n      \"maxExcess\": 4.768371586472142e-8\n    },\n    {\n      \"preset\": \"park\",\n      \"rounded\": 8,\n      \"organic\": 9,\n      \"textured\": true,\n      \"objects\": 18,\n      \"maxExcess\": 1.1920929132713809e-8\n    },\n    {\n      \"preset\": \"supermarket\",\n      \"rounded\": 26,\n      \"organic\": 0,\n      \"textured\": true,\n      \"objects\": 30,\n      \"maxExcess\": 4.768371586472142e-8\n    },\n    {\n      \"preset\": \"gym\",\n      \"rounded\": 15,\n      \"organic\": 0,\n      \"textured\": true,\n      \"objects\": 19,\n      \"maxExcess\": 2.384185793236071e-8\n    },\n    {\n      \"preset\": \"desert\",\n      \"rounded\": 8,\n      \"organic\": 6,\n      \"textured\": true,\n      \"objects\": 15,\n      \"maxExcess\": 1.907348634588857e-8\n    },\n    {\n      \"preset\": \"factory\",\n      \"rounded\": 14,\n      \"organic\": 0,\n      \"textured\": true,\n      \"objects\": 18,\n      \"maxExcess\": 2.3841858265427618e-8\n    },\n    {\n      \"preset\": \"lab\",\n      \"rounded\": 14,\n      \"organic\": 0,\n      \"textured\": true,\n      \"objects\": 18,\n      \"maxExcess\": 2.3841858265427618e-8\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "file": "environment-v330/test-placement.mjs",
+      "label": "environment placement regression",
+      "pass": true,
+      "status": 0,
+      "error": null,
+      "stdout": "{\n  \"pass\": true,\n  \"checks\": 20,\n  \"cases\": [\n    {\n      \"preset\": \"studio\",\n      \"placed\": [\n        {\n          \"id\": \"desk\",\n          \"type\": \"table\",\n          \"x\": -5,\n          \"z\": -4,\n          \"turn\": 0\n        },\n        {\n          \"id\": \"seat\",\n          \"type\": \"chair\",\n          \"x\": 4,\n          \"z\": -4,\n          \"turn\": 0\n        },\n        {\n          \"id\": \"plant\",\n          \"type\": \"tree\",\n          \"x\": -3,\n          \"z\": -4,\n          \"turn\": 0\n        }\n      ],\n      \"clearance\": 2.205767397880554\n    },\n    {\n      \"preset\": \"room\",\n      \"placed\": [\n        {\n          \"id\": \"desk\",\n          \"type\": \"table\",\n          \"x\": 0,\n          \"z\": -4,\n          \"turn\": 0\n        },\n        {\n          \"id\": \"seat\",\n          \"type\": \"chair\",\n          \"x\": -5,\n          \"z\": -3,\n          \"turn\": 0\n        },\n        {\n          \"id\": \"plant\",\n          \"type\": \"tree\",\n          \"x\": 4,\n          \"z\": -3,\n          \"turn\": 0\n        }\n      ],\n      \"clearance\": 1.420396702309179\n    },\n    {\n      \"preset\": \"office\",\n      \"placed\": [\n        {\n          \"id\": \"desk\",\n          \"type\": \"table\",\n          \"x\": 3,\n          \"z\": -4,\n          \"turn\": 1\n        },\n        {\n          \"id\": \"seat\",\n          \"type\": \"chair\",\n          \"x\": 0,\n          \"z\": -4,\n          \"turn\": 0\n        },\n        {\n          \"id\": \"plant\",\n          \"type\": \"tree\",\n          \"x\": -5,\n          \"z\": -3,\n          \"turn\": 0\n        }\n      ],\n      \"clearance\": 1.7019713260214742\n    },\n    {\n      \"preset\": \"park\",\n      \"placed\": [\n        {\n          \"id\": \"desk\",\n          \"type\": \"table\",\n          \"x\": -3,\n          \"z\": -4,\n          \"turn\": 0\n        },\n        {\n          \"id\": \"seat\",\n          \"type\": \"chair\",\n          \"x\": 3,\n          \"z\": -4,\n          \"turn\": 0\n        },\n        {\n          \"id\": \"plant\",\n          \"type\": \"tree\",\n          \"x\": 4,\n          \"z\": -3,\n          \"turn\": 0\n        }\n      ],\n      \"clearance\": 1.203503969674142\n    }\n  ],\n  \"blocked\": [\n    {\n      \"id\": \"too-large\",\n      \"type\": \"bed\",\n      \"reason\": \"No safe slot\"\n    }\n  ],\n  \"scope\": \"Structured requested props, conservative sampled actor bounds; no live path planning\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "file": "test-sit.mjs",
+      "label": "sit-state synthetic regression",
+      "pass": true,
+      "status": 0,
+      "error": null,
+      "stdout": "PASS 139281 synthetic assertions (state, clipped triangle, QA; no GLB or browser)\n",
+      "stderr": ""
+    },
+    {
+      "file": "test-seat-support.mjs",
+      "label": "seat-support synthetic regression",
+      "pass": true,
+      "status": 0,
+      "error": null,
+      "stdout": "PASS 12 synthetic seat-support assertions (not GLB/runtime)\n",
+      "stderr": ""
+    },
+    {
+      "file": "production-v335/test-body-design.mjs",
+      "label": "bespoke body profiles and front/side/back rig",
+      "pass": true,
+      "status": 0,
+      "error": null,
+      "stdout": "{\n  \"pass\": true,\n  \"checks\": 129,\n  \"profiles\": [\n    {\n      \"id\": \"athletic-blue\",\n      \"label\": \"Athletic\"\n    },\n    {\n      \"id\": \"relaxed-orange\",\n      \"label\": \"Relaxed\"\n    },\n    {\n      \"id\": \"slim-green\",\n      \"label\": \"Slim\"\n    },\n    {\n      \"id\": \"stocky-purple\",\n      \"label\": \"Stocky\"\n    }\n  ],\n  \"views\": [\n    \"front\",\n    \"side\",\n    \"back\"\n  ],\n  \"visualMode\": \"2d-in-3d\",\n  \"nativeSkeletonModified\": false,\n  \"scope\": \"vector body silhouette, torso/hip/limb shaping, clothing detail, facial profile switching; no motion/physics engine changes\"\n}\n",
+      "stderr": ""
+    }
+  ],
+  "visualMode": "2d-in-3d",
+  "audio": "deferred-final-stage"
+}

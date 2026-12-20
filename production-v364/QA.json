@@ -1,0 +1,130 @@
+{
+  "checks": [
+    {
+      "name": "duration and dimensions",
+      "pass": true
+    },
+    {
+      "name": "timeline covers reference",
+      "pass": true
+    },
+    {
+      "name": "ordered positive candidate shots",
+      "pass": true
+    },
+    {
+      "name": "initial render all",
+      "pass": true
+    },
+    {
+      "name": "unchanged reuse all",
+      "pass": true
+    },
+    {
+      "name": "only edited shot rendered",
+      "pass": true
+    },
+    {
+      "name": "unchanged outputs byte and mtime identical",
+      "pass": true
+    },
+    {
+      "name": "edited output changed",
+      "pass": true
+    },
+    {
+      "name": "corrupt cached shot regenerated",
+      "pass": true
+    },
+    {
+      "name": "global change invalidates all",
+      "pass": true
+    },
+    {
+      "name": "candidate frames decoded",
+      "pass": true
+    }
+  ],
+  "passed": 11,
+  "reference": {
+    "probe": {
+      "duration": 54.0,
+      "width": 1080,
+      "height": 960,
+      "fps": "12/1"
+    },
+    "threshold": 0.03,
+    "cuts": [
+      10.0,
+      19.0,
+      28.0,
+      41.0
+    ],
+    "shots": [
+      {
+        "id": "s01",
+        "start": 0.0,
+        "end": 10.0
+      },
+      {
+        "id": "s02",
+        "start": 10.0,
+        "end": 19.0
+      },
+      {
+        "id": "s03",
+        "start": 19.0,
+        "end": 28.0
+      },
+      {
+        "id": "s04",
+        "start": 28.0,
+        "end": 41.0
+      },
+      {
+        "id": "s05",
+        "start": 41.0,
+        "end": 54.0
+      }
+    ],
+    "status": "candidate cuts only; editorial validation needed"
+  },
+  "visualHeuristics": [
+    {
+      "shot": "s01",
+      "time": 5.0,
+      "mean_luma": 136.84555457746478,
+      "std_luma": 47.384941286193076,
+      "dark_or_flat_candidate": false
+    },
+    {
+      "shot": "s02",
+      "time": 14.5,
+      "mean_luma": 137.65823063380282,
+      "std_luma": 45.71681416885505,
+      "dark_or_flat_candidate": false
+    },
+    {
+      "shot": "s03",
+      "time": 23.5,
+      "mean_luma": 138.04727112676056,
+      "std_luma": 45.50825055342749,
+      "dark_or_flat_candidate": false
+    },
+    {
+      "shot": "s04",
+      "time": 34.5,
+      "mean_luma": 143.87435079225352,
+      "std_luma": 42.39480848712958,
+      "dark_or_flat_candidate": false
+    },
+    {
+      "shot": "s05",
+      "time": 47.5,
+      "mean_luma": 141.85494058098593,
+      "std_luma": 42.72903935446948,
+      "dark_or_flat_candidate": false
+    }
+  ],
+  "scope": "FFmpeg clip preview cache only; not real EduShorts renderer, no geometry or physics certification; no automatic correction."
+}

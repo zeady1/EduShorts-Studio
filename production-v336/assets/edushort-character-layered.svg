@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>EduShorts original layered character — Rigby2D import test</title>
+  <desc>Original front-facing 2D educational explainer character. Separate named groups are intended for Rigby2D SVG import and AutoRig testing.</desc>
+  <defs>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd8bd"/><stop offset="1" stop-color="#d99572"/></linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0" stop-color="#3d9ac0"/><stop offset="1" stop-color="#176081"/></linearGradient>
+    <linearGradient id="pants" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#485b78"/><stop offset="1" stop-color="#27364d"/></linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0" stop-color="#4b3834"/><stop offset="1" stop-color="#211e24"/></linearGradient>
+    <style>
+      .outline{stroke:#24313d;stroke-width:11;stroke-linejoin:round;stroke-linecap:round}
+      .detail{stroke:#24313d;stroke-width:7;stroke-linejoin:round;stroke-linecap:round;fill:none}
+      .fine{stroke:#f8e7d6;stroke-width:5;stroke-linecap:round;fill:none;opacity:.85}
+    </style>
+  </defs>
+  <!-- Back hair and ears -->
+  <g id="hair_back">
+    <path class="outline" fill="url(#hair)" d="M390 250 C350 190 375 102 455 82 C520 42 635 77 661 155 C691 245 637 304 614 332 L408 326 Z"/>
+  </g>
+  <g id="ear_l">
+    <path class="outline" fill="url(#skin)" d="M389 245 C344 218 328 264 349 311 C364 343 398 337 415 303 Z"/>
+    <path fill="#c77d61" d="M374 265 Q355 262 365 294 Q377 311 389 292 Z"/>
+  </g>
+  <g id="ear_r">
+    <path class="outline" fill="url(#skin)" d="M635 245 C680 218 696 264 675 311 C660 343 626 337 609 303 Z"/>
+    <path fill="#c77d61" d="M650 265 Q669 262 659 294 Q647 311 635 292 Z"/>
+  </g>
+  <!-- Legs -->
+  <g id="thigh_l">
+    <path class="outline" fill="url(#pants)" d="M438 594 C420 630 418 700 422 754 L492 765 C513 713 512 646 508 604 Z"/>
+    <path fill="#637796" opacity=".45" d="M441 620 Q458 612 476 619 L465 742 L440 744 Z"/>
+  </g>
+  <g id="thigh_r">
+    <path class="outline" fill="url(#pants)" d="M516 604 C512 646 511 713 532 765 L602 754 C606 700 604 630 586 594 Z"/>
+    <path fill="#637796" opacity=".35" d="M551 619 Q569 612 587 620 L588 744 L563 742 Z"/>
+  </g>
+  <g id="shin_l">
+    <path class="outline" fill="url(#pants)" d="M425 744 C416 796 417 856 421 910 L493 912 C498 859 495 799 492 756 Z"/>
+    <path fill="#1d2b3f" opacity=".45" d="M430 770 L458 775 L454 898 L430 898 Z"/>
+  </g>
+  <g id="shin_r">
+    <path class="outline" fill="url(#pants)" d="M532 756 C529 799 526 859 531 912 L603 910 C607 856 608 796 599 744 Z"/>
+    <path fill="#1d2b3f" opacity=".45" d="M567 775 L595 770 L595 898 L571 898 Z"/>
+  </g>
+  <g id="foot_l">
+    <path class="outline" fill="#f1eee8" d="M421 884 C411 907 384 918 365 932 C348 945 354 971 379 978 L497 978 C518 976 522 953 506 937 L477 907 L472 887 Z"/>
+    <path fill="#3b9ac0" stroke="#24313d" stroke-width="7" d="M363 948 Q425 960 500 946 L509 963 Q506 978 489 979 L380 979 Q357 977 363 948 Z"/>
+    <path class="detail" d="M420 929 L471 929 M414 943 L467 943"/>
+  </g>
+  <g id="foot_r">
+    <path class="outline" fill="#f1eee8" d="M552 887 L547 907 L518 937 C502 953 506 976 527 978 L645 978 C670 971 676 945 659 932 C640 918 613 907 603 884 Z"/>
+    <path fill="#3b9ac0" stroke="#24313d" stroke-width="7" d="M519 946 Q594 960 656 948 Q662 977 639 979 L530 979 Q513 978 519 946 Z"/>
+    <path class="detail" d="M550 929 L601 929 M555 943 L608 943"/>
+  </g>
+  <!-- Pelvis and torso -->
+  <g id="pelvis">
+    <path class="outline" fill="#35445d" d="M405 548 C431 525 590 525 619 548 L604 638 C568 661 453 661 420 638 Z"/>
+    <path fill="#52637c" d="M429 565 Q512 583 595 565 L588 626 Q512 647 436 626 Z"/>
+    <path fill="#d7b26f" stroke="#24313d" stroke-width="7" d="M489 570 H535 V600 H489 Z"/>
+  </g>
+  <g id="torso">
+    <path class="outline" fill="url(#shirt)" d="M427 286 C452 268 477 258 512 258 C547 258 572 268 597 286 L647 323 C662 334 663 355 653 374 L623 427 L615 562 C559 591 465 591 409 562 L401 427 L371 374 C361 355 362 334 377 323 Z"/>
+    <path fill="#176081" opacity=".7" d="M512 277 L512 566 Q464 572 423 553 L416 422 L384 354 L427 319 Z"/>
+    <path fill="#54a9ca" opacity=".45" d="M526 280 Q572 285 590 311 L626 343 L600 398 L588 546 Q554 563 526 565 Z"/>
+    <path d="M512 285 L512 552" stroke="#f3d6b6" stroke-width="7" opacity=".9"/>
+    <path d="M500 340 H524 M500 371 H524 M500 402 H524" stroke="#f3d6b6" stroke-width="5" stroke-linecap="round"/>
+    <path d="M421 423 Q452 439 481 429 L481 503 Q449 511 420 495 Z" fill="#236f91" stroke="#24313d" stroke-width="7"/>
+    <path d="M543 429 Q573 439 604 423 L604 495 Q575 511 543 503 Z" fill="#236f91" stroke="#24313d" stroke-width="7"/>
+    <path d="M428 442 L470 442 M550 442 L596 442" stroke="#83c7dd" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g id="neck">
+    <path class="outline" fill="url(#skin)" d="M472 230 L552 230 L563 298 Q512 324 461 298 Z"/>
+  </g>
+  <!-- Arms -->
+  <g id="upperarm_l">
+    <path class="outline" fill="url(#shirt)" d="M390 302 C359 307 338 335 327 373 L306 441 C301 461 315 480 336 480 C353 480 365 466 371 449 L405 365 Z"/>
+    <path fill="#57a9c8" d="M379 321 Q354 333 346 373 L334 430 L357 438 L389 362 Z" opacity=".6"/>
+  </g>
+  <g id="upperarm_r">
+    <path class="outline" fill="url(#shirt)" d="M634 302 C665 307 686 335 697 373 L718 441 C723 461 709 480 688 480 C671 480 659 466 653 449 L619 365 Z"/>
+    <path fill="#57a9c8" d="M645 321 Q670 333 678 373 L690 430 L667 438 L635 362 Z" opacity=".6"/>
+  </g>
+  <g id="forearm_l">
+    <path class="outline" fill="url(#skin)" d="M309 450 C295 477 286 526 280 570 C277 590 291 606 310 606 C328 606 339 594 343 575 L366 477 C369 459 355 444 336 440 Z"/>
+    <path fill="#ffd9c2" d="M309 475 Q321 480 341 478 L324 573 Q313 584 298 575 Z" opacity=".55"/>
+  </g>
+  <g id="forearm_r">
+    <path class="outline" fill="url(#skin)" d="M715 450 C729 477 738 526 744 570 C747 590 733 606 714 606 C696 606 685 594 681 575 L658 477 C655 459 669 444 688 440 Z"/>
+    <path fill="#ffd9c2" d="M715 475 Q703 480 683 478 L700 573 Q711 584 726 575 Z" opacity=".55"/>
+  </g>
+  <g id="hand_l">
+    <path class="outline" fill="url(#skin)" d="M282 584 C267 579 256 591 258 608 L262 637 C263 648 276 653 283 644 L286 668 C288 681 304 683 310 671 L313 650 C321 661 337 654 336 641 L332 609 C330 590 316 582 302 588 Z"/>
+    <path class="detail" d="M276 610 L278 638 M297 610 L300 646 M316 610 L319 638"/>
+  </g>
+  <g id="hand_r">
+    <path class="outline" fill="url(#skin)" d="M742 584 C757 579 768 591 766 608 L762 637 C761 648 748 653 741 644 L738 668 C736 681 720 683 714 671 L711 650 C703 661 687 654 688 641 L692 609 C694 590 708 582 722 588 Z"/>
+    <path class="detail" d="M748 610 L746 638 M727 610 L724 646 M708 610 L705 638"/>
+  </g>
+  <!-- Face -->
+  <g id="head">
+    <path class="outline" fill="url(#skin)" d="M512 104 C590 104 634 160 629 226 C625 299 579 346 512 346 C445 346 399 299 395 226 C390 160 434 104 512 104 Z"/>
+    <path fill="#f9c8a7" opacity=".5" d="M423 212 Q437 150 488 141 Q455 173 461 244 Q465 295 496 325 Q438 313 423 260 Z"/>
+  </g>
+  <g id="brow_l">
+    <path d="M440 205 Q468 188 488 204" fill="none" stroke="#392b2a" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <g id="brow_r">
+    <path d="M536 204 Q558 188 584 205" fill="none" stroke="#392b2a" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <g id="eye_l">
+    <ellipse cx="465" cy="231" rx="19" ry="25" fill="#fff" stroke="#24313d" stroke-width="5"/>
+    <ellipse cx="470" cy="234" rx="9" ry="14" fill="#263a4c"/><circle cx="473" cy="228" r="4" fill="#fff"/>
+  </g>
+  <g id="eye_r">
+    <ellipse cx="559" cy="231" rx="19" ry="25" fill="#fff" stroke="#24313d" stroke-width="5"/>
+    <ellipse cx="554" cy="234" rx="9" ry="14" fill="#263a4c"/><circle cx="557" cy="228" r="4" fill="#fff"/>
+  </g>
+  <g id="nose">
+    <path d="M512 235 Q499 260 510 268 Q520 274 528 265" fill="none" stroke="#b97860" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <g id="mouth">
+    <path d="M481 292 Q512 317 543 292" fill="none" stroke="#8c4c45" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <g id="hair_front">
+    <path class="outline" fill="url(#hair)" d="M396 211 C379 148 413 95 466 83 C520 55 601 77 632 132 C649 162 641 198 625 219 C607 196 586 183 561 176 C531 194 498 193 474 176 C454 198 428 209 396 211 Z"/>
+    <path d="M421 145 Q457 94 504 105 M516 106 Q569 94 603 137" fill="none" stroke="#80645b" stroke-width="9" stroke-linecap="round" opacity=".65"/>
+  </g>
+  <g id="shirt_badge">
+    <circle cx="575" cy="352" r="18" fill="#f1c36d" stroke="#24313d" stroke-width="6"/>
+    <path d="M566 352 L573 360 L586 342" fill="none" stroke="#24313d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

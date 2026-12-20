@@ -1,0 +1,7 @@
+import fs from 'node:fs';import {BVHLoader} from '../.vite-v319/deps/three_addons_loaders_BVHLoader__js.js';import {Vector3,Quaternion} from '../.vite-v319/deps/three.js';
+const {skeleton,clip}=new BVHLoader().parse(fs.readFileSync(new URL('./140_03.bvh',import.meta.url),'utf8'));
+const root=skeleton.bones[0]; const bones=new Map(skeleton.bones.map(b=>[b.name,b]));const tracks=clip.tracks.map(t=>({t,ip:t.createInterpolant(),bone:bones.get(t.name.split('.')[0]),prop:t.name.split('.')[1]}));
+function sample(t){for(const x of tracks)x.bone[x.prop].fromArray(x.ip.evaluate(t));root.updateMatrixWorld(true);return Object.fromEntries([...bones].filter(([k])=>k!=='ENDSITE').map(([k,b])=>[k,{p:b.getWorldPosition(new Vector3()).toArray(),q:b.getWorldQuaternion(new Quaternion()).toArray()}]));}
+console.log(clip.duration,clip.tracks.length,skeleton.bones.length,tracks[0].t.times.length);for(let t=0;t<=clip.duration;t+=.5){const p=sample(t);console.log(t,p.Hips.p.map(x=>x.toFixed(1)),p.Head.p.map(x=>x.toFixed(1)),p.LeftFoot.p[1].toFixed(1),p.RightFoot.p[1].toFixed(1),p.LeftHand.p[1].toFixed(1),p.RightHand.p[1].toFixed(1));}
+for(const t of [0,.5,1,3,4,5,6,8.5]){const p=sample(t);console.log('pose',t,JSON.stringify(Object.fromEntries(['Hips','LeftUpLeg','RightUpLeg','Neck','LeftArm','RightArm','LeftForeArm','LeftHand','LeftLeg','LeftFoot','LeftToeBase'].map(k=>[k,p[k].p.map(v=>+v.toFixed(2))]))));}
+for(const dir of ['left','right']){const a=JSON.parse(fs.readFileSync(dir+'0.8.json')).find(f=>f.stage==='settled-hold');console.log(dir,a.t,a.poses[0],a.poses[1]);}

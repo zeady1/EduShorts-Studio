@@ -1,0 +1,47 @@
+{
+  "project": "EduShorts Studio",
+  "version": "3.15.2",
+  "base": "3.15.1",
+  "scope": "Forward fall arrest and recovery with planted feet",
+  "status": "approved",
+  "visualApproval": "User selected option A",
+  "dateRiyadh": "2026-12-13",
+  "engineeringPass": true,
+  "renderFrames": 420,
+  "denseAudit": {
+    "pass": true,
+    "finite": true,
+    "coverage": true,
+    "samples": 841,
+    "failedFrames": 0,
+    "braceFrames": 150,
+    "handContactFailed": 0,
+    "maxHandGap": 0.0020030281845130338,
+    "maxHandDrift": 2.3606651755379018E-07,
+    "maxFloorDepth": 4.858646765693031E-06,
+    "maxFootError": 5.269578195356879E-06,
+    "maxFootGap": 3.9517184746706846E-08,
+    "maxAnkleError": 5.268261391965026E-06,
+    "maxEndpointError": 2.5498802937846494E-07,
+    "maxStableBalance": 0,
+    "maxTransientBalance": 0,
+    "minHeadClearance": 0.3862002424874307,
+    "maxPitch": 1.05,
+    "maxDrop": 0.2,
+    "crossingFrames": 0
+  },
+  "artifacts": [
+    {
+      "name": "EduShorts-v3.15.2.zip",
+      "sha256": "F72BA8F571886F7702EC7996323D2F93461A3EA566B76ED306AC8A19291D46CD"
+    },
+    {
+      "name": "interaction-v3152-forward-1080p60-qa.json",
+      "sha256": "A79DBF4F44712BDC6B1D9F084C242A8D9B007EE283D57F7726D8A42D1A38CB31"
+    },
+    {
+      "name": "interaction-v3152-forward-1080p60.mp4",
+      "sha256": "638044A691387DF517139A71680EB4207B2A67995C126000F17DB69FF9FC48BB"
+    }
+  ]
+}

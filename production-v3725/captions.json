@@ -1,0 +1,800 @@
+[
+  {
+    "text": "لو",
+    "startMs": 0,
+    "endMs": 500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " بقيت",
+    "startMs": 500,
+    "endMs": 1000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " صاحي",
+    "startMs": 1000,
+    "endMs": 1500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " يومًا",
+    "startMs": 1500,
+    "endMs": 2000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " كاملًا،",
+    "startMs": 2000,
+    "endMs": 2500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " وش",
+    "startMs": 2500,
+    "endMs": 3000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " أول",
+    "startMs": 3000,
+    "endMs": 3500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " شيء",
+    "startMs": 3500,
+    "endMs": 4000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ممكن",
+    "startMs": 4000,
+    "endMs": 4500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " يتغيّر؟",
+    "startMs": 4500,
+    "endMs": 5000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "كل",
+    "startMs": 5000,
+    "endMs": 5714,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ساعة",
+    "startMs": 5714,
+    "endMs": 6429,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " تقضيها",
+    "startMs": 6429,
+    "endMs": 7143,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " مستيقظًا",
+    "startMs": 7143,
+    "endMs": 7857,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " تزيد",
+    "startMs": 7857,
+    "endMs": 8571,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " حاجتك",
+    "startMs": 8571,
+    "endMs": 9286,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " للنوم.",
+    "startMs": 9286,
+    "endMs": 10000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "يتراكم",
+    "startMs": 10000,
+    "endMs": 10556,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " الأدينوسين",
+    "startMs": 10556,
+    "endMs": 11111,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " أثناء",
+    "startMs": 11111,
+    "endMs": 11667,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " اليقظة،",
+    "startMs": 11667,
+    "endMs": 12222,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " وهو",
+    "startMs": 12222,
+    "endMs": 12778,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " أحد",
+    "startMs": 12778,
+    "endMs": 13333,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " العوامل",
+    "startMs": 13333,
+    "endMs": 13889,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " المرتبطة",
+    "startMs": 13889,
+    "endMs": 14444,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " بالنعاس.",
+    "startMs": 14444,
+    "endMs": 15000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "بعد",
+    "startMs": 15000,
+    "endMs": 15500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ليلة",
+    "startMs": 15500,
+    "endMs": 16000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " بلا",
+    "startMs": 16000,
+    "endMs": 16500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " نوم،",
+    "startMs": 16500,
+    "endMs": 17000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " قد",
+    "startMs": 17000,
+    "endMs": 17500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " يصعب",
+    "startMs": 17500,
+    "endMs": 18000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " عليك",
+    "startMs": 18000,
+    "endMs": 18500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " متابعة",
+    "startMs": 18500,
+    "endMs": 19000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ما",
+    "startMs": 19000,
+    "endMs": 19500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " تقرأ.",
+    "startMs": 19500,
+    "endMs": 20000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "قلّة",
+    "startMs": 20000,
+    "endMs": 20625,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " النوم",
+    "startMs": 20625,
+    "endMs": 21250,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " قد",
+    "startMs": 21250,
+    "endMs": 21875,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " تصعّب",
+    "startMs": 21875,
+    "endMs": 22500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " تذكّر",
+    "startMs": 22500,
+    "endMs": 23125,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " التفاصيل",
+    "startMs": 23125,
+    "endMs": 23750,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " واتخاذ",
+    "startMs": 23750,
+    "endMs": 24375,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " القرارات.",
+    "startMs": 24375,
+    "endMs": 25000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "حتى",
+    "startMs": 25000,
+    "endMs": 25625,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " المواقف",
+    "startMs": 25625,
+    "endMs": 26250,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " البسيطة",
+    "startMs": 26250,
+    "endMs": 26875,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " قد",
+    "startMs": 26875,
+    "endMs": 27500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " يصعب",
+    "startMs": 27500,
+    "endMs": 28125,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " فيها",
+    "startMs": 28125,
+    "endMs": 28750,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ضبط",
+    "startMs": 28750,
+    "endMs": 29375,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " انفعالك.",
+    "startMs": 29375,
+    "endMs": 30000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "قد",
+    "startMs": 30000,
+    "endMs": 30455,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " تغفو",
+    "startMs": 30455,
+    "endMs": 30909,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " لثوانٍ",
+    "startMs": 30909,
+    "endMs": 31364,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " من",
+    "startMs": 31364,
+    "endMs": 31818,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " دون",
+    "startMs": 31818,
+    "endMs": 32273,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " أن",
+    "startMs": 32273,
+    "endMs": 32727,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " تنتبه.",
+    "startMs": 32727,
+    "endMs": 33182,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " يسمّى",
+    "startMs": 33182,
+    "endMs": 33636,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " هذا",
+    "startMs": 33636,
+    "endMs": 34091,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " النوم",
+    "startMs": 34091,
+    "endMs": 34545,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " الخاطف.",
+    "startMs": 34545,
+    "endMs": 35000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "بسرعة",
+    "startMs": 35000,
+    "endMs": 35417,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ٦٠",
+    "startMs": 35417,
+    "endMs": 35833,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " كم",
+    "startMs": 35833,
+    "endMs": 36250,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " في",
+    "startMs": 36250,
+    "endMs": 36667,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " الساعة،",
+    "startMs": 36667,
+    "endMs": 37083,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " تقطع",
+    "startMs": 37083,
+    "endMs": 37500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " السيارة",
+    "startMs": 37500,
+    "endMs": 37917,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ٥٠",
+    "startMs": 37917,
+    "endMs": 38333,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " مترًا",
+    "startMs": 38333,
+    "endMs": 38750,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " في",
+    "startMs": 38750,
+    "endMs": 39167,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ثلاث",
+    "startMs": 39167,
+    "endMs": 39583,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ثوانٍ.",
+    "startMs": 39583,
+    "endMs": 40000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "قد",
+    "startMs": 40000,
+    "endMs": 40625,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " تتأخر",
+    "startMs": 40625,
+    "endMs": 41250,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " في",
+    "startMs": 41250,
+    "endMs": 41875,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ملاحظة",
+    "startMs": 41875,
+    "endMs": 42500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " الخطر",
+    "startMs": 42500,
+    "endMs": 43125,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " والضغط",
+    "startMs": 43125,
+    "endMs": 43750,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " على",
+    "startMs": 43750,
+    "endMs": 44375,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " الفرامل.",
+    "startMs": 44375,
+    "endMs": 45000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "لا",
+    "startMs": 45000,
+    "endMs": 45500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " تبدأ",
+    "startMs": 45500,
+    "endMs": 46000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " القيادة.",
+    "startMs": 46000,
+    "endMs": 46500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " وإذا",
+    "startMs": 46500,
+    "endMs": 47000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " كنت",
+    "startMs": 47000,
+    "endMs": 47500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " تقود،",
+    "startMs": 47500,
+    "endMs": 48000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " توقّف",
+    "startMs": 48000,
+    "endMs": 48500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " في",
+    "startMs": 48500,
+    "endMs": 49000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " مكان",
+    "startMs": 49000,
+    "endMs": 49500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " آمن.",
+    "startMs": 49500,
+    "endMs": 50000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "من",
+    "startMs": 50000,
+    "endMs": 50417,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " عمر",
+    "startMs": 50417,
+    "endMs": 50833,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ١٨",
+    "startMs": 50833,
+    "endMs": 51250,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " إلى",
+    "startMs": 51250,
+    "endMs": 51667,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ٦٠",
+    "startMs": 51667,
+    "endMs": 52083,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " سنة،",
+    "startMs": 52083,
+    "endMs": 52500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " التوصية",
+    "startMs": 52500,
+    "endMs": 52917,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " سبع",
+    "startMs": 52917,
+    "endMs": 53333,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ساعات",
+    "startMs": 53333,
+    "endMs": 53750,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " أو",
+    "startMs": 53750,
+    "endMs": 54167,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " أكثر",
+    "startMs": 54167,
+    "endMs": 54583,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " يوميًا.",
+    "startMs": 54583,
+    "endMs": 55000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "اختر",
+    "startMs": 55000,
+    "endMs": 55556,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " وقتًا",
+    "startMs": 55556,
+    "endMs": 56111,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ثابتًا",
+    "startMs": 56111,
+    "endMs": 56667,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " للنوم",
+    "startMs": 56667,
+    "endMs": 57222,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " والاستيقاظ،",
+    "startMs": 57222,
+    "endMs": 57778,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " حتى",
+    "startMs": 57778,
+    "endMs": 58333,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " في",
+    "startMs": 58333,
+    "endMs": 58889,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " نهاية",
+    "startMs": 58889,
+    "endMs": 59444,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " الأسبوع.",
+    "startMs": 59444,
+    "endMs": 60000,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

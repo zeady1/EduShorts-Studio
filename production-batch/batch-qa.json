@@ -1,0 +1,338 @@
+{
+  "pass": true,
+  "results": [
+    {
+      "name": "2D adapter",
+      "pass": true,
+      "detail": {
+        "pass": true,
+        "checks": 5047,
+        "samples": 420,
+        "actors": 2,
+        "source": "actual RobotExpressive GLB, Walking animation plus synthetic tilt; planned camera; no native physics rerun or WebGL render",
+        "limits": [
+          "2D flat ellipses are draft artwork",
+          "single depth plane per actor; occlusion and floor contact not certified",
+          "no actual word audio alignment"
+        ]
+      }
+    },
+    {
+      "name": "media pipeline",
+      "pass": true,
+      "detail": {
+        "pass": true,
+        "checks": 10,
+        "streams": [
+          "video",
+          "audio",
+          "subtitle"
+        ],
+        "duration": 14,
+        "scope": "Synthetic silence/black video and draft word intervals as test fixtures only; soft subtitle track; no real narration, no forced alignment, no final render"
+      }
+    },
+    {
+      "name": "legacy camera",
+      "pass": true,
+      "detail": {
+        "pass": true,
+        "checks": 922,
+        "plan": {
+          "pass": true,
+          "words": 20,
+          "shots": 4,
+          "duration": 14,
+          "warnings": [
+            "Draft timestamps: no narration alignment, not production-ready",
+            "Editorial verification pending"
+          ]
+        },
+        "framing": {
+          "samples": 420,
+          "maxX": 0.7850675944332219,
+          "minY": -0.2171477949049564,
+          "maxY": 0.35289370882697885,
+          "failedFrames": 0,
+          "scope": "30 fps sampled AABB from approved left0.8 baseline, not rendered frames or occlusion"
+        },
+        "capability": "3D existing motion; draft timestamps, no audio, cutaway or 2D rig; browser and user PC not tested"
+      }
+    },
+    {
+      "name": "legacy environment",
+      "pass": true,
+      "detail": {
+        "pass": true,
+        "checks": 350,
+        "presets": [
+          {
+            "preset": "studio",
+            "rounded": 0,
+            "organic": 0,
+            "textured": true,
+            "objects": 1,
+            "maxExcess": 1.4901161138336505e-09
+          },
+          {
+            "preset": "room",
+            "rounded": 5,
+            "organic": 0,
+            "textured": true,
+            "objects": 10,
+            "maxExcess": 9.536743128535363e-08
+          },
+          {
+            "preset": "living-room",
+            "rounded": 14,
+            "organic": 0,
+            "textured": true,
+            "objects": 18,
+            "maxExcess": 2.1457672083613488e-08
+          },
+          {
+            "preset": "bedroom",
+            "rounded": 15,
+            "organic": 0,
+            "textured": true,
+            "objects": 19,
+            "maxExcess": 2.3841858265427618e-08
+          },
+          {
+            "preset": "kitchen",
+            "rounded": 13,
+            "organic": 0,
+            "textured": true,
+            "objects": 17,
+            "maxExcess": 4.768371586472142e-08
+          },
+          {
+            "preset": "office",
+            "rounded": 22,
+            "organic": 0,
+            "textured": true,
+            "objects": 26,
+            "maxExcess": 1.4305114759416426e-08
+          },
+          {
+            "preset": "school",
+            "rounded": 24,
+            "organic": 0,
+            "textured": true,
+            "objects": 28,
+            "maxExcess": 2.3841857821338408e-08
+          },
+          {
+            "preset": "hospital",
+            "rounded": 14,
+            "organic": 0,
+            "textured": true,
+            "objects": 18,
+            "maxExcess": 3.814697269177714e-08
+          },
+          {
+            "preset": "street",
+            "rounded": 17,
+            "organic": 2,
+            "textured": true,
+            "objects": 20,
+            "maxExcess": 4.768371586472142e-08
+          },
+          {
+            "preset": "park",
+            "rounded": 8,
+            "organic": 9,
+            "textured": true,
+            "objects": 18,
+            "maxExcess": 1.1920929132713809e-08
+          },
+          {
+            "preset": "supermarket",
+            "rounded": 26,
+            "organic": 0,
+            "textured": true,
+            "objects": 30,
+            "maxExcess": 4.768371586472142e-08
+          },
+          {
+            "preset": "gym",
+            "rounded": 15,
+            "organic": 0,
+            "textured": true,
+            "objects": 19,
+            "maxExcess": 2.384185793236071e-08
+          },
+          {
+            "preset": "desert",
+            "rounded": 8,
+            "organic": 6,
+            "textured": true,
+            "objects": 15,
+            "maxExcess": 1.907348634588857e-08
+          },
+          {
+            "preset": "factory",
+            "rounded": 14,
+            "organic": 0,
+            "textured": true,
+            "objects": 18,
+            "maxExcess": 2.3841858265427618e-08
+          },
+          {
+            "preset": "lab",
+            "rounded": 14,
+            "organic": 0,
+            "textured": true,
+            "objects": 18,
+            "maxExcess": 2.3841858265427618e-08
+          }
+        ]
+      }
+    },
+    {
+      "name": "legacy placement",
+      "pass": true,
+      "detail": {
+        "pass": true,
+        "checks": 20,
+        "cases": [
+          {
+            "preset": "studio",
+            "placed": [
+              {
+                "id": "desk",
+                "type": "table",
+                "x": -5,
+                "z": -4,
+                "turn": 0
+              },
+              {
+                "id": "seat",
+                "type": "chair",
+                "x": 4,
+                "z": -4,
+                "turn": 0
+              },
+              {
+                "id": "plant",
+                "type": "tree",
+                "x": -3,
+                "z": -4,
+                "turn": 0
+              }
+            ],
+            "clearance": 2.205767397880554
+          },
+          {
+            "preset": "room",
+            "placed": [
+              {
+                "id": "desk",
+                "type": "table",
+                "x": 0,
+                "z": -4,
+                "turn": 0
+              },
+              {
+                "id": "seat",
+                "type": "chair",
+                "x": -5,
+                "z": -3,
+                "turn": 0
+              },
+              {
+                "id": "plant",
+                "type": "tree",
+                "x": 4,
+                "z": -3,
+                "turn": 0
+              }
+            ],
+            "clearance": 1.420396702309179
+          },
+          {
+            "preset": "office",
+            "placed": [
+              {
+                "id": "desk",
+                "type": "table",
+                "x": 3,
+                "z": -4,
+                "turn": 1
+              },
+              {
+                "id": "seat",
+                "type": "chair",
+                "x": 0,
+                "z": -4,
+                "turn": 0
+              },
+              {
+                "id": "plant",
+                "type": "tree",
+                "x": -5,
+                "z": -3,
+                "turn": 0
+              }
+            ],
+            "clearance": 1.7019713260214742
+          },
+          {
+            "preset": "park",
+            "placed": [
+              {
+                "id": "desk",
+                "type": "table",
+                "x": -3,
+                "z": -4,
+                "turn": 0
+              },
+              {
+                "id": "seat",
+                "type": "chair",
+                "x": 3,
+                "z": -4,
+                "turn": 0
+              },
+              {
+                "id": "plant",
+                "type": "tree",
+                "x": 4,
+                "z": -3,
+                "turn": 0
+              }
+            ],
+            "clearance": 1.203503969674142
+          }
+        ],
+        "blocked": [
+          {
+            "id": "too-large",
+            "type": "bed",
+            "reason": "No safe slot"
+          }
+        ],
+        "scope": "Structured requested props, conservative sampled actor bounds; no live path planning"
+      }
+    }
+  ],
+  "integrity": {
+    "base": "V3.31",
+    "previousFiles": 625,
+    "unchanged": 625,
+    "changed": [],
+    "addedBeforeReport": [
+      "production-batch-preview.html",
+      "production-batch/README.md",
+      "production-batch/export-media.mjs",
+      "production-batch/media-qa.json",
+      "production-batch/qa.json",
+      "production-batch/rig2d.mjs",
+      "production-batch/run-qa.mjs",
+      "production-batch/test-media.mjs",
+      "production-batch/test.mjs",
+      "production-batch/timing.mjs",
+      "start-production-batch.ps1"
+    ]
+  }
+}

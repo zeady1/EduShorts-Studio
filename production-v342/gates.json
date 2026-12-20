@@ -1,0 +1,11 @@
+{
+  "version":"3.42-skills-integration",
+  "designApproved":false,
+  "waveApproved":false,
+  "handPoseLibraryImplemented":false,
+  "viewCoverageApproved":false,
+  "newBodyContactApproved":false,
+  "finalSilentProductionApproved":false,
+  "audioDeferred":true,
+  "protected":"All V3.41 source files; existing Camera Engine V2, physics, Three.js and renderer"
+}

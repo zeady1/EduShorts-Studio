@@ -1,0 +1,347 @@
+{
+  "version": "3.49-view-blend-and-contact-candidate",
+  "scopePass": true,
+  "productionApproved": false,
+  "baselineFilesUnchanged": 864,
+  "changedBaselineFiles": [],
+  "paidCalls": 0,
+  "regression": {
+    "passed": 12,
+    "total": 12,
+    "results": [
+      {
+        "file": "production-v334/test.mjs",
+        "pass": true,
+        "stdoutTail": "{\n  \"pass\": true,\n  \"checks\": 483,\n  \"plan\": {\n    \"pass\": true,\n    \"words\": 20,\n    \"shots\": 4,\n    \"duration\": 14,\n    \"warnings\": [\n      \"Draft timestamps: no narration alignment, not production-ready\",\n      \"Editorial verification pending\"\n    ],\n    \"visualMode\": \"2d-in-3d\",\n    \"audioDeferred\": true,\n    \"actionKeys\": [\n      \"approach\",\n      \"fall\",\n      \"recover\",\n      \"walk-stop\"\n    ]\n  },\n  \"visualMode\": \"2d-in-3d\",\n  \"audioDeferred\": true,\n  \"frames\": 120,\n  \"cutawayFrames\": 90,\n  \"environmentPresets\": 15,\n  \"scope\": \"2D artwork driven by existing GLB skeleton; environment and cutaway geometry; interaction/camera adapters. Native WebGL and user-PC performance are not certified.\"\n}\n",
+        "stderrTail": ""
+      },
+      {
+        "file": "production-v333/test.mjs",
+        "pass": true,
+        "stdoutTail": "{\"pass\":true,\"checks\":1742,\"scope\":\"cutaway geometry and animated markers, depth adapter with native walking, existing planner; not fluid simulation or full contact certification\"}\n",
+        "stderrTail": ""
+      },
+      {
+        "file": "production-v322/test.mjs",
+        "pass": true,
+        "stdoutTail": "0.00100 gap=0.00001 speed=2.83 angular=7.85 stand=true\nleft1.05 aligned: true floor=0.00100 gap=0.00000 speed=2.83 angular=7.85 stand=true\nleft1.05 blend: true floor=0.00100 gap=0.00000 speed=2.83 angular=7.85 stand=true\nright0.6 original: true floor=0.00100 gap=0.00000 speed=2.50 angular=5.10 stand=true\nright0.6 aligned: true floor=0.00100 gap=0.00000 speed=2.03 angular=5.10 stand=true\nright0.6 blend: true floor=0.00100 gap=0.00000 speed=2.03 angular=5.10 stand=true\nright0.8 original: true floor=0.00140 gap=0.00000 speed=2.92 angular=6.59 stand=true\nright0.8 aligned: true floor=0.00100 gap=0.00000 speed=2.92 angular=6.59 stand=true\nright0.8 blend: true floor=0.00100 gap=0.00000 speed=2.92 angular=6.59 stand=true\nright1.05 original: true floor=0.00134 gap=0.00000 speed=2.98 angular=7.58 stand=true\nright1.05 aligned: true floor=0.00098 gap=0.00000 speed=2.98 angular=7.58 stand=true\nright1.05 blend: true floor=0.00098 gap=0.00000 speed=2.98 angular=7.58 stand=true\nchecks 86628 pass true\n",
+        "stderrTail": ""
+      },
+      {
+        "file": "production-v324/test-walk.mjs",
+        "pass": true,
+        "stdoutTail": "e\":0.03957392097591128},\"handR\":{\"contacts\":0,\"continuingContacts\":0,\"slip\":0,\"clearance\":0.42407508860822296},\"handL\":{\"contacts\":0,\"continuingContacts\":0,\"slip\":0,\"clearance\":0.5284127209622462}}},\"walkDistance\":1.585979445695001,\"travel\":[-0.004973207027322998,1.5859716483527964],\"depth\":5.856452212071872e-9,\"gap\":6.866350197783356e-16,\"extent\":0.8184582614736903,\"slip\":0.0008283948760813162,\"intersections\":0,\"recoveryIntersections\":0,\"pairs\":{},\"v\":3.675535883680723,\"w\":5.000444269955209,\"accel\":153.95810573685165,\"stance\":0.00017078589579855308,\"maxDiff\":0,\"maxRotationDiff\":0,\"gates\":{\"handsClear\":true,\"walkDistance\":true,\"transition\":true,\"floor\":true,\"joint\":true,\"framing\":true,\"slip\":true,\"surface\":true,\"speed\":true,\"angular\":true,\"stance\":true},\"pass\":true,\"scope\":\"CPU GLB native vertex audit, cached fall + recovery then native Walking at 60 Hz; framing only checked before walking. Adjacent groups excluded; no exhaustive containment or inter-frame tests; no rendered visual.\"}\n",
+        "stderrTail": ""
+      },
+      {
+        "file": "environment-v330/test.mjs",
+        "pass": true,
+        "stdoutTail": "   },\n    {\n      \"preset\": \"park\",\n      \"rounded\": 8,\n      \"organic\": 9,\n      \"textured\": true,\n      \"objects\": 18,\n      \"maxExcess\": 1.1920929132713809e-8\n    },\n    {\n      \"preset\": \"supermarket\",\n      \"rounded\": 26,\n      \"organic\": 0,\n      \"textured\": true,\n      \"objects\": 30,\n      \"maxExcess\": 4.768371586472142e-8\n    },\n    {\n      \"preset\": \"gym\",\n      \"rounded\": 15,\n      \"organic\": 0,\n      \"textured\": true,\n      \"objects\": 19,\n      \"maxExcess\": 2.384185793236071e-8\n    },\n    {\n      \"preset\": \"desert\",\n      \"rounded\": 8,\n      \"organic\": 6,\n      \"textured\": true,\n      \"objects\": 15,\n      \"maxExcess\": 1.907348634588857e-8\n    },\n    {\n      \"preset\": \"factory\",\n      \"rounded\": 14,\n      \"organic\": 0,\n      \"textured\": true,\n      \"objects\": 18,\n      \"maxExcess\": 2.3841858265427618e-8\n    },\n    {\n      \"preset\": \"lab\",\n      \"rounded\": 14,\n      \"organic\": 0,\n      \"textured\": true,\n      \"objects\": 18,\n      \"maxExcess\": 2.3841858265427618e-8\n    }\n  ]\n}\n",
+        "stderrTail": ""
+      },
+      {
+        "file": "environment-v330/test-placement.mjs",
+        "pass": true,
+        "stdoutTail": "       \"id\": \"seat\",\n          \"type\": \"chair\",\n          \"x\": 0,\n          \"z\": -4,\n          \"turn\": 0\n        },\n        {\n          \"id\": \"plant\",\n          \"type\": \"tree\",\n          \"x\": -5,\n          \"z\": -3,\n          \"turn\": 0\n        }\n      ],\n      \"clearance\": 1.7019713260214742\n    },\n    {\n      \"preset\": \"park\",\n      \"placed\": [\n        {\n          \"id\": \"desk\",\n          \"type\": \"table\",\n          \"x\": -3,\n          \"z\": -4,\n          \"turn\": 0\n        },\n        {\n          \"id\": \"seat\",\n          \"type\": \"chair\",\n          \"x\": 3,\n          \"z\": -4,\n          \"turn\": 0\n        },\n        {\n          \"id\": \"plant\",\n          \"type\": \"tree\",\n          \"x\": 4,\n          \"z\": -3,\n          \"turn\": 0\n        }\n      ],\n      \"clearance\": 1.203503969674142\n    }\n  ],\n  \"blocked\": [\n    {\n      \"id\": \"too-large\",\n      \"type\": \"bed\",\n      \"reason\": \"No safe slot\"\n    }\n  ],\n  \"scope\": \"Structured requested props, conservative sampled actor bounds; no live path planning\"\n}\n",
+        "stderrTail": ""
+      },
+      {
+        "file": "test-sit.mjs",
+        "pass": true,
+        "stdoutTail": "PASS 139281 synthetic assertions (state, clipped triangle, QA; no GLB or browser)\n",
+        "stderrTail": ""
+      },
+      {
+        "file": "test-seat-support.mjs",
+        "pass": true,
+        "stdoutTail": "PASS 12 synthetic seat-support assertions (not GLB/runtime)\n",
+        "stderrTail": ""
+      },
+      {
+        "file": "production-v335/test-body-design.mjs",
+        "pass": true,
+        "stdoutTail": "{\n  \"pass\": true,\n  \"checks\": 129,\n  \"profiles\": [\n    {\n      \"id\": \"athletic-blue\",\n      \"label\": \"Athletic\"\n    },\n    {\n      \"id\": \"relaxed-orange\",\n      \"label\": \"Relaxed\"\n    },\n    {\n      \"id\": \"slim-green\",\n      \"label\": \"Slim\"\n    },\n    {\n      \"id\": \"stocky-purple\",\n      \"label\": \"Stocky\"\n    }\n  ],\n  \"views\": [\n    \"front\",\n    \"side\",\n    \"back\"\n  ],\n  \"visualMode\": \"2d-in-3d\",\n  \"nativeSkeletonModified\": false,\n  \"scope\": \"vector body silhouette, torso/hip/limb shaping, clothing detail, facial profile switching; no motion/physics engine changes\"\n}\n",
+        "stderrTail": ""
+      },
+      {
+        "file": "test-handshake-contact.mjs",
+        "pass": true,
+        "stdoutTail": "PASS: 22629 synthetic schedule/ranking assertions; no native mesh evaluated.\n",
+        "stderrTail": ""
+      },
+      {
+        "file": "test-handshake-orientation.mjs",
+        "pass": true,
+        "stdoutTail": "PASS: 77244 synthetic roll/release/orientation assertions\n",
+        "stderrTail": ""
+      },
+      {
+        "file": "test-stair.mjs",
+        "pass": true,
+        "stdoutTail": "PASS: 81767 synthetic stair assertions (no GLB or browser)\n",
+        "stderrTail": ""
+      }
+    ]
+  },
+  "frontRegression": {
+    "pass": true,
+    "checks": 101998,
+    "samples": 838,
+    "styleCounts": {
+      "cartoon": 419,
+      "advanced-stickman": 419
+    },
+    "maxProjectedAnchorGapNDC": 7.620453747538565e-08,
+    "maxTargetAxisErrorDegrees": 2.2263692832568243e-05,
+    "wavePeakSamples": 136,
+    "handPoses": [
+      "relaxed",
+      "open",
+      "fist",
+      "point",
+      "thumbs-up",
+      "grip",
+      "handshake",
+      "flat",
+      "pinch"
+    ],
+    "scope": "2D projected anchors and authored front-facing wave only; no proof of new body physical contacts, skinning, 4 views or visual approval."
+  },
+  "priorViewRegression": {
+    "pass": true,
+    "checks": 3480,
+    "viewSamples": 146,
+    "contactSamples": 480,
+    "viewCategories": [
+      "back",
+      "quarter-back",
+      "side",
+      "quarter",
+      "front"
+    ],
+    "maxLegacyProjectedAnchorGapNDC": 0.3511076806514802,
+    "maxContactProjectedAnchorGapNDC": 3.025261030450687e-08,
+    "scope": "Angle artwork selection, projected continuity, and opt-in exact wrist/ankle projection only. No physical grip, handshake, furniture clearance or new collider certification."
+  },
+  "worldContact": {
+    "pass": true,
+    "checks": 15847,
+    "samples": 1152,
+    "viewSamples": 3601,
+    "maxWeightStep": 0.009374511718752143,
+    "oldMaxWorldAnchorErrorM": 0.8296221667357946,
+    "newMaxWorldAnchorErrorM": 8.354241532531231e-08,
+    "gripSamples": 144,
+    "maxIndependentGripDriftM": 0.045642706111897115,
+    "maxBoundGripMarkerDriftM": 3.8408356363714104e-08,
+    "invalidGripTargets": 0,
+    "gripMarkerPass": true,
+    "gripSurfacePass": null,
+    "scope": "Actual GLB animated joints, 3D wrist/ankle anchor alignment; fixed prop versus camera-facing grip marker diagnostic, optional depth-tilted art binding. Not a physical grasp, handshake, chair or stair surface certification."
+  },
+  "renders": [
+    {
+      "file": "EduShorts-V3.49-turn-cartoon.mp4",
+      "geometry": {
+        "nonfinite": 0,
+        "framingFailures": 0,
+        "visibleMin": 29,
+        "frames": 144,
+        "duration": 12,
+        "style": "cartoon",
+        "gripSamples": 0,
+        "boundGripMax": 0,
+        "unboundGripMax": 0,
+        "invalidBoundGripFrames": 0
+      },
+      "media": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 360,
+            "height": 640,
+            "r_frame_rate": "12/1",
+            "nb_frames": "144"
+          }
+        ],
+        "format": {
+          "duration": "12.000000"
+        }
+      },
+      "viewTransitionFrames": 15,
+      "opaqueShoeClearance": {
+        "frames": 144,
+        "shoeSamples": 306,
+        "groundY": 0.0,
+        "framesWithOpaqueShoeBelowFloorBy3mm": 0,
+        "maxOpaqueShoeDepthM": 0.0,
+        "maxOpaqueShoeFractionBelowFloor": 0.0,
+        "minOpaqueY": 0.00766789984135402,
+        "clearancePass": true,
+        "scope": "Opaque 2D shoe vertices in exported 3D scene against horizontal ground plane only; not a volume or furniture collision test."
+      }
+    },
+    {
+      "file": "EduShorts-V3.49-turn-stick.mp4",
+      "geometry": {
+        "nonfinite": 0,
+        "framingFailures": 0,
+        "visibleMin": 29,
+        "frames": 144,
+        "duration": 12,
+        "style": "advanced-stickman",
+        "gripSamples": 0,
+        "boundGripMax": 0,
+        "unboundGripMax": 0,
+        "invalidBoundGripFrames": 0
+      },
+      "media": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 360,
+            "height": 640,
+            "r_frame_rate": "12/1",
+            "nb_frames": "144"
+          }
+        ],
+        "format": {
+          "duration": "12.000000"
+        }
+      },
+      "viewTransitionFrames": 15,
+      "opaqueShoeClearance": {
+        "frames": 144,
+        "shoeSamples": 306,
+        "groundY": 0.0,
+        "framesWithOpaqueShoeBelowFloorBy3mm": 0,
+        "maxOpaqueShoeDepthM": 0.0,
+        "maxOpaqueShoeFractionBelowFloor": 0.0,
+        "minOpaqueY": 0.008092605302819134,
+        "clearancePass": true,
+        "scope": "Opaque 2D shoe vertices in exported 3D scene against horizontal ground plane only; not a volume or furniture collision test."
+      }
+    },
+    {
+      "file": "EduShorts-V3.49-grip-cartoon.mp4",
+      "geometry": {
+        "nonfinite": 0,
+        "framingFailures": 0,
+        "visibleMin": 16,
+        "frames": 120,
+        "duration": 8,
+        "style": "cartoon",
+        "gripSamples": 120,
+        "boundGripMax": 4.113716951454912e-08,
+        "unboundGripMax": 0.03832831312070053,
+        "invalidBoundGripFrames": 0
+      },
+      "media": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 360,
+            "height": 640,
+            "r_frame_rate": "15/1",
+            "nb_frames": "120"
+          }
+        ],
+        "format": {
+          "duration": "8.000000"
+        }
+      },
+      "viewTransitionFrames": 25,
+      "opaqueShoeClearance": {
+        "frames": 120,
+        "shoeSamples": 240,
+        "groundY": 0.0,
+        "framesWithOpaqueShoeBelowFloorBy3mm": 0,
+        "maxOpaqueShoeDepthM": 0.0,
+        "maxOpaqueShoeFractionBelowFloor": 0.0,
+        "minOpaqueY": 0.008774681010655427,
+        "clearancePass": true,
+        "scope": "Opaque 2D shoe vertices in exported 3D scene against horizontal ground plane only; not a volume or furniture collision test."
+      }
+    },
+    {
+      "file": "EduShorts-V3.49-grip-stick.mp4",
+      "geometry": {
+        "nonfinite": 0,
+        "framingFailures": 0,
+        "visibleMin": 16,
+        "frames": 120,
+        "duration": 8,
+        "style": "advanced-stickman",
+        "gripSamples": 120,
+        "boundGripMax": 3.9026063298524856e-08,
+        "unboundGripMax": 0.04823964501225332,
+        "invalidBoundGripFrames": 0
+      },
+      "media": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 360,
+            "height": 640,
+            "r_frame_rate": "15/1",
+            "nb_frames": "120"
+          }
+        ],
+        "format": {
+          "duration": "8.000000"
+        }
+      },
+      "viewTransitionFrames": 25,
+      "opaqueShoeClearance": {
+        "frames": 120,
+        "shoeSamples": 240,
+        "groundY": 0.0,
+        "framesWithOpaqueShoeBelowFloorBy3mm": 0,
+        "maxOpaqueShoeDepthM": 0.0,
+        "maxOpaqueShoeFractionBelowFloor": 0.0,
+        "minOpaqueY": 0.014496204897971904,
+        "clearancePass": true,
+        "scope": "Opaque 2D shoe vertices in exported 3D scene against horizontal ground plane only; not a volume or furniture collision test."
+      }
+    }
+  ],
+  "initialDiagnosticBeforeShoeCorrection": {
+    "cartoon": {
+      "frames": 120,
+      "shoeSamples": 240,
+      "groundY": 0.0,
+      "framesWithOpaqueShoeBelowFloorBy3mm": 120,
+      "maxOpaqueShoeDepthM": 0.11396348189223895,
+      "maxOpaqueShoeFractionBelowFloor": 0.5394428152492668,
+      "minOpaqueY": -0.11396348189223895,
+      "clearancePass": false,
+      "scope": "Opaque 2D shoe vertices in exported 3D scene against horizontal ground plane only; not a volume or furniture collision test."
+    },
+    "stickman": {
+      "frames": 120,
+      "shoeSamples": 240,
+      "groundY": 0.0,
+      "framesWithOpaqueShoeBelowFloorBy3mm": 120,
+      "maxOpaqueShoeDepthM": 0.11635578152444515,
+      "maxOpaqueShoeFractionBelowFloor": 0.5415865384615385,
+      "minOpaqueY": -0.11635578152444515,
+      "clearancePass": false,
+      "scope": "Opaque 2D shoe vertices in exported 3D scene against horizontal ground plane only; not a volume or furniture collision test."
+    }
+  },
+  "limitations": [
+    "Grip marker is an authored reference, not proven surface grip or finger collision.",
+    "Grounded shoe mode fixes opaque plane clearance for idle on flat ground only, not native ankle coincidence, stance/load or volume collision.",
+    "Some angular crossfades visibly ghost, rear-quarter uses rear art; full body proportions in contact mode still need visual refinement.",
+    "Handshake, furniture, stair and final Rigby retarget not certified. Old handshake/stair regression tests are synthetic.",
+    "No user-PC performance, no narration, no final video regeneration."
+  ]
+}

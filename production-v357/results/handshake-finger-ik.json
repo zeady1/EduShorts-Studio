@@ -1,0 +1,6938 @@
+{
+  "kind": "handshake",
+  "mode": "handshake",
+  "plan": {
+    "spacing": 1.2325000000000002,
+    "drop": 0.18,
+    "side": -1,
+    "offset": -0.85,
+    "gap": 1.8,
+    "clearance": 0.65,
+    "zOffset": 0.27499999999999997,
+    "yOffset": 0.1,
+    "rollA": 0,
+    "rollB": 0.055,
+    "elbow": 1.1,
+    "curlA": [
+      -0.14713595797307372,
+      -0.0481018915590781,
+      -0.1925,
+      0.11692795807392,
+      0.1551341763061782,
+      -0.0819616654264521,
+      0.1795218489516993,
+      0.0718868708784129,
+      0.12060346111800578,
+      -0.28643946621939104,
+      0.33084,
+      -0.10637135214502876
+    ],
+    "curlB": [
+      0.3028640420269263,
+      -0.2731018915590781,
+      -0.1925,
+      0.11692795807392,
+      0.04263417630617822,
+      -0.1319616654264521,
+      0.1795218489516993,
+      0.0718868708784129,
+      0.12060346111800578,
+      -0.28643946621939104,
+      0.78084,
+      -0.10637135214502876
+    ],
+    "audit": {
+      "pass": false,
+      "complete": true,
+      "samples": 601,
+      "failedFrames": 181,
+      "contactFrames": 181,
+      "contactFailed": 181,
+      "maxEndpointError": 2.9563208169049394e-7,
+      "maxIntersections": 6,
+      "maxBallDepth": 0,
+      "maxFootDrift": 5.551115123125783e-17,
+      "maxContactGap": 0.1,
+      "score": 18382.7306502572
+    },
+    "candidates": 84,
+    "pathCandidates": 4,
+    "staticBest": {
+      "spacing": 1.2325000000000002,
+      "drop": 0.18,
+      "side": -1,
+      "offset": -0.85,
+      "gap": 1.8,
+      "clearance": 0.65,
+      "zOffset": 0.27499999999999997,
+      "yOffset": 0.1,
+      "rollA": 0,
+      "rollB": 0.055,
+      "elbow": 1.1,
+      "curlA": [
+        -0.14713595797307372,
+        -0.0481018915590781,
+        -0.1925,
+        0.11692795807392,
+        0.1551341763061782,
+        -0.0819616654264521,
+        0.1795218489516993,
+        0.0718868708784129,
+        0.12060346111800578,
+        -0.28643946621939104,
+        0.33084,
+        -0.10637135214502876
+      ],
+      "curlB": [
+        0.3028640420269263,
+        -0.2731018915590781,
+        -0.1925,
+        0.11692795807392,
+        0.04263417630617822,
+        -0.1319616654264521,
+        0.1795218489516993,
+        0.0718868708784129,
+        0.12060346111800578,
+        -0.28643946621939104,
+        0.78084,
+        -0.10637135214502876
+      ],
+      "rank": 978.030402944103,
+      "staticResult": {
+        "intersections": 0,
+        "failures": [
+          "handshake contact incomplete"
+        ],
+        "details": {
+          "gap": 0.0015201472051431378,
+          "palm": 0.1,
+          "digits": [
+            2,
+            2
+          ],
+          "digitDistances": [
+            [
+              0.009609577089918931,
+              0.0015201472051431378,
+              0.039835334158652966,
+              0.05467580654738855
+            ],
+            [
+              0.013756456023840099,
+              0.0015201472051431378,
+              0.07506894783219338,
+              0.009609577089918931
+            ]
+          ],
+          "orientation": [
+            {
+              "thumb": [
+                -0.004324389622699133,
+                0.9996705365324592,
+                -0.025300554209272737
+              ],
+              "rawThumb": [
+                -0.14944180723674397,
+                0.4615792384229901,
+                -0.8744208099405759
+              ],
+              "palm": [
+                0.5980896850430288,
+                -0.44989689109587616,
+                -0.6632356424799943
+              ]
+            },
+            {
+              "thumb": [
+                0.05094083204991208,
+                0.9983062771638785,
+                -0.02809997518254727
+              ],
+              "rawThumb": [
+                0.17321767629447693,
+                0.5000623823813382,
+                0.848488808856566
+              ],
+              "palm": [
+                -0.6165339824250686,
+                -0.38551069401841076,
+                0.6864891521558993
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "coarse": 4,
+    "fineChecked": 2,
+    "fineSampleRate": 60
+  },
+  "frames": 120,
+  "failedFrames": 37,
+  "samples": [
+    {
+      "t": 0,
+      "tag": "ready",
+      "reach": [
+        0,
+        0
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 0,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 0.08333333333333333,
+      "tag": "ready",
+      "reach": [
+        0,
+        0
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 0,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 0.16666666666666666,
+      "tag": "ready",
+      "reach": [
+        0,
+        0
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 0,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 0.25,
+      "tag": "ready",
+      "reach": [
+        0,
+        0
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 0,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 0.3333333333333333,
+      "tag": "ready",
+      "reach": [
+        0,
+        0
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 0,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 0.4166666666666667,
+      "tag": "ready",
+      "reach": [
+        0,
+        0
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 0,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 0.5,
+      "tag": "ready",
+      "reach": [
+        0,
+        0
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 0,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 0.5833333333333334,
+      "tag": "ready",
+      "reach": [
+        0,
+        0
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 0,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 0.6666666666666666,
+      "tag": "ready",
+      "reach": [
+        0,
+        0
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 0,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 0.75,
+      "tag": "ready",
+      "reach": [
+        0,
+        0
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 0,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 0.8333333333333334,
+      "tag": "ready",
+      "reach": [
+        0,
+        0
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 0,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 0.9166666666666666,
+      "tag": "ready",
+      "reach": [
+        0,
+        0
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 0,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 1,
+      "tag": "approach",
+      "reach": [
+        0,
+        0
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 0,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 1.0833333333333333,
+      "tag": "approach",
+      "reach": [
+        0.010960765164900695,
+        0.010960765164900695
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 1.1666666666666667,
+      "tag": "approach",
+      "reach": [
+        0.041961384236443966,
+        0.041961384236443966
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 1.25,
+      "tag": "approach",
+      "reach": [
+        0.09017934257989127,
+        0.09017934257989127
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 1.3333333333333333,
+      "tag": "approach",
+      "reach": [
+        0.15279212556050428,
+        0.15279212556050428
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 1.4166666666666667,
+      "tag": "approach",
+      "reach": [
+        0.22697721854354486,
+        0.22697721854354486
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 1.5,
+      "tag": "approach",
+      "reach": [
+        0.30991210689427423,
+        0.30991210689427423
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 1.5833333333333333,
+      "tag": "approach",
+      "reach": [
+        0.3987742759779542,
+        0.3987742759779542
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 1.6666666666666667,
+      "tag": "approach",
+      "reach": [
+        0.49074121115984665,
+        0.49074121115984665
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 1.75,
+      "tag": "approach",
+      "reach": [
+        0.5829903978052126,
+        0.5829903978052126
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 1.8333333333333333,
+      "tag": "approach",
+      "reach": [
+        0.672699321279314,
+        0.672699321279314
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 1.9166666666666667,
+      "tag": "approach",
+      "reach": [
+        0.7570454669474128,
+        0.7570454669474128
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 2,
+      "tag": "approach",
+      "reach": [
+        0.83320632017477,
+        0.83320632017477
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 2.0833333333333335,
+      "tag": "approach",
+      "reach": [
+        0.8983593663266477,
+        0.8983593663266477
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 2.1666666666666665,
+      "tag": "approach",
+      "reach": [
+        0.9496820907683072,
+        0.9496820907683072
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 2.25,
+      "tag": "approach",
+      "reach": [
+        0.9843519788650104,
+        0.9843519788650104
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 2.3333333333333335,
+      "tag": "approach",
+      "reach": [
+        0.9995465159820187,
+        0.9995465159820187
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 2.4166666666666665,
+      "tag": "approach",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.956204298294551e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 2.5,
+      "tag": "approach",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9557523138225376e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 2.5833333333333335,
+      "tag": "approach",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9549874662963545e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 2.6666666666666665,
+      "tag": "approach",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9539342693177096e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 2.75,
+      "tag": "approach",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.952621485739102e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 2.8333333333333335,
+      "tag": "approach",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.951089073866275e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 2.9166666666666665,
+      "tag": "approach",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        0.029400360761307313,
+        0.029400360761307313
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9493920534970956e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 3,
+      "tag": "approach",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        0.1351843422849339,
+        0.1351843422849339
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.947601504565962e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 3.0833333333333335,
+      "tag": "approach",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        0.29407103963317,
+        0.29407103963317
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.945803153029241e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 3.1666666666666665,
+      "tag": "approach",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        0.4807734452704863,
+        0.4807734452704863
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9440943028158594e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 3.25,
+      "tag": "approach",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        0.6700045516613562,
+        0.6700045516613562
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9425798599276633e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 3.3333333333333335,
+      "tag": "approach",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        0.836477351270251,
+        0.836477351270251
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.941368084868319e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 3.4166666666666665,
+      "tag": "approach",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        0.954904836561641,
+        0.954904836561641
+      ],
+      "shake": 0,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9405664499058966e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 3.5,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": 0,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.94027773022166e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.0015201472051431378,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.009609577089918931,
+            0.0015201472051431378,
+            0.039835334158652966,
+            0.05467580654738855
+          ],
+          [
+            0.013756456023840099,
+            0.0015201472051431378,
+            0.07506894783219338,
+            0.009609577089918931
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.004324389622699133,
+              0.9996705365324592,
+              -0.025300554209272737
+            ],
+            "rawThumb": [
+              -0.14944180723674397,
+              0.4615792384229901,
+              -0.8744208099405759
+            ],
+            "palm": [
+              0.5980896850430288,
+              -0.44989689109587616,
+              -0.6632356424799943
+            ]
+          },
+          {
+            "thumb": [
+              0.05094083204991208,
+              0.9983062771638785,
+              -0.02809997518254727
+            ],
+            "rawThumb": [
+              0.17321767629447693,
+              0.5000623823813382,
+              0.848488808856566
+            ],
+            "palm": [
+              -0.6165339824250686,
+              -0.38551069401841076,
+              0.6864891521558993
+            ]
+          }
+        ]
+      },
+      "penalty": 8.030402944102862,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 3.5833333333333335,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": 0.00005715659941423944,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.9402671904408066e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.0015332305241576194,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.009595643445718057,
+            0.0015332305241576194,
+            0.03985461374985885,
+            0.05467293210322138
+          ],
+          [
+            0.013763384063063369,
+            0.0015332305241576194,
+            0.07507662959943197,
+            0.009595643445718057
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.0043375747669430875,
+              0.9996685160512757,
+              -0.025378011367750274
+            ],
+            "rawThumb": [
+              -0.1494461589873104,
+              0.46150951336647544,
+              -0.8744568683364454
+            ],
+            "palm": [
+              0.5980969765625658,
+              -0.4499403542010912,
+              -0.6631995821116048
+            ]
+          },
+          {
+            "thumb": [
+              0.05095411653149036,
+              0.9983077576412893,
+              -0.028023187572366957
+            ],
+            "rawThumb": [
+              0.17322196405677348,
+              0.4999949440414715,
+              0.8485276751550359
+            ],
+            "palm": [
+              -0.6165409660855689,
+              -0.3855552432512518,
+              0.6864578605076272
+            ]
+          }
+        ]
+      },
+      "penalty": 8.030664610483152,
+      "c": [
+        0,
+        1.003110215323304,
+        0
+      ]
+    },
+    {
+      "t": 3.6666666666666665,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": 0.00042641319744634074,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.9401988090426376e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.0016177508314908834,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.009505593349890939,
+            0.0016177508314908834,
+            0.03997922121464857,
+            0.054654350447488426
+          ],
+          [
+            0.01380813493098508,
+            0.0016177508314908834,
+            0.0751263965933562,
+            0.009505593349890939
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.004422753829934323,
+              0.9996553133373508,
+              -0.02587844208917368
+            ],
+            "rawThumb": [
+              -0.1494742811023494,
+              0.46105896665473356,
+              -0.874689698386281
+            ],
+            "palm": [
+              0.5981440714944595,
+              -0.4502210926154774,
+              -0.6629665443309436
+            ]
+          },
+          {
+            "thumb": [
+              0.0510399349509472,
+              0.9983171767134417,
+              -0.02752707247612429
+            ],
+            "rawThumb": [
+              0.17324966251665996,
+              0.4995591630077965,
+              0.8487786551615024
+            ],
+            "palm": [
+              -0.6165860782978801,
+              -0.3858430120244316,
+              0.6862556235250495
+            ]
+          }
+        ]
+      },
+      "penalty": 8.032355016629818,
+      "c": [
+        0,
+        1.003479471921336,
+        0
+      ]
+    },
+    {
+      "t": 3.75,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": 0.0012762794416288246,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.9400396694747485e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.001812254723820666,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.009298123037856197,
+            0.001812254723820666,
+            0.04026635446745077,
+            0.05461150810372865
+          ],
+          [
+            0.013911083195946264,
+            0.001812254723820666,
+            0.07524185325958815,
+            0.009298123037856197
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.004618780863757921,
+              0.9996239423259958,
+              -0.027030367958404883
+            ],
+            "rawThumb": [
+              -0.14953905871617879,
+              0.46002139914205653,
+              -0.8752247608875103
+            ],
+            "palm": [
+              0.5982523873826807,
+              -0.45086688455679697,
+              -0.6624297206124311
+            ]
+          },
+          {
+            "thumb": [
+              0.051237417522962715,
+              0.998337897758475,
+              -0.026385013639686393
+            ],
+            "rawThumb": [
+              0.17331339754611635,
+              0.49855552995773467,
+              0.8493555545578204
+            ],
+            "palm": [
+              -0.6166898713962389,
+              -0.38650507367726916,
+              0.6857896420950076
+            ]
+          }
+        ]
+      },
+      "penalty": 8.036245094476413,
+      "c": [
+        0,
+        1.0043293381655185,
+        0
+      ]
+    },
+    {
+      "t": 3.8333333333333335,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": 0.002534413709043912,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.9397995624711857e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.0021001300515628716,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.008990438304035274,
+            0.0021001300515628716,
+            0.04069226775463965,
+            0.054547891634573346
+          ],
+          [
+            0.0140633597963094,
+            0.0021001300515628716,
+            0.07541510386364464,
+            0.008990438304035274
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.004908933478975647,
+              0.9995749803329247,
+              -0.02873605861164864
+            ],
+            "rawThumb": [
+              -0.1496350945105783,
+              0.45848384317749397,
+              -0.8760147851103735
+            ],
+            "palm": [
+              0.5984125406264824,
+              -0.451822024039499,
+              -0.6616338043717769
+            ]
+          },
+          {
+            "thumb": [
+              0.05152968327515493,
+              0.9983661201682309,
+              -0.024693761191761074
+            ],
+            "rawThumb": [
+              0.17340771716366557,
+              0.49706808215436454,
+              0.8502076766790094
+            ],
+            "palm": [
+              -0.6168434322894789,
+              -0.3874845267298979,
+              0.6850984777417538
+            ]
+          }
+        ]
+      },
+      "penalty": 8.042002601031257,
+      "c": [
+        0,
+        1.0055874724329337,
+        0
+      ]
+    },
+    {
+      "t": 3.9166666666666665,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": 0.003869640845979907,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.9395389046663107e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.0024055523079417355,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.008663188323585867,
+            0.0024055523079417355,
+            0.04114532628250606,
+            0.05448012558475198
+          ],
+          [
+            0.014224796221627345,
+            0.0024055523079417355,
+            0.07560198935930403,
+            0.008663188323585867
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.005216810222563194,
+              0.9995197246635972,
+              -0.030546765778208078
+            ],
+            "rawThumb": [
+              -0.14973720492781004,
+              0.45685005529549655,
+              -0.8768504980914276
+            ],
+            "palm": [
+              0.5985822465798182,
+              -0.4528345283219114,
+              -0.6607875492422961
+            ]
+          },
+          {
+            "thumb": [
+              0.05183974697587625,
+              0.998392866127298,
+              -0.022898154938683142
+            ],
+            "rawThumb": [
+              0.173507780861116,
+              0.4954873036431386,
+              0.8511095052516455
+            ],
+            "palm": [
+              -0.6170062753890135,
+              -0.3885231329113437,
+              0.684363232421997
+            ]
+          }
+        ]
+      },
+      "penalty": 8.048111046158835,
+      "c": [
+        0,
+        1.0069226995698697,
+        0
+      ]
+    },
+    {
+      "t": 4,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": 0.004763139720814412,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.9393611647736923e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.002609875986167711,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.008443793845646351,
+            0.002609875986167711,
+            0.04144907243499068,
+            0.05443463408611316
+          ],
+          [
+            0.014332723923940414,
+            0.002609875986167711,
+            0.07572877095826867,
+            0.008443793845646351
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.005422802923303215,
+              0.9994808535483365,
+              -0.03175872476570443
+            ],
+            "rawThumb": [
+              -0.14980564826690368,
+              0.4557556113905467,
+              -0.877408166086072
+            ],
+            "palm": [
+              0.5986956570307902,
+              -0.45351139764621984,
+              -0.6602203598801787
+            ]
+          },
+          {
+            "thumb": [
+              0.05204717035894251,
+              0.9984089183072619,
+              -0.021696172523064973
+            ],
+            "rawThumb": [
+              0.17357472507168026,
+              0.49442823378322653,
+              0.8517115382497963
+            ],
+            "palm": [
+              -0.6171151694271267,
+              -0.3892176410489632,
+              0.6838702348354713
+            ]
+          }
+        ]
+      },
+      "penalty": 8.052197519723354,
+      "c": [
+        0,
+        1.007816198444704,
+        0
+      ]
+    },
+    {
+      "t": 4.083333333333333,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": 0.00465235429222944,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.9393833386985174e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.0025845443467812767,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.008471014380568308,
+            0.0025845443467812767,
+            0.04141138670149064,
+            0.0544402808738102
+          ],
+          [
+            0.014319346397011453,
+            0.0025845443467812767,
+            0.07571297657618391,
+            0.008471014380568308
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.005397263055296075,
+              0.9994857557749683,
+              -0.03160844118984881
+            ],
+            "rawThumb": [
+              -0.14979715686785994,
+              0.4558913623362817,
+              -0.8773390889690933
+            ],
+            "palm": [
+              0.598681601898882,
+              -0.4534275015939791,
+              -0.6602907249805083
+            ]
+          },
+          {
+            "thumb": [
+              0.052021454546911754,
+              0.9984070084007609,
+              -0.02184522471997801
+            ],
+            "rawThumb": [
+              0.17356642518753307,
+              0.494559602997315,
+              0.8516369549726255
+            ],
+            "palm": [
+              -0.6171016709961081,
+              -0.3891315504441929,
+              0.6839314049241338
+            ]
+          }
+        ]
+      },
+      "penalty": 8.051690886935626,
+      "c": [
+        0,
+        1.0077054130161192,
+        0
+      ]
+    },
+    {
+      "t": 4.166666666666667,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": 0.0031089186558296168,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.9396881408510226e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.0022315554610831353,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.008849722854865637,
+            0.0022315554610831353,
+            0.04088707558716249,
+            0.05451876579459385
+          ],
+          [
+            0.014132842581243433,
+            0.0022315554610831353,
+            0.0754951351516467,
+            0.008849722854865637
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.0050414096590401195,
+              0.9995516214561411,
+              -0.029515084838926443
+            ],
+            "rawThumb": [
+              -0.1496790048179356,
+              0.4577811313621286,
+              -0.8763747091999627
+            ],
+            "palm": [
+              0.5984855927796763,
+              -0.452257818879041,
+              -0.661269885702808
+            ]
+          },
+          {
+            "thumb": [
+              0.05166310754527034,
+              0.99837803291834,
+              -0.0239212605201258
+            ],
+            "rawThumb": [
+              0.1734507752690353,
+              0.4963882000372564,
+              0.8505960213390382
+            ],
+            "palm": [
+              -0.6169135148189624,
+              -0.38793151464425724,
+              0.6847823433586065
+            ]
+          }
+        ]
+      },
+      "penalty": 8.044631109221664,
+      "c": [
+        0,
+        1.0061619773797192,
+        0
+      ]
+    },
+    {
+      "t": 4.25,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": 1.347111479062088e-18,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.94027773022166e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.0015201472051431378,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.009609577089918931,
+            0.0015201472051431378,
+            0.039835334158652966,
+            0.05467580654738855
+          ],
+          [
+            0.013756456023840099,
+            0.0015201472051431378,
+            0.07506894783219338,
+            0.009609577089918931
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.004324389622699133,
+              0.9996705365324592,
+              -0.025300554209272737
+            ],
+            "rawThumb": [
+              -0.14944180723674397,
+              0.4615792384229901,
+              -0.8744208099405759
+            ],
+            "palm": [
+              0.5980896850430288,
+              -0.44989689109587616,
+              -0.6632356424799943
+            ]
+          },
+          {
+            "thumb": [
+              0.05094083204991208,
+              0.9983062771638785,
+              -0.02809997518254727
+            ],
+            "rawThumb": [
+              0.17321767629447693,
+              0.5000623823813382,
+              0.848488808856566
+            ],
+            "palm": [
+              -0.6165339824250686,
+              -0.38551069401841076,
+              0.6864891521558993
+            ]
+          }
+        ]
+      },
+      "penalty": 8.030402944102862,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 4.333333333333333,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": -0.004415524497335068,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.9410577547619796e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.0005090108621675961,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.010681871188936674,
+            0.0005090108621675961,
+            0.038353032358211206,
+            0.05489642041978318
+          ],
+          [
+            0.013220369929261053,
+            0.0005090108621675961,
+            0.07449317214193735,
+            0.010681871188936674
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.0033054362092129735,
+              0.999807891408134,
+              -0.01931979216989004
+            ],
+            "rawThumb": [
+              -0.14910655053795535,
+              0.46695407238949205,
+              -0.871619831856682
+            ],
+            "palm": [
+              0.5975249874633443,
+              -0.44653273103312224,
+              -0.6660123205968935
+            ]
+          },
+          {
+            "thumb": [
+              0.049913913379512176,
+              0.9981736881183823,
+              -0.03402777687844402
+            ],
+            "rawThumb": [
+              0.17288607458280475,
+              0.505259633743919,
+              0.8454721264464243
+            ],
+            "palm": [
+              -0.615993853338521,
+              -0.3820643141901317,
+              0.6888965345854531
+            ]
+          }
+        ]
+      },
+      "penalty": 8.010180217243352,
+      "c": [
+        0,
+        0.9986375342265547,
+        0
+      ]
+    },
+    {
+      "t": 4.416666666666667,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": -0.00948897312087444,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "inter-character skin intersection",
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.9418680851572515e-7,
+      "intersections": 4,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.0006535535923744986,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.011929168617976292,
+            0.0006535535923744986,
+            0.0366696192631826,
+            0.05514636096187105
+          ],
+          [
+            0.012602473586520495,
+            0.0006535535923744986,
+            0.07387549487079677,
+            0.011929168617976292
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.0021336953448877582,
+              0.9999201486323096,
+              -0.012455669524968354
+            ],
+            "rawThumb": [
+              -0.14872330655323757,
+              0.47310113290352446,
+              -0.8683643803933854
+            ],
+            "palm": [
+              0.5968728876286047,
+              -0.4426516983466757,
+              -0.6691802687106045
+            ]
+          },
+          {
+            "thumb": [
+              0.048732362401474626,
+              0.9979770656438856,
+              -0.04082809453784285
+            ],
+            "rawThumb": [
+              0.17250388552445303,
+              0.5112004656441993,
+              0.8419717945643294
+            ],
+            "palm": [
+              -0.6153719439741909,
+              -0.3780928923130683,
+              0.6916380111441452
+            ]
+          }
+        ]
+      },
+      "penalty": 8.01307107184749,
+      "c": [
+        0,
+        0.9935640856030152,
+        0
+      ]
+    },
+    {
+      "t": 4.5,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": -0.014289419162443232,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "inter-character skin intersection",
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.942547026138599e-7,
+      "intersections": 4,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.0017539734433009778,
+        "palm": 0.1,
+        "digits": [
+          1,
+          1
+        ],
+        "digitDistances": [
+          [
+            0.013138701606645502,
+            0.0017539734433009778,
+            0.035100200687631346,
+            0.05537933331464083
+          ],
+          [
+            0.012016215912099606,
+            0.0017539734433009778,
+            0.0733354401552868,
+            0.013138701606645502
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.0010239450670994675,
+              0.9999816604971279,
+              -0.005969104280069297
+            ],
+            "rawThumb": [
+              -0.14836217896621554,
+              0.4788888596718846,
+              -0.8652480138846415
+            ],
+            "palm": [
+              0.5962529159819869,
+              -0.4389644926485416,
+              -0.6721552177906723
+            ]
+          },
+          {
+            "thumb": [
+              0.047612759229848055,
+              0.9977476254440683,
+              -0.04725146642427126
+            ],
+            "rawThumb": [
+              0.17214065545799923,
+              0.5167910152953548,
+              0.8386266459220683
+            ],
+            "palm": [
+              -0.6147825373092226,
+              -0.3743241336425379,
+              0.6942073740000299
+            ]
+          }
+        ]
+      },
+      "penalty": 18.03507946886602,
+      "c": [
+        0,
+        0.9887636395614465,
+        0
+      ]
+    },
+    {
+      "t": 4.583333333333333,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": -0.017796129720288656,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "inter-character skin intersection",
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.9429872070547526e-7,
+      "intersections": 6,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.002557884099972578,
+        "palm": 0.1,
+        "digits": [
+          1,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.014034702089312234,
+            0.002557884099972578,
+            0.033970714969783024,
+            0.05554734178377943
+          ],
+          [
+            0.011587135462174032,
+            0.002557884099972578,
+            0.07296884451154509,
+            0.014034702089312234
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.0002125633375418785,
+              0.9999992135299475,
+              -0.0012360243986697765
+            ],
+            "rawThumb": [
+              -0.14809903893426773,
+              0.4830990219135825,
+              -0.8629495997743262
+            ],
+            "palm": [
+              0.5957983572661456,
+              -0.4362619745432357,
+              -0.6743143256313893
+            ]
+          },
+          {
+            "thumb": [
+              0.04679387440730695,
+              0.9975534635456007,
+              -0.05193669883742192
+            ],
+            "rawThumb": [
+              0.17187407258439022,
+              0.5208559432451159,
+              0.8361629027844099
+            ],
+            "palm": [
+              -0.6143515735867102,
+              -0.3715644554967694,
+              0.696068964206832
+            ]
+          }
+        ]
+      },
+      "penalty": 13.051157681999452,
+      "c": [
+        0,
+        0.9852569290036011,
+        0
+      ]
+    },
+    {
+      "t": 4.666666666666667,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": -0.01913135685722467,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "inter-character skin intersection",
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.9431421414720827e-7,
+      "intersections": 6,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.0028639652353464554,
+        "palm": 0.1,
+        "digits": [
+          1,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.014377952808949808,
+            0.0028639652353464554,
+            0.033544873011095974,
+            0.055610828023061554
+          ],
+          [
+            0.011423602138470601,
+            0.0028639652353464554,
+            0.07283554855782848,
+            0.014377952808949808
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              0.00009654830186841331,
+              0.9999998357668414,
+              0.0005649289474117616
+            ],
+            "rawThumb": [
+              -0.14799895085823067,
+              0.48469812655595207,
+              -0.8620696253188911
+            ],
+            "palm": [
+              0.5956249314351391,
+              -0.4352309828838091,
+              -0.6751332723290457
+            ]
+          },
+          {
+            "thumb": [
+              0.04648184535372247,
+              0.9974736587188588,
+              -0.05371906751355739
+            ],
+            "rawThumb": [
+              0.1717722503118673,
+              0.5223994918126921,
+              0.8352203754570167
+            ],
+            "palm": [
+              -0.6141874192835961,
+              -0.3705122307313331,
+              0.6967743568947012
+            ]
+          }
+        ]
+      },
+      "penalty": 13.05727930470693,
+      "c": [
+        0,
+        0.983921701866665,
+        0
+      ]
+    },
+    {
+      "t": 4.75,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": -0.017776279441628826,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "inter-character skin intersection",
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.942984844740652e-7,
+      "intersections": 6,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.002553333591468359,
+        "palm": 0.1,
+        "digits": [
+          1,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.014029606933238428,
+            0.002553333591468359,
+            0.03397706409984788,
+            0.05554639593787257
+          ],
+          [
+            0.011589566040679075,
+            0.002553333591468359,
+            0.07297085247799208,
+            0.014029606933238428
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.00021715806619891192,
+              0.9999991790843498,
+              -0.001262803627183221
+            ],
+            "rawThumb": [
+              -0.14810052728231277,
+              0.48307523210721265,
+              -0.8629626619955071
+            ],
+            "palm": [
+              0.5958009341131417,
+              -0.4362772937209778,
+              -0.6743021374702194
+            ]
+          },
+          {
+            "thumb": [
+              0.04679851226728214,
+              0.99755462555599,
+              -0.05191019438817418
+            ],
+            "rawThumb": [
+              0.17187558495292554,
+              0.5208329783166645,
+              0.8361768966108477
+            ],
+            "palm": [
+              -0.6143540138027017,
+              -0.37158009254245306,
+              0.6960584630896648
+            ]
+          }
+        ]
+      },
+      "penalty": 13.051066671829368,
+      "c": [
+        0,
+        0.9852767792822609,
+        0
+      ]
+    },
+    {
+      "t": 4.833333333333333,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": -0.01371491421565754,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "inter-character skin intersection",
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.942470371710733e-7,
+      "intersections": 4,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.0016222682663695903,
+        "palm": 0.1,
+        "digits": [
+          1,
+          1
+        ],
+        "digitDistances": [
+          [
+            0.012992792971424078,
+            0.0016222682663695903,
+            0.03528668042534887,
+            0.055351632887361696
+          ],
+          [
+            0.012086450437294793,
+            0.0016222682663695903,
+            0.07339776174937708,
+            0.012992792971424078
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.0011568150317525043,
+              0.9999765833566576,
+              -0.006744962366702139
+            ],
+            "rawThumb": [
+              -0.1484053360523756,
+              0.47819767416310205,
+              -0.8656228059493372
+            ],
+            "palm": [
+              0.5963272557264158,
+              -0.43940652517048884,
+              -0.6718003513674897
+            ]
+          },
+          {
+            "thumb": [
+              0.047746834987978895,
+              0.9977773004920208,
+              -0.046483312828221164
+            ],
+            "rawThumb": [
+              0.17218422307662984,
+              0.5161235287137124,
+              0.8390286683805867
+            ],
+            "palm": [
+              -0.6148531144704241,
+              -0.3747757243128156,
+              0.6939011510215012
+            ]
+          }
+        ]
+      },
+      "penalty": 18.03244536532739,
+      "c": [
+        0,
+        0.9893381445082322,
+        0
+      ]
+    },
+    {
+      "t": 4.916666666666667,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": -0.007467286553750452,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "inter-character skin intersection",
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.941556413735866e-7,
+      "intersections": 4,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.00019021562959123587,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.01142758779451375,
+            0.00019021562959123587,
+            0.0373376435961712,
+            0.055047220092343474
+          ],
+          [
+            0.012848922990457267,
+            0.00019021562959123587,
+            0.07411592287688892,
+            0.01142758779451375
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.0026007461703385225,
+              0.9998812448429758,
+              -0.015189875925054592
+            ],
+            "rawThumb": [
+              -0.14887580101823655,
+              0.47065532475119276,
+              -0.8696663509183538
+            ],
+            "palm": [
+              0.5971331399693437,
+              -0.44420020234518154,
+              -0.6679208001775264
+            ]
+          },
+          {
+            "thumb": [
+              0.049203401507876006,
+              0.9980610776992863,
+              -0.03811968601384212
+            ],
+            "rawThumb": [
+              0.17265636298967377,
+              0.5088371090730341,
+              0.8433709658023526
+            ],
+            "palm": [
+              -0.6156199099102428,
+              -0.3796768949669197,
+              0.6905487564036705
+            ]
+          }
+        ]
+      },
+      "penalty": 8.003804312591825,
+      "c": [
+        0,
+        0.9955857721701393,
+        0
+      ]
+    },
+    {
+      "t": 5,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": -5.388445916248354e-18,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.94027773022166e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.0015201472051431378,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.009609577089918931,
+            0.0015201472051431378,
+            0.039835334158652966,
+            0.05467580654738855
+          ],
+          [
+            0.013756456023840099,
+            0.0015201472051431378,
+            0.07506894783219338,
+            0.009609577089918931
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.004324389622699133,
+              0.9996705365324592,
+              -0.025300554209272737
+            ],
+            "rawThumb": [
+              -0.14944180723674397,
+              0.4615792384229901,
+              -0.8744208099405759
+            ],
+            "palm": [
+              0.5980896850430288,
+              -0.44989689109587616,
+              -0.6632356424799943
+            ]
+          },
+          {
+            "thumb": [
+              0.05094083204991208,
+              0.9983062771638785,
+              -0.02809997518254727
+            ],
+            "rawThumb": [
+              0.17321767629447693,
+              0.5000623823813382,
+              0.848488808856566
+            ],
+            "palm": [
+              -0.6165339824250686,
+              -0.38551069401841076,
+              0.6864891521558993
+            ]
+          }
+        ]
+      },
+      "penalty": 8.030402944102862,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 5.083333333333333,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": 0.0074672865537504405,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.938807225405764e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.003227953343856147,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.007777826009299488,
+            0.003227953343856147,
+            0.042370936356008804,
+            0.05429625337791507
+          ],
+          [
+            0.014658848429732368,
+            0.003227953343856147,
+            0.0761207942903655,
+            0.007777826009299488
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.006046095197050809,
+              0.9993539415286314,
+              -0.035428015525245465
+            ],
+            "rawThumb": [
+              -0.1500133764613226,
+              0.45243769170439474,
+              -0.8790882329092697
+            ],
+            "palm": [
+              0.5990381302046238,
+              -0.4555566135173453,
+              -0.6584994240182259
+            ]
+          },
+          {
+            "thumb": [
+              0.05267462722359443,
+              0.9984484706655953,
+              -0.01805644129913856
+            ],
+            "rawThumb": [
+              0.17377728418539634,
+              0.49121688383547957,
+              0.8535264707154072
+            ],
+            "palm": [
+              -0.6174443402857227,
+              -0.39131708410692884,
+              0.6823733792962309
+            ]
+          }
+        ]
+      },
+      "penalty": 8.064559066877123,
+      "c": [
+        0,
+        1.0105203452776401,
+        0
+      ]
+    },
+    {
+      "t": 5.166666666666667,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": 0.013714914215657547,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.9374379488880425e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.004653938540919923,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.0062279671834471586,
+            0.004653938540919923,
+            0.044513459868922245,
+            0.05397253535580896
+          ],
+          [
+            0.015409126021255729,
+            0.004653938540919923,
+            0.07707327121148827,
+            0.0062279671834471586
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.007485464059338762,
+              0.9990073287030867,
+              -0.04391269776886124
+            ],
+            "rawThumb": [
+              -0.15049703404826564,
+              0.44474004694133884,
+              -0.8829252131920128
+            ],
+            "palm": [
+              0.5998248278846441,
+              -0.46026253852137056,
+              -0.6544987182214154
+            ]
+          },
+          {
+            "thumb": [
+              0.054122608301682223,
+              0.9984877987746964,
+              -0.009636335853624434
+            ],
+            "rawThumb": [
+              0.17424537539375967,
+              0.48376255613337105,
+              0.8576784627992056
+            ],
+            "palm": [
+              -0.6182023539767442,
+              -0.396153180340939,
+              0.6788877001885014
+            ]
+          }
+        ]
+      },
+      "penalty": 8.093078770818398,
+      "c": [
+        0,
+        1.0167679729395473,
+        0
+      ]
+    },
+    {
+      "t": 5.25,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": 0.01777627944162883,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.9364833372702323e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.005212213845761271,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.005212213845761271,
+            0.0055791407046316775,
+            0.0459137086819317,
+            0.05375913219727043
+          ],
+          [
+            0.015894232102413305,
+            0.0055791407046316775,
+            0.07772633598493948,
+            0.005212213845761271
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.008420761267465408,
+              0.9987419330920404,
+              -0.04943320607901909
+            ],
+            "rawThumb": [
+              -0.15081457890181565,
+              0.43971249173372357,
+              -0.8853857271229555
+            ],
+            "palm": [
+              0.6003326567128354,
+              -0.463306938207279,
+              -0.6518798836967279
+            ]
+          },
+          {
+            "thumb": [
+              0.05506269056039235,
+              0.9984742542848911,
+              -0.0041549534872139995
+            ],
+            "rawThumb": [
+              0.17455009909608948,
+              0.47889091078317614,
+              0.8603463054168261
+            ],
+            "palm": [
+              -0.6186930136081308,
+              -0.39928589012887883,
+              0.6766016072630993
+            ]
+          }
+        ]
+      },
+      "penalty": 8.104244276915225,
+      "c": [
+        0,
+        1.0208293381655185,
+        0
+      ]
+    },
+    {
+      "t": 5.333333333333333,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": 0.01913135685722466,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.9361539207619084e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.0048718859136568,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.0048718859136568,
+            0.005887479808201175,
+            0.04638192134588248,
+            0.05368741572455805
+          ],
+          [
+            0.016055592211270276,
+            0.005887479808201175,
+            0.07794999592144206,
+            0.0048718859136568
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.008732776005515997,
+              0.9986463435314358,
+              -0.05127591222524576
+            ],
+            "rawThumb": [
+              -0.1509211319280543,
+              0.43803096571543065,
+              -0.8862007014794481
+            ],
+            "palm": [
+              0.600501441338046,
+              -0.4643200700302359,
+              -0.6510029891890018
+            ]
+          },
+          {
+            "thumb": [
+              0.05537615033216245,
+              0.9984628572578813,
+              -0.002324790488963239
+            ],
+            "rawThumb": [
+              0.17465190261739166,
+              0.47726099322784443,
+              0.861230900464262
+            ],
+            "palm": [
+              -0.6188563196567292,
+              -0.4003291386391459,
+              0.6758353634061456
+            ]
+          }
+        ]
+      },
+      "penalty": 8.097437718273136,
+      "c": [
+        0,
+        1.0221844155811144,
+        0
+      ]
+    },
+    {
+      "t": 5.416666666666667,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": 0.017796129720288656,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.9364785504350355e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.005207233545850977,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.005207233545850977,
+            0.005583658844377521,
+            0.045920564110795634,
+            0.05375808348611277
+          ],
+          [
+            0.015896597672872992,
+            0.005583658844377521,
+            0.07772959174831032,
+            0.005207233545850977
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.00842533206059489,
+              0.998740558259062,
+              -0.04946019680557025
+            ],
+            "rawThumb": [
+              -0.1508161375282543,
+              0.4396878740262624,
+              -0.8853976871908575
+            ],
+            "palm": [
+              0.6003351315970091,
+              -0.46332178896089377,
+              -0.6518670494195393
+            ]
+          },
+          {
+            "thumb": [
+              0.05506728307974768,
+              0.9984741121958581,
+              -0.004128148363122452
+            ],
+            "rawThumb": [
+              0.17455158984866292,
+              0.47886705058098095,
+              0.8603592837397188
+            ],
+            "palm": [
+              -0.6186954073465579,
+              -0.3993011796957529,
+              0.6765903952287328
+            ]
+          }
+        ]
+      },
+      "penalty": 8.10414467091702,
+      "c": [
+        0,
+        1.0208491884441784,
+        0
+      ]
+    },
+    {
+      "t": 5.5,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": 0.014289419162443246,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.9373059293898473e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.004784906135000455,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.006084673269708522,
+            0.004784906135000455,
+            0.0447112239336619,
+            0.05394248919455415
+          ],
+          [
+            0.015477878512680539,
+            0.004784906135000455,
+            0.07716405771944071,
+            0.006084673269708522
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.007617782925591404,
+              0.9989717066871162,
+              -0.0446933845432265
+            ],
+            "rawThumb": [
+              -0.15054179399566922,
+              0.4440299880987907,
+              -0.8832748929890109
+            ],
+            "palm": [
+              0.59989683866324,
+              -0.4606939010936059,
+              -0.654129125704931
+            ]
+          },
+          {
+            "thumb": [
+              0.05425564439190218,
+              0.9984877575737675,
+              -0.008861321962810306
+            ],
+            "rawThumb": [
+              0.1742884506906101,
+              0.4830746622182606,
+              0.858057348748552
+            ],
+            "palm": [
+              -0.6182718668252686,
+              -0.39659685754070756,
+              0.6785652757740894
+            ]
+          }
+        ]
+      },
+      "penalty": 8.095698122700009,
+      "c": [
+        0,
+        1.017342477886333,
+        0
+      ]
+    },
+    {
+      "t": 5.583333333333333,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": 0.009488973120874449,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.938377619512205e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.003689719565205057,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.0072780050777421,
+            0.003689719565205057,
+            0.04306246339757841,
+            0.05419211004648775
+          ],
+          [
+            0.014902138172649954,
+            0.003689719565205057,
+            0.07642194811135179,
+            0.0072780050777421
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.006511959243321175,
+              0.9992499448052969,
+              -0.03817253192315574
+            ],
+            "rawThumb": [
+              -0.15016928966257548,
+              0.44995164796591974,
+              -0.8803366958090495
+            ],
+            "palm": [
+              0.599293407524935,
+              -0.4570823891541238,
+              -0.6572085681912898
+            ]
+          },
+          {
+            "thumb": [
+              0.05314343666072728,
+              0.9984691593394028,
+              -0.015333394534594341
+            ],
+            "rawThumb": [
+              0.17392871305522561,
+              0.4888100254661629,
+              0.8548763473551878
+            ],
+            "palm": [
+              -0.6176900268000801,
+              -0.3928842334167505,
+              0.6812495961762817
+            ]
+          }
+        ]
+      },
+      "penalty": 8.073794391304101,
+      "c": [
+        0,
+        1.0125420318447642,
+        0
+      ]
+    },
+    {
+      "t": 5.666666666666667,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": 0.004415524497335087,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake thumb/palm orientation",
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.939430626113078e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.002530389574791236,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.008529187865155548,
+            0.002530389574791236,
+            0.04133084728696788,
+            0.054452346253307825
+          ],
+          [
+            0.014290744519121204,
+            0.002530389574791236,
+            0.07567928318118658,
+            0.008529187865155548
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.0053426643982002284,
+              0.9994961570262536,
+              -0.031287186304922485
+            ],
+            "rawThumb": [
+              -0.14977900935733302,
+              0.45618151410867963,
+              -0.8771913554382337
+            ],
+            "palm": [
+              0.5986515493932446,
+              -0.4532481262422572,
+              -0.6604411098878493
+            ]
+          },
+          {
+            "thumb": [
+              0.051966478389511066,
+              0.9984028491726088,
+              -0.02216384190092986
+            ],
+            "rawThumb": [
+              0.1735486817337435,
+              0.49484038368723565,
+              0.851477455783798
+            ],
+            "palm": [
+              -0.617072811689465,
+              -0.38894749085175384,
+              0.6840621294745866
+            ]
+          }
+        ]
+      },
+      "penalty": 8.050607791495825,
+      "c": [
+        0,
+        1.007468583221225,
+        0
+      ]
+    },
+    {
+      "t": 5.75,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": 4.041334437186266e-18,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.94027773022166e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.0015201472051431378,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.009609577089918931,
+            0.0015201472051431378,
+            0.039835334158652966,
+            0.05467580654738855
+          ],
+          [
+            0.013756456023840099,
+            0.0015201472051431378,
+            0.07506894783219338,
+            0.009609577089918931
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.004324389622699133,
+              0.9996705365324592,
+              -0.025300554209272737
+            ],
+            "rawThumb": [
+              -0.14944180723674397,
+              0.4615792384229901,
+              -0.8744208099405759
+            ],
+            "palm": [
+              0.5980896850430288,
+              -0.44989689109587616,
+              -0.6632356424799943
+            ]
+          },
+          {
+            "thumb": [
+              0.05094083204991208,
+              0.9983062771638785,
+              -0.02809997518254727
+            ],
+            "rawThumb": [
+              0.17321767629447693,
+              0.5000623823813382,
+              0.848488808856566
+            ],
+            "palm": [
+              -0.6165339824250686,
+              -0.38551069401841076,
+              0.6864891521558993
+            ]
+          }
+        ]
+      },
+      "penalty": 8.030402944102862,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 5.833333333333333,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": -0.003108918655829619,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.940834066322549e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.0008082957689107744,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.010365418206605732,
+            0.0008082957689107744,
+            0.0387901361282135,
+            0.05483143616533745
+          ],
+          [
+            0.013379178303217137,
+            0.0008082957689107744,
+            0.07465989396917849,
+            0.010365418206605732
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.003607033017045815,
+              0.9997710968927576,
+              -0.02108893384375511
+            ],
+            "rawThumb": [
+              -0.14920557411859958,
+              0.46536599757189695,
+              -0.8724518240187247
+            ],
+            "palm": [
+              0.5976923726182516,
+              -0.44752955598253175,
+              -0.6651925479613604
+            ]
+          },
+          {
+            "thumb": [
+              0.050217925646639835,
+              0.998216666242975,
+              -0.03227455930775543
+            ],
+            "rawThumb": [
+              0.17298428172815544,
+              0.5037242962579455,
+              0.8463676980886496
+            ],
+            "palm": [
+              -0.6161538055257867,
+              -0.38308512280681484,
+              0.6881862244037219
+            ]
+          }
+        ]
+      },
+      "penalty": 8.016165915378215,
+      "c": [
+        0,
+        0.9999441400680601,
+        0
+      ]
+    },
+    {
+      "t": 5.916666666666667,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": -0.004652354292229437,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.9410976499704727e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.0004547576214908452,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.01073918628266451,
+            0.0004547576214908452,
+            0.038273951078401064,
+            0.05490817229511346
+          ],
+          [
+            0.013191570059305035,
+            0.0004547576214908452,
+            0.0744632850181765,
+            0.01073918628266451
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.0032507628704223075,
+              0.9998142145208062,
+              -0.018999183743088937
+            ],
+            "rawThumb": [
+              -0.1490886172929382,
+              0.46724170295174966,
+              -0.8714687462341513
+            ],
+            "palm": [
+              0.5974946229522251,
+              -0.4463519319906467,
+              -0.6661607389219965
+            ]
+          },
+          {
+            "thumb": [
+              0.04985879715659485,
+              0.9981655617143232,
+              -0.034345476465281084
+            ],
+            "rawThumb": [
+              0.17286826544850864,
+              0.5055376886675862,
+              0.8453095391846736
+            ],
+            "palm": [
+              -0.6159648509230304,
+              -0.38187919900397327,
+              0.6890250958401166
+            ]
+          }
+        ]
+      },
+      "penalty": 8.009095152429817,
+      "c": [
+        0,
+        0.9984007044316603,
+        0
+      ]
+    },
+    {
+      "t": 6,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": -0.004763139720814412,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.9411162470717107e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.00042937815421054235,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.010766029997278716,
+            0.00042937815421054235,
+            0.03823697379641635,
+            0.05491366681008947
+          ],
+          [
+            0.013178096364912255,
+            0.00042937815421054235,
+            0.07444933937886142,
+            0.010766029997278716
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.003225186733159372,
+              0.9998171359285076,
+              -0.018849214154771497
+            ],
+            "rawThumb": [
+              -0.14908022996501524,
+              0.4673762293103607,
+              -0.871398040947979
+            ],
+            "palm": [
+              0.5974804162787998,
+              -0.4462673444245002,
+              -0.6662301488230393
+            ]
+          },
+          {
+            "thumb": [
+              0.04983301331798728,
+              0.9981617248838436,
+              -0.034494082978963385
+            ],
+            "rawThumb": [
+              0.172859933662039,
+              0.5056677339371691,
+              0.8452334559755417
+            ],
+            "palm": [
+              -0.6159512829861465,
+              -0.3817925956757616,
+              0.6890852151813244
+            ]
+          }
+        ]
+      },
+      "penalty": 8.00858756308421,
+      "c": [
+        0,
+        0.9982899190030753,
+        0
+      ]
+    },
+    {
+      "t": 6.083333333333333,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": -0.0038696408459799156,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.940965042971729e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.0006340555050467368,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.010549748549805277,
+            0.0006340555050467368,
+            0.03853548442813909,
+            0.05486930134505135
+          ],
+          [
+            0.013286735205539829,
+            0.0006340555050467368,
+            0.07456244967251116,
+            0.010549748549805277
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.003431447709632507,
+              0.9997929123854078,
+              -0.02005885117648086
+            ],
+            "rawThumb": [
+              -0.1491479037109495,
+              0.4662908409600434,
+              -0.8719677487245735
+            ],
+            "palm": [
+              0.5975949474068305,
+              -0.44694932722981806,
+              -0.6656700229093203
+            ]
+          },
+          {
+            "thumb": [
+              0.05004093982326639,
+              0.9981920260761487,
+              -0.03329539637243504
+            ],
+            "rawThumb": [
+              0.17292711377744205,
+              0.5046184543331776,
+              0.84584658046347
+            ],
+            "palm": [
+              -0.6160606910684913,
+              -0.3824908951867584,
+              0.688599987575732
+            ]
+          }
+        ]
+      },
+      "penalty": 8.012681110100935,
+      "c": [
+        0,
+        0.9991834178779098,
+        0
+      ]
+    },
+    {
+      "t": 6.166666666666667,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": -0.002534413709043905,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.94073380366184e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.0009398698370097334,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.010226048896342158,
+            0.0009398698370097334,
+            0.03898274775279009,
+            0.05480278366109765
+          ],
+          [
+            0.013448960012468,
+            0.0009398698370097334,
+            0.07473417825084894,
+            0.010226048896342158
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.0037396220638940486,
+              0.9997538948367798,
+              -0.02186698391429562
+            ],
+            "rawThumb": [
+              -0.1492491609181865,
+              0.4646670922095173,
+              -0.8728168087283676
+            ],
+            "palm": [
+              0.5977658959242959,
+              -0.44796750009167735,
+              -0.66483159831737
+            ]
+          },
+          {
+            "thumb": [
+              0.05035156151088172,
+              0.9982345682564191,
+              -0.03150344411864278
+            ],
+            "rawThumb": [
+              0.1730274389868441,
+              0.5030485293876861,
+              0.8467607047513861
+            ],
+            "palm": [
+              -0.6162241042173047,
+              -0.38353370426207317,
+              0.6878733559982207
+            ]
+          }
+        ]
+      },
+      "penalty": 8.018797396740196,
+      "c": [
+        0,
+        1.0005186450148458,
+        0
+      ]
+    },
+    {
+      "t": 6.25,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": -0.0012762794416288283,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.940510182807731e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.0012279649977975785,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.009920354812574007,
+            0.0012279649977975785,
+            0.0394054157733099,
+            0.054739867168114166
+          ],
+          [
+            0.013601678662618967,
+            0.0012279649977975785,
+            0.07489892999340712,
+            0.009920354812574007
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.004029941640737888,
+              0.9997140374335186,
+              -0.023571230955248105
+            ],
+            "rawThumb": [
+              -0.14934471830203577,
+              0.4631351652256618,
+              -0.8736143164632084
+            ],
+            "palm": [
+              0.5979267459540588,
+              -0.4489258178281891,
+              -0.6640400726379092
+            ]
+          },
+          {
+            "thumb": [
+              0.05064414022865186,
+              0.9982716474582977,
+              -0.029814240580580215
+            ],
+            "rawThumb": [
+              0.17312190522787088,
+              0.5015671671905974,
+              0.847619720905073
+            ],
+            "palm": [
+              -0.6163779848184131,
+              -0.38451551376381543,
+              0.6871870213206449
+            ]
+          }
+        ]
+      },
+      "penalty": 8.024559299955952,
+      "c": [
+        0,
+        1.001776779282261,
+        0
+      ]
+    },
+    {
+      "t": 6.333333333333333,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": -0.00042641319744634454,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.940356022913072e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.0014225352415074472,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.00971348533313257,
+            0.0014225352415074472,
+            0.03969157009064004,
+            0.05469723609966348
+          ],
+          [
+            0.013704760351457203,
+            0.0014225352415074472,
+            0.07501182140657575,
+            0.00971348533313257
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.004226019081250118,
+              0.9996854144304582,
+              -0.024722721082597536
+            ],
+            "rawThumb": [
+              -0.14940935151564738,
+              0.46209929670611904,
+              -0.8741516376794978
+            ],
+            "palm": [
+              0.5980352721635595,
+              -0.4495725690407477,
+              -0.6635045741134713
+            ]
+          },
+          {
+            "thumb": [
+              0.050841717277083386,
+              0.9982950417157112,
+              -0.028672800179674763
+            ],
+            "rawThumb": [
+              0.173185684511605,
+              0.5005653709524305,
+              0.8481987010930593
+            ],
+            "palm": [
+              -0.6164818744252273,
+              -0.38517828664443987,
+              0.686722497617993
+            ]
+          }
+        ]
+      },
+      "penalty": 8.02845070483015,
+      "c": [
+        0,
+        1.0026266455264434,
+        0
+      ]
+    },
+    {
+      "t": 6.416666666666667,
+      "tag": "shake",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": -0.00005715659941423919,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.9402882574785626e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.00150706373633234,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.009623509377682783,
+            0.00150706373633234,
+            0.03981605677711494,
+            0.054678680514581544
+          ],
+          [
+            0.013749527683398063,
+            0.00150706373633234,
+            0.075061271856309,
+            0.009623509377682783
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.0043112043646503185,
+              0.9996725508097472,
+              -0.02522309803453844
+            ],
+            "rawThumb": [
+              -0.1494374558121771,
+              0.46164895964385233,
+              -0.8743847464454437
+            ],
+            "palm": [
+              0.5980823930486642,
+              -0.44985342582501986,
+              -0.663271699856626
+            ]
+          },
+          {
+            "thumb": [
+              0.05092754735503479,
+              0.9983047906514341,
+              -0.02817676139653727
+            ],
+            "rawThumb": [
+              0.17321338843227188,
+              0.500129816574416,
+              0.8484499378605145
+            ],
+            "palm": [
+              -0.6165269985466839,
+              -0.3854661431799107,
+              0.686520440513209
+            ]
+          }
+        ]
+      },
+      "penalty": 8.030141274726647,
+      "c": [
+        0,
+        1.0029959021244754,
+        0
+      ]
+    },
+    {
+      "t": 6.5,
+      "tag": "open",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        1,
+        1
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": true,
+      "owner": null,
+      "centre": 0,
+      "failures": [
+        "handshake contact incomplete"
+      ],
+      "endpointError": 2.94027773022166e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0.1,
+      "ballDepth": 0,
+      "details": {
+        "gap": 0.0015201472051431378,
+        "palm": 0.1,
+        "digits": [
+          2,
+          2
+        ],
+        "digitDistances": [
+          [
+            0.009609577089918931,
+            0.0015201472051431378,
+            0.039835334158652966,
+            0.05467580654738855
+          ],
+          [
+            0.013756456023840099,
+            0.0015201472051431378,
+            0.07506894783219338,
+            0.009609577089918931
+          ]
+        ],
+        "orientation": [
+          {
+            "thumb": [
+              -0.004324389622699133,
+              0.9996705365324592,
+              -0.025300554209272737
+            ],
+            "rawThumb": [
+              -0.14944180723674397,
+              0.4615792384229901,
+              -0.8744208099405759
+            ],
+            "palm": [
+              0.5980896850430288,
+              -0.44989689109587616,
+              -0.6632356424799943
+            ]
+          },
+          {
+            "thumb": [
+              0.05094083204991208,
+              0.9983062771638785,
+              -0.02809997518254727
+            ],
+            "rawThumb": [
+              0.17321767629447693,
+              0.5000623823813382,
+              0.848488808856566
+            ],
+            "palm": [
+              -0.6165339824250686,
+              -0.38551069401841076,
+              0.6864891521558993
+            ]
+          }
+        ]
+      },
+      "penalty": 8.030402944102862,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 6.583333333333333,
+      "tag": "open",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        0.9380860951108889,
+        0.9380860951108889
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.940523164384025e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 6.666666666666667,
+      "tag": "open",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        0.7801708545510191,
+        0.7801708545510191
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9412095091443723e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 6.75,
+      "tag": "open",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        0.5679939894815925,
+        0.5679939894815925
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9422573379312935e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 6.833333333333333,
+      "tag": "open",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        0.34329521106380656,
+        0.34329521106380656
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.94358337387055e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 6.916666666666667,
+      "tag": "open",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        0.14781423045885766,
+        0.14781423045885766
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9451031204153715e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 7,
+      "tag": "open",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        0.023290758827948732,
+        0.023290758827948732
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.946733508764671e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 7.083333333333333,
+      "tag": "open",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.948395682088834e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 7.166666666666667,
+      "tag": "open",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9500177974165445e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 7.25,
+      "tag": "open",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9515373987572466e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 7.333333333333333,
+      "tag": "open",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.952903092317061e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 7.416666666666667,
+      "tag": "withdraw",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.954075013011324e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 7.5,
+      "tag": "withdraw",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.955023765468175e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 7.583333333333333,
+      "tag": "withdraw",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.955727557524698e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 7.666666666666667,
+      "tag": "withdraw",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.956167461876543e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 7.75,
+      "tag": "withdraw",
+      "reach": [
+        1,
+        1
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 7.833333333333333,
+      "tag": "withdraw",
+      "reach": [
+        0.9872592592592594,
+        0.9872592592592594
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 7.916666666666667,
+      "tag": "withdraw",
+      "reach": [
+        0.9514074074074073,
+        0.9514074074074073
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 8,
+      "tag": "withdraw",
+      "reach": [
+        0.896,
+        0.896
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 8.083333333333334,
+      "tag": "withdraw",
+      "reach": [
+        0.824592592592592,
+        0.824592592592592
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 8.166666666666666,
+      "tag": "withdraw",
+      "reach": [
+        0.7407407407407414,
+        0.7407407407407414
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 8.25,
+      "tag": "withdraw",
+      "reach": [
+        0.6479999999999999,
+        0.6479999999999999
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 8.333333333333334,
+      "tag": "withdraw",
+      "reach": [
+        0.5499259259259253,
+        0.5499259259259253
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 8.416666666666666,
+      "tag": "withdraw",
+      "reach": [
+        0.45007407407407474,
+        0.45007407407407474
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 8.5,
+      "tag": "withdraw",
+      "reach": [
+        0.352,
+        0.352
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 8.583333333333334,
+      "tag": "withdraw",
+      "reach": [
+        0.2592592592592585,
+        0.2592592592592585
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 8.666666666666666,
+      "tag": "withdraw",
+      "reach": [
+        0.175407407407408,
+        0.175407407407408
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 8.75,
+      "tag": "withdraw",
+      "reach": [
+        0.10399999999999987,
+        0.10399999999999987
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 8.833333333333334,
+      "tag": "withdraw",
+      "reach": [
+        0.04859259259259219,
+        0.04859259259259219
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 8.916666666666666,
+      "tag": "withdraw",
+      "reach": [
+        0.012740740740740941,
+        0.012740740740740941
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 2.9563208169049394e-7,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 9,
+      "tag": "rest",
+      "reach": [
+        0,
+        0
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 0,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 9.083333333333334,
+      "tag": "rest",
+      "reach": [
+        0,
+        0
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 0,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 9.166666666666666,
+      "tag": "rest",
+      "reach": [
+        0,
+        0
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 0,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 9.25,
+      "tag": "rest",
+      "reach": [
+        0,
+        0
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 0,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 9.333333333333334,
+      "tag": "rest",
+      "reach": [
+        0,
+        0
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 0,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 9.416666666666666,
+      "tag": "rest",
+      "reach": [
+        0,
+        0
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 0,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 9.5,
+      "tag": "rest",
+      "reach": [
+        0,
+        0
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 0,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 9.583333333333334,
+      "tag": "rest",
+      "reach": [
+        0,
+        0
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 0,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 9.666666666666666,
+      "tag": "rest",
+      "reach": [
+        0,
+        0
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 0,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 9.75,
+      "tag": "rest",
+      "reach": [
+        0,
+        0
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 0,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 9.833333333333334,
+      "tag": "rest",
+      "reach": [
+        0,
+        0
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 0,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    },
+    {
+      "t": 9.916666666666666,
+      "tag": "rest",
+      "reach": [
+        0,
+        0
+      ],
+      "grip": [
+        0,
+        0
+      ],
+      "shake": -1.616274895247561e-49,
+      "contact": false,
+      "owner": null,
+      "centre": 0,
+      "failures": [],
+      "endpointError": 0,
+      "intersections": 0,
+      "selfHits": [
+        [],
+        []
+      ],
+      "digitCross": [
+        0,
+        0
+      ],
+      "floorDepth": 0,
+      "footDrift": 5.551115123125783e-17,
+      "contactGap": 0,
+      "ballDepth": 0,
+      "details": {},
+      "penalty": 0,
+      "c": [
+        0,
+        1.0030530587238897,
+        0
+      ]
+    }
+  ]
+}

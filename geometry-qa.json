@@ -1,0 +1,450 @@
+{
+  "geometryPass": true,
+  "scope": "Rendered surface intersections, reach and peak horizontal travel in metres per consecutive contact frame. Slip diagnostic only. Frame indices start at zero.",
+  "cases": [
+    {
+      "id": "left0.6",
+      "pairs": {},
+      "collisionFrames": 0,
+      "support": {
+        "footL": {
+          "frames": 208,
+          "maxSlip": 0.0009100877682205638,
+          "frame": 60,
+          "minClearance": 0
+        },
+        "footR": {
+          "frames": 130,
+          "maxSlip": 0.0005065612272455478,
+          "frame": 363,
+          "minClearance": 0
+        },
+        "handR": {
+          "frames": 0,
+          "maxSlip": 0,
+          "frame": null,
+          "minClearance": 0.09736141562237965
+        },
+        "handL": {
+          "frames": 274,
+          "maxSlip": 0.0007253694735331691,
+          "frame": 258,
+          "minClearance": -5.777291756103864e-9
+        }
+      },
+      "reach": {
+        "5": {
+          "rest": 0.7868695094824585,
+          "maxStretch": 0.000003678449048027943,
+          "overtravel": 0
+        },
+        "8": {
+          "rest": 1.035695438949803,
+          "maxStretch": 2.862480452670013e-8,
+          "overtravel": 0
+        },
+        "9": {
+          "rest": 1.035695438949803,
+          "maxStretch": 2.862480452670013e-8,
+          "overtravel": 0
+        },
+        "10": {
+          "rest": 1.035695438949803,
+          "maxStretch": 2.862480452670013e-8,
+          "overtravel": 0
+        },
+        "13": {
+          "rest": 0.7868693285424716,
+          "maxStretch": 0.000003567724849218301,
+          "overtravel": 0
+        },
+        "16": {
+          "rest": 0.9996273750517912,
+          "maxStretch": 1.1349351392020424e-7,
+          "overtravel": 0
+        },
+        "17": {
+          "rest": 0.9996273750517912,
+          "maxStretch": 1.1349351392020424e-7,
+          "overtravel": 0
+        },
+        "18": {
+          "rest": 0.9996273750517912,
+          "maxStretch": 1.1349351392020424e-7,
+          "overtravel": 0
+        }
+      },
+      "geometryPass": true
+    },
+    {
+      "id": "left0.8",
+      "pairs": {},
+      "collisionFrames": 0,
+      "support": {
+        "footL": {
+          "frames": 205,
+          "maxSlip": 0.0006959067476380895,
+          "frame": 367,
+          "minClearance": 0
+        },
+        "footR": {
+          "frames": 125,
+          "maxSlip": 0.0005251880172952694,
+          "frame": 363,
+          "minClearance": 0
+        },
+        "handR": {
+          "frames": 0,
+          "maxSlip": 0,
+          "frame": null,
+          "minClearance": 0.09736141562237965
+        },
+        "handL": {
+          "frames": 278,
+          "maxSlip": 0.0008283948760810877,
+          "frame": 258,
+          "minClearance": -5.856452212071872e-9
+        }
+      },
+      "reach": {
+        "5": {
+          "rest": 0.7868695094824585,
+          "maxStretch": 0.0000036789184697516575,
+          "overtravel": 0
+        },
+        "8": {
+          "rest": 1.035695438949803,
+          "maxStretch": 3.250910762808701e-8,
+          "overtravel": 0
+        },
+        "9": {
+          "rest": 1.035695438949803,
+          "maxStretch": 3.250910762808701e-8,
+          "overtravel": 0
+        },
+        "10": {
+          "rest": 1.035695438949803,
+          "maxStretch": 3.250910762808701e-8,
+          "overtravel": 0
+        },
+        "13": {
+          "rest": 0.7868693285424716,
+          "maxStretch": 0.0000035675775479360183,
+          "overtravel": 0
+        },
+        "16": {
+          "rest": 0.9996273750517912,
+          "maxStretch": 1.1708505720520179e-7,
+          "overtravel": 0
+        },
+        "17": {
+          "rest": 0.9996273750517912,
+          "maxStretch": 1.1708505720520179e-7,
+          "overtravel": 0
+        },
+        "18": {
+          "rest": 0.9996273750517912,
+          "maxStretch": 1.1708505720520179e-7,
+          "overtravel": 0
+        }
+      },
+      "geometryPass": true
+    },
+    {
+      "id": "left1.05",
+      "pairs": {},
+      "collisionFrames": 0,
+      "support": {
+        "footL": {
+          "frames": 204,
+          "maxSlip": 0.001405474742358972,
+          "frame": 379,
+          "minClearance": -2.7755575615628914e-17
+        },
+        "footR": {
+          "frames": 113,
+          "maxSlip": 0.0011051527837474366,
+          "frame": 375,
+          "minClearance": 0
+        },
+        "handR": {
+          "frames": 0,
+          "maxSlip": 0,
+          "frame": null,
+          "minClearance": 0.09736141562237965
+        },
+        "handL": {
+          "frames": 281,
+          "maxSlip": 0.0011832108567249083,
+          "frame": 264,
+          "minClearance": -5.8887024145803935e-9
+        }
+      },
+      "reach": {
+        "5": {
+          "rest": 0.7868695094824585,
+          "maxStretch": 0.0000036807645156233804,
+          "overtravel": 0
+        },
+        "8": {
+          "rest": 1.035695438949803,
+          "maxStretch": 3.207471310773258e-8,
+          "overtravel": 0
+        },
+        "9": {
+          "rest": 1.035695438949803,
+          "maxStretch": 3.207471310773258e-8,
+          "overtravel": 0
+        },
+        "10": {
+          "rest": 1.035695438949803,
+          "maxStretch": 3.207471310773258e-8,
+          "overtravel": 0
+        },
+        "13": {
+          "rest": 0.7868693285424716,
+          "maxStretch": 0.000003567905782597691,
+          "overtravel": 0
+        },
+        "16": {
+          "rest": 0.9996273750517912,
+          "maxStretch": 1.240551215087038e-7,
+          "overtravel": 0
+        },
+        "17": {
+          "rest": 0.9996273750517912,
+          "maxStretch": 1.240551215087038e-7,
+          "overtravel": 0
+        },
+        "18": {
+          "rest": 0.9996273750517912,
+          "maxStretch": 1.240551215087038e-7,
+          "overtravel": 0
+        }
+      },
+      "geometryPass": true
+    },
+    {
+      "id": "right0.6",
+      "pairs": {},
+      "collisionFrames": 0,
+      "support": {
+        "footL": {
+          "frames": 129,
+          "maxSlip": 0.0005007957312900656,
+          "frame": 363,
+          "minClearance": 0
+        },
+        "footR": {
+          "frames": 211,
+          "maxSlip": 0.0008685401582930248,
+          "frame": 63,
+          "minClearance": 0
+        },
+        "handR": {
+          "frames": 271,
+          "maxSlip": 0.00028733253202115695,
+          "frame": 288,
+          "minClearance": -4.388454488690741e-9
+        },
+        "handL": {
+          "frames": 0,
+          "maxSlip": 0,
+          "frame": null,
+          "minClearance": 0.08678477288519715
+        }
+      },
+      "reach": {
+        "5": {
+          "rest": 0.7868695094824585,
+          "maxStretch": 0.0000036705370729528397,
+          "overtravel": 0
+        },
+        "8": {
+          "rest": 1.035695438949803,
+          "maxStretch": 4.5873206566682256e-8,
+          "overtravel": 0
+        },
+        "9": {
+          "rest": 1.035695438949803,
+          "maxStretch": 4.5873206566682256e-8,
+          "overtravel": 0
+        },
+        "10": {
+          "rest": 1.035695438949803,
+          "maxStretch": 4.5873206566682256e-8,
+          "overtravel": 0
+        },
+        "13": {
+          "rest": 0.7868693285424716,
+          "maxStretch": 0.0000035777103395417953,
+          "overtravel": 0
+        },
+        "16": {
+          "rest": 0.9996273750517912,
+          "maxStretch": 1.1892929241419381e-7,
+          "overtravel": 0
+        },
+        "17": {
+          "rest": 0.9996273750517912,
+          "maxStretch": 1.1892929241419381e-7,
+          "overtravel": 0
+        },
+        "18": {
+          "rest": 0.9996273750517912,
+          "maxStretch": 1.1892929241419381e-7,
+          "overtravel": 0
+        }
+      },
+      "geometryPass": true
+    },
+    {
+      "id": "right0.8",
+      "pairs": {},
+      "collisionFrames": 0,
+      "support": {
+        "footL": {
+          "frames": 124,
+          "maxSlip": 0.0005209850889066835,
+          "frame": 367,
+          "minClearance": 0
+        },
+        "footR": {
+          "frames": 208,
+          "maxSlip": 0.0006906879842865983,
+          "frame": 367,
+          "minClearance": -2.7755575615628914e-17
+        },
+        "handR": {
+          "frames": 274,
+          "maxSlip": 0.00039595677304415385,
+          "frame": 241,
+          "minClearance": -4.43905956437618e-9
+        },
+        "handL": {
+          "frames": 0,
+          "maxSlip": 0,
+          "frame": null,
+          "minClearance": 0.08678477288519715
+        }
+      },
+      "reach": {
+        "5": {
+          "rest": 0.7868695094824585,
+          "maxStretch": 0.0000036706640826889014,
+          "overtravel": 0
+        },
+        "8": {
+          "rest": 1.035695438949803,
+          "maxStretch": 4.607665471390021e-8,
+          "overtravel": 0
+        },
+        "9": {
+          "rest": 1.035695438949803,
+          "maxStretch": 4.607665471390021e-8,
+          "overtravel": 0
+        },
+        "10": {
+          "rest": 1.035695438949803,
+          "maxStretch": 4.607665471390021e-8,
+          "overtravel": 0
+        },
+        "13": {
+          "rest": 0.7868693285424716,
+          "maxStretch": 0.0000035778935365549103,
+          "overtravel": 0
+        },
+        "16": {
+          "rest": 0.9996273750517912,
+          "maxStretch": 1.2702158624922077e-7,
+          "overtravel": 0
+        },
+        "17": {
+          "rest": 0.9996273750517912,
+          "maxStretch": 1.2702158624922077e-7,
+          "overtravel": 0
+        },
+        "18": {
+          "rest": 0.9996273750517912,
+          "maxStretch": 1.2702158624922077e-7,
+          "overtravel": 0
+        }
+      },
+      "geometryPass": true
+    },
+    {
+      "id": "right1.05",
+      "pairs": {},
+      "collisionFrames": 0,
+      "support": {
+        "footL": {
+          "frames": 120,
+          "maxSlip": 0.0006767850405777229,
+          "frame": 368,
+          "minClearance": 0
+        },
+        "footR": {
+          "frames": 213,
+          "maxSlip": 0.000623150957484196,
+          "frame": 57,
+          "minClearance": 0
+        },
+        "handR": {
+          "frames": 270,
+          "maxSlip": 0.0004375064842727048,
+          "frame": 248,
+          "minClearance": -4.487065385916367e-9
+        },
+        "handL": {
+          "frames": 0,
+          "maxSlip": 0,
+          "frame": null,
+          "minClearance": 0.08678477288519715
+        }
+      },
+      "reach": {
+        "5": {
+          "rest": 0.7868695094824585,
+          "maxStretch": 0.000003670723635718076,
+          "overtravel": 0
+        },
+        "8": {
+          "rest": 1.035695438949803,
+          "maxStretch": 4.791491803324277e-8,
+          "overtravel": 0
+        },
+        "9": {
+          "rest": 1.035695438949803,
+          "maxStretch": 4.791491803324277e-8,
+          "overtravel": 0
+        },
+        "10": {
+          "rest": 1.035695438949803,
+          "maxStretch": 4.791491803324277e-8,
+          "overtravel": 0
+        },
+        "13": {
+          "rest": 0.7868693285424716,
+          "maxStretch": 0.0000035782545546592104,
+          "overtravel": 0
+        },
+        "16": {
+          "rest": 0.9996273750517912,
+          "maxStretch": 1.4750716303968403e-7,
+          "overtravel": 0
+        },
+        "17": {
+          "rest": 0.9996273750517912,
+          "maxStretch": 1.4750716303968403e-7,
+          "overtravel": 0
+        },
+        "18": {
+          "rest": 0.9996273750517912,
+          "maxStretch": 1.4750716303968403e-7,
+          "overtravel": 0
+        }
+      },
+      "geometryPass": true
+    }
+  ]
+}

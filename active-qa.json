@@ -1,0 +1,175 @@
+{
+  "pass": true,
+  "assisted": true,
+  "notes": "External torso torque fades to zero by 4.1 s. actualJ and assistJ integrate joint and external impulses against mean step angular velocity. workJ, positiveJ and impulseAssistJ are instantaneous impulse diagnostics before the constraint solver. Slip review limit 3 mm per frame on continuing rendered contacts. Acceleration is diagnostic.",
+  "cases": [
+    {
+      "id": "left0.6",
+      "pass": true,
+      "maxSlip": 0.0009100877682205638,
+      "feet": [
+        -0.0004873925444412175,
+        -0.0004926821193896244
+      ],
+      "stopSpeed": 0.002068059122388917,
+      "stopAngular": 0.009658382713624139,
+      "handoffFrame": 450,
+      "netWorkJ": 848.4331058060822,
+      "deltaJ": 513.7413992091067,
+      "metrics": {
+        "impulseAssistJ": 1094.9279453531472,
+        "actualJ": 148.27731202875626,
+        "assistJ": 700.1557937773259,
+        "peakNm": 901.6873677700422,
+        "workJ": 2096.6105005726426,
+        "positiveJ": 2122.8374533884753,
+        "peakAcceleration": 2176.864023643203,
+        "depth": 0.0010017807298523529,
+        "gap": 0.0000015174520504537678,
+        "speed": 2.1872743574263565,
+        "angular": 14.957680757930985,
+        "angleError": 0.000014841505915001451
+      }
+    },
+    {
+      "id": "left0.8",
+      "pass": true,
+      "maxSlip": 0.0008283948760810877,
+      "feet": [
+        -0.0004814318655801328,
+        -0.0004982837212206409
+      ],
+      "stopSpeed": 0.0029311507827524492,
+      "stopAngular": 0.011037828150033256,
+      "handoffFrame": 454,
+      "netWorkJ": 872.4117916282876,
+      "deltaJ": 512.1293760682618,
+      "metrics": {
+        "impulseAssistJ": 1130.0190375152797,
+        "actualJ": 153.97271032504418,
+        "assistJ": 718.4390813032434,
+        "peakNm": 903.6108549822385,
+        "workJ": 2178.321031581229,
+        "positiveJ": 2212.612147555374,
+        "peakAcceleration": 1580.253850505247,
+        "depth": 0.001007835364393861,
+        "gap": 0.000001735977659068334,
+        "speed": 2.9331566911256344,
+        "angular": 9.575522197130097,
+        "angleError": 0.000016561682197249957
+      }
+    },
+    {
+      "id": "left1.05",
+      "pass": true,
+      "maxSlip": 0.001405474742358972,
+      "feet": [
+        -0.0005093983532529489,
+        -0.0005059167673072476
+      ],
+      "stopSpeed": 0.00312803608060054,
+      "stopAngular": 0.008821845988786645,
+      "handoffFrame": 457,
+      "netWorkJ": 946.8032807712216,
+      "deltaJ": 512.0487114858838,
+      "metrics": {
+        "impulseAssistJ": 1252.0692746279167,
+        "actualJ": 148.3236277448022,
+        "assistJ": 798.4796530264193,
+        "peakNm": 905.0363649847524,
+        "workJ": 2606.605966291695,
+        "positiveJ": 2635.154130043364,
+        "peakAcceleration": 1069.887747030665,
+        "depth": 0.0010015470309404778,
+        "gap": 0.000005832440656741132,
+        "speed": 2.8211713716656255,
+        "angular": 8.00874802554539,
+        "angleError": 0.00006273778595629578
+      }
+    },
+    {
+      "id": "right0.6",
+      "pass": true,
+      "maxSlip": 0.0008685401582930248,
+      "feet": [
+        -0.0004961508950633367,
+        -0.0004824318462715582
+      ],
+      "stopSpeed": 0.00255251421839671,
+      "stopAngular": 0.009698692925890514,
+      "handoffFrame": 450,
+      "netWorkJ": 848.1513914728389,
+      "deltaJ": 513.2833880861008,
+      "metrics": {
+        "impulseAssistJ": 1091.509814355848,
+        "actualJ": 150.91791535105708,
+        "assistJ": 697.2334761217818,
+        "peakNm": 902.7997053250133,
+        "workJ": 2108.4143544018084,
+        "positiveJ": 2134.504425754282,
+        "peakAcceleration": 2147.285324306257,
+        "depth": 0.0009976525588679397,
+        "gap": 0.0000016888636819460633,
+        "speed": 2.031968368335966,
+        "angular": 6.884566287783305,
+        "angleError": 0.000029206491227833087
+      }
+    },
+    {
+      "id": "right0.8",
+      "pass": true,
+      "maxSlip": 0.0006906879842865983,
+      "feet": [
+        -0.0004911558140426181,
+        -0.00048768873866819606
+      ],
+      "stopSpeed": 0.0025300542625784914,
+      "stopAngular": 0.011092812720747842,
+      "handoffFrame": 454,
+      "netWorkJ": 873.9508702246573,
+      "deltaJ": 512.1579656071385,
+      "metrics": {
+        "impulseAssistJ": 1130.7429978101388,
+        "actualJ": 154.78937661858154,
+        "assistJ": 719.1614936060757,
+        "peakNm": 904.0320800310463,
+        "workJ": 2184.625239208255,
+        "positiveJ": 2218.899742239273,
+        "peakAcceleration": 1540.8740812692615,
+        "depth": 0.001000930678083392,
+        "gap": 5.447882254550541e-7,
+        "speed": 2.918728229287837,
+        "angular": 9.41314594994235,
+        "angleError": 0.000012156264949707285
+      }
+    },
+    {
+      "id": "right1.05",
+      "pass": true,
+      "maxSlip": 0.0006767850405777229,
+      "feet": [
+        -0.0005021540204582925,
+        -0.0005036096450118446
+      ],
+      "stopSpeed": 0.00394304133698086,
+      "stopAngular": 0.008779250852969068,
+      "handoffFrame": 457,
+      "netWorkJ": 919.4239676703396,
+      "deltaJ": 512.0697242088319,
+      "metrics": {
+        "impulseAssistJ": 1224.0012732446733,
+        "actualJ": 147.07565355510036,
+        "assistJ": 772.3483141152392,
+        "peakNm": 904.307490647352,
+        "workJ": 2387.612538168021,
+        "positiveJ": 2417.0298281680093,
+        "peakAcceleration": 1091.483033162821,
+        "depth": 0.0009842875397952922,
+        "gap": 0.000008235253526712593,
+        "speed": 2.9725428582750117,
+        "angular": 8.106884751534965,
+        "angleError": 0.0000829826216464047
+      }
+    }
+  ]
+}

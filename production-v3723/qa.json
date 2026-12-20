@@ -1,0 +1,163 @@
+{
+  "unchanged": true,
+  "light": [
+    {
+      "left": 0.03964890045693153,
+      "right": 0.11334959262555397,
+      "exposure": 0.5563486402641867
+    },
+    {
+      "left": 0.07485253843374029,
+      "right": 0.14855323060236275,
+      "exposure": 0.060522753266880114
+    },
+    {
+      "left": 0.11257336838079107,
+      "right": 0.18627406054941353,
+      "exposure": -0.4707565417620041
+    },
+    {
+      "left": 0.13071503969907075,
+      "right": 0.2044157318676932,
+      "exposure": -0.7262730392025629
+    },
+    {
+      "left": 0.11865040737444604,
+      "right": 0.1923510995430685,
+      "exposure": -0.5563486402641868
+    }
+  ],
+  "seat": [
+    {
+      "style": "cartoon",
+      "kind": "standard",
+      "frames": 108,
+      "boxes": 8,
+      "hits": [],
+      "pass": true
+    },
+    {
+      "style": "advanced-stickman",
+      "kind": "standard",
+      "frames": 108,
+      "boxes": 8,
+      "hits": [],
+      "pass": true
+    },
+    {
+      "style": "cartoon",
+      "kind": "low",
+      "frames": 108,
+      "boxes": 8,
+      "hits": [],
+      "pass": true
+    },
+    {
+      "style": "advanced-stickman",
+      "kind": "low",
+      "frames": 108,
+      "boxes": 8,
+      "hits": [],
+      "pass": true
+    }
+  ],
+  "stance": {
+    "cartoon": {
+      "armError": 1.022070475475978e-7,
+      "marker": 1.0705043835519858e-7,
+      "armSeam": 1.5657349892377214e-7,
+      "checks": 960,
+      "before": 0.4139969388316391,
+      "seam": 3.865976705545928e-8,
+      "drift": 2.0415469279888387e-8,
+      "sole": 3.8096445748037056e-8,
+      "length": 4.603720754614571e-8,
+      "framing": 0,
+      "legBends": [
+        13.978574882182086,
+        13.978574882182057,
+        16.850547250517476,
+        16.850547250517476
+      ],
+      "pass": true
+    },
+    "advanced-stickman": {
+      "armError": 8.30521318939681e-8,
+      "marker": 5.854475095685625e-8,
+      "armSeam": 1.2445689352523883e-7,
+      "checks": 960,
+      "before": 0.4139969399155747,
+      "seam": 9.55243700078577e-8,
+      "drift": 1.029102478051008e-8,
+      "sole": 7.66219472037033e-8,
+      "length": 9.886980656403921e-8,
+      "framing": 0,
+      "legBends": [
+        14.756252142070739,
+        14.756252142070714,
+        17.958182897525134,
+        17.958182897525134
+      ],
+      "pass": true
+    }
+  },
+  "previousNative": {
+    "pass": true,
+    "complete": true,
+    "samples": 601,
+    "failedFrames": 0,
+    "contactFrames": 181,
+    "contactFailed": 0,
+    "maxEndpointError": 2.6177570000546995e-7,
+    "maxIntersections": 0,
+    "maxBallDepth": 0,
+    "maxFootDrift": 1.1102230246251565e-16,
+    "maxContactGap": 0.0016275543264337086,
+    "score": 1.6760682229789285
+  },
+  "productionApproved": false,
+  "skin": {
+    "lines": [
+      "TOUCH fixed anchors (f0-180): widest gap 0.2 cm at f82 (≤ 0.3 cm) · deepest bite 0.0 mm at f0 (≤ 0.0 mm) → PASS",
+      "CLEAR hand skin (f0-180): least air 0.1 cm at f110 (≥ 0.0 cm) → PASS"
+    ],
+    "pass": true
+  },
+  "cartoonBinding": {
+    "validated": 146,
+    "maxGapM": 1.3090465492244182e-8,
+    "maxMarkerGapM": 0.004000008178057561,
+    "framingFailures": 0,
+    "search": "full",
+    "maxRapierDeviationM": 4.732579111585422e-10,
+    "minClearanceM": 0.0013854168644344092
+  },
+  "cartoon": {
+    "lines": [
+      "PLANTED 0L (f0-239): on the ground 240/240 f (≥ 240) · highest lift 0.0 mm at f0 · fastest slide 0.0 mm/f at f0 (≤ 0.0 mm) · sinks 0.0 mm at f0 (≤ 3.0 mm) → PASS",
+      "PLANTED 0R (f0-239): on the ground 240/240 f (≥ 240) · highest lift 0.0 mm at f0 · fastest slide 0.0 mm/f at f0 (≤ 0.0 mm) · sinks 0.0 mm at f0 (≤ 3.0 mm) → PASS",
+      "PLANTED 1L (f0-239): on the ground 240/240 f (≥ 240) · highest lift 0.0 mm at f0 · fastest slide 0.0 mm/f at f0 (≤ 0.0 mm) · sinks 0.0 mm at f0 (≤ 3.0 mm) → PASS",
+      "PLANTED 1R (f0-239): on the ground 240/240 f (≥ 240) · highest lift 0.0 mm at f0 · fastest slide 0.0 mm/f at f0 (≤ 0.0 mm) · sinks 0.0 mm at f0 (≤ 3.0 mm) → PASS"
+    ],
+    "pass": true
+  },
+  "advanced-stickmanBinding": {
+    "validated": 146,
+    "maxGapM": 1.91672948621023e-8,
+    "maxMarkerGapM": 0.0040000065806997335,
+    "framingFailures": 0,
+    "search": "full",
+    "maxRapierDeviationM": 4.732579111585422e-10,
+    "minClearanceM": 0.0013854168644344092
+  },
+  "advanced-stickman": {
+    "lines": [
+      "PLANTED 0L (f0-239): on the ground 240/240 f (≥ 240) · highest lift 0.0 mm at f0 · fastest slide 0.0 mm/f at f0 (≤ 0.0 mm) · sinks 0.0 mm at f0 (≤ 3.0 mm) → PASS",
+      "PLANTED 0R (f0-239): on the ground 240/240 f (≥ 240) · highest lift 0.0 mm at f0 · fastest slide 0.0 mm/f at f0 (≤ 0.0 mm) · sinks 0.0 mm at f0 (≤ 3.0 mm) → PASS",
+      "PLANTED 1L (f0-239): on the ground 240/240 f (≥ 240) · highest lift 0.0 mm at f0 · fastest slide 0.0 mm/f at f0 (≤ 0.0 mm) · sinks 0.0 mm at f0 (≤ 3.0 mm) → PASS",
+      "PLANTED 1R (f0-239): on the ground 240/240 f (≥ 240) · highest lift 0.0 mm at f0 · fastest slide 0.0 mm/f at f0 (≤ 0.0 mm) · sinks 0.0 mm at f0 (≤ 3.0 mm) → PASS"
+    ],
+    "pass": true
+  },
+  "scope": "Geometry of corrected cutouts and unchanged native motion separately. Calibrated motion. No force proof. Current grip gate checked against full search."
+}

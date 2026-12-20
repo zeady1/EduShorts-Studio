@@ -1,0 +1,22 @@
+{
+  "base": "EduShorts-v3.20-alpha.zip",
+  "preservedFiles": 454,
+  "mismatches": [],
+  "newFiles": [
+    "integration-v320b/README.md",
+    "integration-v320b/audit.mjs",
+    "integration-v320b/left350-u09.log",
+    "integration-v320b/left650-u09.log",
+    "integration-v320b/left650.log",
+    "integration-v320b/qa.json",
+    "integration-v320b/right350-u09.log",
+    "integration-v320b/right650-u09.log",
+    "integration-v320b/right650.log",
+    "integration-v320b/support.mjs",
+    "integration-v320b/test-output.txt",
+    "integration-v320b/test-support.mjs",
+    "integration-v320b/trial-cap650-unload0-left0.8.json",
+    "integration-v320b/trial-cap650-unload0-right0.8.json"
+  ],
+  "baseSHA256": "cc64e21c7e6057f1d7cbb04d8c64cbc0c80db8d74ef6d39c718f11257e71f6ec"
+}

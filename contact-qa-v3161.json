@@ -1,0 +1,104 @@
+{
+  "audit": {
+    "pass": true,
+    "finite": true,
+    "coverage": true,
+    "samples": 841,
+    "failedFrames": 0,
+    "braceFrames": 150,
+    "handContactFailed": 0,
+    "maxHandGap": 0.0019990169320008855,
+    "maxHandDrift": 1.668280866768466e-7,
+    "maxFloorDepth": 0.000003881388998677737,
+    "maxFootError": 0.000004386244947210827,
+    "maxFootGap": 3.9517184746706846e-8,
+    "maxAnkleError": 0.000004384885535935775,
+    "maxEndpointError": 2.2235490141161565e-7,
+    "maxStableBalance": 0,
+    "maxTransientBalance": 0.3228014889283869,
+    "minHeadClearance": 0.45508423229061745,
+    "maxPitch": 1,
+    "maxDrop": 0.2,
+    "crossingFrames": 0
+  },
+  "motion": {
+    "valid": true,
+    "samples": 841,
+    "maxStep": 0.022865039706517744,
+    "peakSpeed": 2.7438047647821393,
+    "peakSpeedJoint": "Palm2R",
+    "peakAcceleration": 54.97039027400773,
+    "peakAccelJoint": "LowerArmR",
+    "peakAngularSpeed": 10.615664254530513,
+    "peakAngularJoint": "UpperArmR",
+    "peakAngularAcceleration": 113.55442587323141,
+    "units": "m, m/s, m/s^2, rad/s, rad/s^2 (angular speed-magnitude change)",
+    "reviewFlags": [],
+    "reviewThresholdsAreHeuristic": true,
+    "visualApprovalRequired": true,
+    "warningEvents": 0,
+    "topEvents": []
+  },
+  "firstFailures": [],
+  "targets": [
+    [
+      -0.6877718448933937,
+      0.14186328125000003,
+      -0.9090923431561823
+    ],
+    [
+      0.6764550585433315,
+      0.26363183593750006,
+      -0.9156068283090326
+    ]
+  ],
+  "shift": -0.3,
+  "views": [
+    {
+      "time": 2.19,
+      "contacts": [
+        0,
+        0
+      ],
+      "gaps": [
+        0.1023033054951118,
+        0.07249840692446075
+      ]
+    },
+    {
+      "time": 2.6,
+      "contacts": [
+        4,
+        4
+      ],
+      "gaps": [
+        0.001988128151226398,
+        0.0019990169320008855
+      ]
+    },
+    {
+      "time": 2.6,
+      "contacts": [
+        4,
+        4
+      ],
+      "gaps": [
+        0.001988128151226398,
+        0.0019990169320008855
+      ]
+    },
+    {
+      "time": 4.31,
+      "contacts": [
+        0,
+        0
+      ],
+      "gaps": [
+        0.15732830498810124,
+        0.11175649965490997
+      ]
+    }
+  ],
+  "errors": [],
+  "pass": true
+}

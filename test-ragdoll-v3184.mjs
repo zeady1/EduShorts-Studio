@@ -1,0 +1,8 @@
+import assert from 'node:assert/strict';
+import {parts,joints,LIMITS} from './ragdoll-spec-v318.mjs';
+import {PROFILES,principalInertia,massError,configureHard,tensorError} from './ragdoll-contact-v3184.mjs';
+let checks=0;const check=(b)=>{assert.ok(b);checks++};
+check(parts.length===15);check(joints.length===14);check(parts.reduce((s,p)=>s+p.mass,0)===65);check(LIMITS.floor===.003&&LIMITS.joint===.003);
+for(const p of parts)for(let n=0;n<=200;n++){const scale=1+n*.01,I=principalInertia(p,scale),base=principalInertia(p,1),max=principalInertia(p,3);check(I.every((v,i)=>v>=base[i]-1e-12&&v<=max[i]+1e-12));check(I[0]+I[1]>=I[2]-1e-12&&I[1]+I[2]>=I[0]-1e-12&&I[0]+I[2]>=I[1]-1e-12);check(massError(I,I)===0);check(tensorError(I,[0,0,0,1],I)===0);if(!/^(hand|foot)/.test(p.id))check(I.every((v,i)=>v===base[i]));}
+for(const p of PROFILES){check(!p.predict&&p.skin===0&&p.dampingScale===0);check(p.hz>=6000&&p.prediction<=.012);check(p.inertia>=1&&p.inertia<=3);check(p.iterations===48);const world={integrationParameters:{normalizedAllowedLinearError:.001,normalizedPredictionDistance:.002,contact_natural_frequency:30,contact_erp:.2,numInternalPgsIterations:1}};const a=configureHard(world,p);check(a.prediction===p.prediction&&a.internal===p.internal);}
+check(tensorError([2,1,3],[0,0,Math.SQRT1_2,Math.SQRT1_2],[1,2,3])<1e-12);assert.throws(()=>principalInertia(parts[0],4));assert.throws(()=>configureHard({integrationParameters:{}},PROFILES[0]));console.log(JSON.stringify({pass:true,checks,scope:'Pure JS inertia bounds, unchanged thresholds, configuration contract using mock; NOT a Rapier runtime test'}));

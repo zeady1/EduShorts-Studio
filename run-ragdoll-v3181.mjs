@@ -1,0 +1,34 @@
+import R from '@dimforge/rapier3d-compat';
+import {writeFile} from 'node:fs/promises';
+import {parts,joints,DT,RELEASE,DURATION,LIMITS,animatedPose,releaseVelocity,jump,anchorGap,lowest,norm,sub} from './ragdoll-spec-v318.mjs';
+import {PROFILES,FRICTIONS,DIRECTIONS,MOTION_LIMITS,damping,inspect,commonPass,configure} from './ragdoll-calibration-v3181.mjs';
+await R.init();
+const vec=([x,y,z])=>({x,y,z}),quat=([x,y,z,w])=>({x,y,z,w}),arr=v=>[v.x,v.y,v.z],qa=q=>[q.x,q.y,q.z,q.w];
+function run(direction,friction,profile){const world=new R.World({x:0,y:-9.81,z:0});world.timestep=DT;const bodies=new Map(),rows=[],failures=[];let release=null,hold=null,stableSteps=0,stage='animation',maxFloorDepth=0,maxJointGap=0,maxSpeed=0,maxAngular=0,contact=false,minTorso=Infinity;const first=animatedPose(0,direction);
+try{
+ const solver=configure(world,profile);
+ const worst={},counts={};let motionFailedSteps=0;
+ world.createCollider(R.ColliderDesc.cuboid(20,.1,20).setTranslation(0,-.1,0).setFriction(friction).setRestitution(0));
+ for(const [i,p] of parts.entries()){const b=world.createRigidBody(R.RigidBodyDesc.kinematicPositionBased().setTranslation(...first[i].p).setRotation(quat(first[i].q)).setCcdEnabled(true).setLinearDamping(.35).setAngularDamping(damping(p,profile)));world.createCollider(R.ColliderDesc.cuboid(...p.half).setMass(p.mass).setFriction(friction).setRestitution(0),b);bodies.set(p.id,b);}
+ for(const j of joints){const a=parts.find(p=>p.id===j.a),b=parts.find(p=>p.id===j.b),aa=vec(sub(j.anchor,a.p)),ab=vec(sub(j.anchor,b.p));const data=j.kind==='fixed'?R.JointData.fixed(aa,quat([0,0,0,1]),ab,quat([0,0,0,1])):j.kind==='hinge'?R.JointData.revolute(aa,ab,vec(j.axis)):R.JointData.spherical(aa,ab);const joint=world.createImpulseJoint(data,bodies.get(j.a),bodies.get(j.b),true);joint.setContactsEnabled(false);if(j.kind==='hinge')joint.setLimits(...j.limits);}
+ const capture=()=>parts.map(p=>{const b=bodies.get(p.id);return {id:p.id,p:arr(b.translation()),q:qa(b.rotation()),v:arr(b.linvel()),w:arr(b.angvel())};});
+ const flag=(t,reason,value,part)=>{counts[reason]=(counts[reason]||0)+1;if(failures.length<40)failures.push({t,reason,value,part});};let failedSteps=0;
+ for(let i=0;i<=Math.round(DURATION/DT);i++){
+  const t=i*DT;
+  if(i>0&&t<=RELEASE+1e-9){for(const p of animatedPose(t,direction)){const b=bodies.get(p.id);b.setNextKinematicTranslation(vec(p.p));b.setNextKinematicRotation(quat(p.q));}world.step();}
+  else if(i>0)world.step();
+  if(stage==='animation'&&t>=RELEASE-1e-9){const before=capture(),velocity=releaseVelocity(direction);for(const p of velocity){const b=bodies.get(p.id);b.setBodyType(R.RigidBodyType.Dynamic,true);b.setLinvel(vec(p.v),true);b.setAngvel(vec(p.w),true);}const after=capture();release={t,...jump(before,after),maxVelocityError:Math.max(...after.map((p,k)=>norm(sub(p.v,velocity[k].v)))),maxAngularError:Math.max(...after.map((p,k)=>norm(sub(p.w,velocity[k].w))))};stage='dynamic';}
+  let poses=capture();const diagnostics=inspect(poses);for(const [key,x] of Object.entries(diagnostics)){if(!worst[key]||x.value>worst[key].value)worst[key]={...x,t,stage};}const depth=Math.max(0,...parts.map((p,k)=>-lowest(p,poses[k]))),gap=Math.max(...joints.map(j=>anchorGap(j,poses))),speed=Math.max(...poses.map(p=>norm(p.v))),angular=Math.max(...poses.map(p=>norm(p.w)));maxFloorDepth=Math.max(maxFloorDepth,depth);maxJointGap=Math.max(maxJointGap,gap);maxSpeed=Math.max(maxSpeed,speed);maxAngular=Math.max(maxAngular,angular);
+  if(stage==='dynamic'){const torso=poses.find(p=>p.id==='torso');minTorso=Math.min(minTorso,torso.p[1]);contact ||= t>RELEASE+.25&&lowest(parts.find(p=>p.id==='torso'),torso)<.015;stableSteps=(contact&&speed<=LIMITS.settledSpeed&&angular<=LIMITS.settledAngular)?stableSteps+1:0;if(stableSteps*DT>=LIMITS.settledTime){const before=poses;for(const p of poses){const b=bodies.get(p.id);b.setBodyType(R.RigidBodyType.KinematicPositionBased,true);b.setNextKinematicTranslation(vec(p.p));b.setNextKinematicRotation(quat(p.q));}poses=capture();hold={t,...jump(before,poses),preSpeed:speed,preAngular:angular};stage='settled-hold';}}
+  let bad=false;if(!poses.every(p=>[...p.p,...p.q,...p.v,...p.w].every(Number.isFinite))){flag(t,'nonfinite transform');bad=true;}if(depth>LIMITS.floor){flag(t,'floor depth',depth,diagnostics.depth.id);bad=true;}if(gap>LIMITS.joint){flag(t,'joint anchor error',gap,diagnostics.gap.id);bad=true;}if(bad)failedSteps++;if(stage==='dynamic'&&(speed>MOTION_LIMITS.speed||angular>MOTION_LIMITS.angular)){motionFailedSteps++;if(speed>MOTION_LIMITS.speed)flag(t,'speed review',speed,diagnostics.speed.id);if(angular>MOTION_LIMITS.angular)flag(t,'angular review',angular,diagnostics.angular.id);}
+  if(i%4===0||i===Math.round(DURATION/DT))rows.push({t,stage,depth,gap,speed,angular,poses});
+ }
+ const continuity=!!release&&!!hold&&[release,hold].every(x=>x.position<=LIMITS.positionJump&&x.rotation<=LIMITS.rotationJump)&&release.maxVelocityError<=.001&&release.maxAngularError<=.001;
+ return {direction,friction,profile:profile.id,solver,worst,failureCounts:counts,motionFailedSteps,motionPass:motionFailedSteps===0,pass:failedSteps===0&&motionFailedSteps===0&&continuity&&contact&&minTorso<.65,physicsPass:failedSteps===0&&contact&&minTorso<.65,transitionPass:continuity,bodyCount:parts.length,jointCount:joints.length,mass:parts.reduce((s,p)=>s+p.mass,0),dt:DT,steps:Math.round(DURATION/DT)+1,failedSteps,maxFloorDepth,maxJointGap,maxSpeed,maxAngular,minTorso,torsoGroundContact:contact,release,hold,firstFailures:failures,frames:rows};
+}finally{world.free();}}
+const attempts=[];let chosen=null;const retained=[];
+for(const profile of PROFILES){const group=[];for(const direction of DIRECTIONS)for(const friction of FRICTIONS){try{const r=run(direction,friction,profile);group.push(r);console.log(JSON.stringify({...r,frames:undefined}));}catch(e){group.push({direction,friction,profile:profile.id,pass:false,error:String(e?.stack||e)});console.error(e);}}
+ attempts.push(...group.map(({frames,...r})=>r));if(commonPass(group)){chosen=profile.id;retained.push(...group);break;} // Retain one worst representative of each unsuccessful profile, full per-case summaries remain above.
+ const worst=group.filter(r=>r.frames).sort((a,b)=>(b.failedSteps+b.motionFailedSteps)-(a.failedSteps+a.motionFailedSteps))[0];if(worst)retained.push(worst);
+}
+const pass=chosen!==null;const report={version:'3.18.1',pass,chosen,limits:LIMITS,motionReviewLimits:MOTION_LIMITS,profiles:PROFILES,scope:'Articulated proxy only; identical 15 bodies, 14 joints, 65 kg, 240 Hz and 3 mm gates. One contact calibration must pass both directions at all 3 frictions. No native skin or get-up integration.',attempts,retained};await writeFile(new URL('./ragdoll-v3181-qa.json',import.meta.url),JSON.stringify(report,null,2));if(!pass)process.exitCode=1;

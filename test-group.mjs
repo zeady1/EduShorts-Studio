@@ -1,0 +1,7 @@
+import assert from 'node:assert/strict';
+import {DURATION,HZ,groupState,phases,interpolate,formation,advance,groupAudit} from './group-motion.mjs';
+let n=0;const check=x=>{assert.ok(x);n++;};
+for(const mode of ['turn','straight']){const p=phases(1,.6,mode);check(p.length===DURATION*HZ+1);let yaw=0;for(let i=0;i<=DURATION*HZ;i++){const st=groupState(i/HZ,mode),f=formation([2,3],st.yaw,2.1);check(st.blend>=0&&st.blend<=1&&st.run>=0&&st.run<=1);check(Math.abs(Math.hypot(f[0][0]-f[1][0],f[0][1]-f[1][1])-2.1)<1e-10);check(Math.abs((f[0][0]+f[1][0])/2-2)<1e-10);check(p[i]>=(p[i-1]??0));check(Math.abs(st.yaw-yaw)*HZ<.8);yaw=st.yaw;}
+ check(Math.abs(yaw-(mode==='turn'?Math.PI/2:0))<1e-10);check(groupState(15,mode).blend===0);check(groupState(0,mode).blend===0);}
+const prev=[{x:-.2,y:0,z:0},{x:.2,y:.1,z:0}],now=prev.map(p=>({...p,z:-.02}));let step=advance(prev,now,0,0,2,[0,.02],false,true);check(Math.abs(step.delta[1]-.02)<1e-10);check(step.residuals.every(v=>v<1e-10));step=advance(prev,now,0,.006,2,[0,.02],false,true);check(step.residuals.every(Number.isFinite));check(step.residuals.some(v=>v>0));check(advance(prev,prev,0,0,2,[0,.02],false,false).delta.every(v=>v===0));check(interpolate([[0,0],[1,2]],.5,1)[1]===1);
+const samples=['ready','walk','run','turn-90','rest'].map(tag=>({tag,failures:[],lateralGap:.2}));check(groupAudit(samples,'turn').pass);samples[2].failures.push('collision');check(!groupAudit(samples,'turn').pass);console.log(`PASS: ${n} synthetic formation, timing, steering and QA assertions`);

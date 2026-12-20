@@ -1,0 +1,11 @@
+{
+  "pass": true,
+  "checks": 8428,
+  "samples": 216,
+  "maxProjectedAnchorGapNDC": 3.87758760817159e-8,
+  "styles": [
+    "cartoon",
+    "advanced-stickman"
+  ],
+  "scope": "Projected joint anchors, finite geometry, texture coordinates and immutable native bones; not physical contacts, pixel seams, or angle coverage."
+}

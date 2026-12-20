@@ -1,0 +1,1406 @@
+{
+  "kind": "stairs",
+  "mode": "down",
+  "search": "v356-final-search",
+  "plan": {
+    "drop": 0.08,
+    "extra": 0,
+    "clearance": 0.185,
+    "side": 0.75,
+    "pitch": -0.035,
+    "rise": 0.16,
+    "tread": 0.6046267081899355,
+    "kneeSpread": 1.2,
+    "swing": 0.3,
+    "armOut": 0.42,
+    "armLift": 0.35,
+    "candidates": 48,
+    "fineChecked": 5,
+    "fineSampleRate": 60,
+    "forward": 0.16,
+    "lift": 0,
+    "audit": {
+      "pass": false,
+      "coverage": true,
+      "physical": 138,
+      "maxJointSpeed": 2.0561740037505354,
+      "maxStanceDrift": 8.311521154294722e-9,
+      "maxStanceGap": 7.25105198107201e-10,
+      "maxAnkleError": 0.000006112126271418298,
+      "maxKneeFlex": 1.9995607286575852,
+      "maxFloorDepth": 4.277445342371067e-10,
+      "maxBalanceOffset": 0.14461558746310882,
+      "maxRootCorrection": 0.1652027034038286,
+      "unreachableFrames": 0,
+      "handClearanceFrames": 0,
+      "stairHitFrames": 138,
+      "crossingFrames": 0
+    }
+  },
+  "frames": 156,
+  "failedFrames": 27,
+  "samples": [
+    {
+      "t": 0,
+      "tag": "ready",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 0.08333333333333333,
+      "tag": "ready",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 0.16666666666666666,
+      "tag": "ready",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 0.25,
+      "tag": "ready",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 0.3333333333333333,
+      "tag": "ready",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 0.4166666666666667,
+      "tag": "ready",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 0.5,
+      "tag": "ready",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 0.5833333333333334,
+      "tag": "ready",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 0.6666666666666666,
+      "tag": "ready",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 0.75,
+      "tag": "ready",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 0.8333333333333334,
+      "tag": "ready",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 0.9166666666666666,
+      "tag": "ready",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 1,
+      "tag": "down-1-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 1.0833333333333333,
+      "tag": "down-1-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 1.1666666666666667,
+      "tag": "down-1-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 1.25,
+      "tag": "down-1-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 1.3333333333333333,
+      "tag": "down-1-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 1.4166666666666667,
+      "tag": "down-1-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 1.5,
+      "tag": "down-1-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 1.5833333333333333,
+      "tag": "down-1-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 1.6666666666666667,
+      "tag": "down-1-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 1.75,
+      "tag": "down-1-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 1.8333333333333333,
+      "tag": "down-1-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 1.9166666666666667,
+      "tag": "down-1-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 2,
+      "tag": "down-1-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 2.0833333333333335,
+      "tag": "down-1-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 2.1666666666666665,
+      "tag": "down-1-lead",
+      "failures": [
+        "stair intersection step-0"
+      ],
+      "floorDepth": 0,
+      "hits": [
+        "step-0"
+      ],
+      "rootCorrection": 0.02636525709230364
+    },
+    {
+      "t": 2.25,
+      "tag": "down-1-lead",
+      "failures": [
+        "stair intersection step-0"
+      ],
+      "floorDepth": 0,
+      "hits": [
+        "step-0"
+      ],
+      "rootCorrection": 0.11324190535025813
+    },
+    {
+      "t": 2.3333333333333335,
+      "tag": "down-1-lead",
+      "failures": [
+        "excessive pelvis reach correction",
+        "stair intersection step-0"
+      ],
+      "floorDepth": 0,
+      "hits": [
+        "step-0"
+      ],
+      "rootCorrection": 0.16462665674668564
+    },
+    {
+      "t": 2.4166666666666665,
+      "tag": "down-1-lead",
+      "failures": [
+        "excessive pelvis reach correction",
+        "stair intersection step-0"
+      ],
+      "floorDepth": 0,
+      "hits": [
+        "step-0"
+      ],
+      "rootCorrection": 0.13773353373064134
+    },
+    {
+      "t": 2.5,
+      "tag": "down-1-lead",
+      "failures": [
+        "stair intersection step-0"
+      ],
+      "floorDepth": 0,
+      "hits": [
+        "step-0"
+      ],
+      "rootCorrection": 0.08366689745236411
+    },
+    {
+      "t": 2.5833333333333335,
+      "tag": "down-1-lead",
+      "failures": [
+        "stair intersection step-0"
+      ],
+      "floorDepth": 0,
+      "hits": [
+        "step-0"
+      ],
+      "rootCorrection": 0.032401100724591125
+    },
+    {
+      "t": 2.6666666666666665,
+      "tag": "down-1-lead",
+      "failures": [
+        "stair intersection step-0"
+      ],
+      "floorDepth": 0,
+      "hits": [
+        "step-0"
+      ],
+      "rootCorrection": 0
+    },
+    {
+      "t": 2.75,
+      "tag": "down-1-follow",
+      "failures": [
+        "stair intersection step-0"
+      ],
+      "floorDepth": 0,
+      "hits": [
+        "step-0"
+      ],
+      "rootCorrection": 0
+    },
+    {
+      "t": 2.8333333333333335,
+      "tag": "down-1-follow",
+      "failures": [
+        "stair intersection step-0"
+      ],
+      "floorDepth": 0,
+      "hits": [
+        "step-0"
+      ],
+      "rootCorrection": 0
+    },
+    {
+      "t": 2.9166666666666665,
+      "tag": "down-1-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 3,
+      "tag": "down-1-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0.012800436379618474
+    },
+    {
+      "t": 3.0833333333333335,
+      "tag": "down-1-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0.01814378060145383
+    },
+    {
+      "t": 3.1666666666666665,
+      "tag": "down-1-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0.014449598910514116
+    },
+    {
+      "t": 3.25,
+      "tag": "down-1-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0.010067142835547105
+    },
+    {
+      "t": 3.3333333333333335,
+      "tag": "down-1-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0.005044106953833283
+    },
+    {
+      "t": 3.4166666666666665,
+      "tag": "down-1-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 3.5,
+      "tag": "down-1-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 3.5833333333333335,
+      "tag": "down-1-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 3.6666666666666665,
+      "tag": "down-1-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 3.75,
+      "tag": "down-1-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 3.8333333333333335,
+      "tag": "down-1-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 3.9166666666666665,
+      "tag": "down-1-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 4,
+      "tag": "down-1-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 4.083333333333333,
+      "tag": "down-1-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 4.166666666666667,
+      "tag": "down-1-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 4.25,
+      "tag": "down-1-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 4.333333333333333,
+      "tag": "down-1-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 4.416666666666667,
+      "tag": "down-1-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 4.5,
+      "tag": "down-2-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 4.583333333333333,
+      "tag": "down-2-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 4.666666666666667,
+      "tag": "down-2-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 4.75,
+      "tag": "down-2-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 4.833333333333333,
+      "tag": "down-2-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 4.916666666666667,
+      "tag": "down-2-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 5,
+      "tag": "down-2-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 5.083333333333333,
+      "tag": "down-2-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 5.166666666666667,
+      "tag": "down-2-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 5.25,
+      "tag": "down-2-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 5.333333333333333,
+      "tag": "down-2-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 5.416666666666667,
+      "tag": "down-2-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 5.5,
+      "tag": "down-2-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 5.583333333333333,
+      "tag": "down-2-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 5.666666666666667,
+      "tag": "down-2-lead",
+      "failures": [
+        "stair intersection step-1"
+      ],
+      "floorDepth": 0,
+      "hits": [
+        "step-1"
+      ],
+      "rootCorrection": 0.026365257092304084
+    },
+    {
+      "t": 5.75,
+      "tag": "down-2-lead",
+      "failures": [
+        "stair intersection step-1"
+      ],
+      "floorDepth": 0,
+      "hits": [
+        "step-1"
+      ],
+      "rootCorrection": 0.11324190535025813
+    },
+    {
+      "t": 5.833333333333333,
+      "tag": "down-2-lead",
+      "failures": [
+        "excessive pelvis reach correction",
+        "stair intersection step-1"
+      ],
+      "floorDepth": 0,
+      "hits": [
+        "step-1"
+      ],
+      "rootCorrection": 0.16462665674668542
+    },
+    {
+      "t": 5.916666666666667,
+      "tag": "down-2-lead",
+      "failures": [
+        "excessive pelvis reach correction",
+        "stair intersection step-1"
+      ],
+      "floorDepth": 0,
+      "hits": [
+        "step-1"
+      ],
+      "rootCorrection": 0.137733533730641
+    },
+    {
+      "t": 6,
+      "tag": "down-2-lead",
+      "failures": [
+        "stair intersection step-1"
+      ],
+      "floorDepth": 0,
+      "hits": [
+        "step-1"
+      ],
+      "rootCorrection": 0.083666897452364
+    },
+    {
+      "t": 6.083333333333333,
+      "tag": "down-2-lead",
+      "failures": [
+        "stair intersection step-1"
+      ],
+      "floorDepth": 0,
+      "hits": [
+        "step-1"
+      ],
+      "rootCorrection": 0.03240110072459135
+    },
+    {
+      "t": 6.166666666666667,
+      "tag": "down-2-lead",
+      "failures": [
+        "stair intersection step-1"
+      ],
+      "floorDepth": 0,
+      "hits": [
+        "step-1"
+      ],
+      "rootCorrection": 0
+    },
+    {
+      "t": 6.25,
+      "tag": "down-2-follow",
+      "failures": [
+        "stair intersection step-1"
+      ],
+      "floorDepth": 0,
+      "hits": [
+        "step-1"
+      ],
+      "rootCorrection": 0
+    },
+    {
+      "t": 6.333333333333333,
+      "tag": "down-2-follow",
+      "failures": [
+        "stair intersection step-1"
+      ],
+      "floorDepth": 0,
+      "hits": [
+        "step-1"
+      ],
+      "rootCorrection": 0
+    },
+    {
+      "t": 6.416666666666667,
+      "tag": "down-2-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 6.5,
+      "tag": "down-2-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0.012800436379618585
+    },
+    {
+      "t": 6.583333333333333,
+      "tag": "down-2-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0.01814378060145394
+    },
+    {
+      "t": 6.666666666666667,
+      "tag": "down-2-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0.014449598910514116
+    },
+    {
+      "t": 6.75,
+      "tag": "down-2-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0.010067142835547105
+    },
+    {
+      "t": 6.833333333333333,
+      "tag": "down-2-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0.005044106953833394
+    },
+    {
+      "t": 6.916666666666667,
+      "tag": "down-2-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 7,
+      "tag": "down-2-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 7.083333333333333,
+      "tag": "down-2-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 7.166666666666667,
+      "tag": "down-2-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 7.25,
+      "tag": "down-2-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 7.333333333333333,
+      "tag": "down-2-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 7.416666666666667,
+      "tag": "down-2-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 7.5,
+      "tag": "down-2-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 7.583333333333333,
+      "tag": "down-2-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 7.666666666666667,
+      "tag": "down-2-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 7.75,
+      "tag": "down-2-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 7.833333333333333,
+      "tag": "down-2-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 7.916666666666667,
+      "tag": "down-2-follow",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 8,
+      "tag": "down-3-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 8.083333333333334,
+      "tag": "down-3-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 8.166666666666666,
+      "tag": "down-3-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 8.25,
+      "tag": "down-3-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 8.333333333333334,
+      "tag": "down-3-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 8.416666666666666,
+      "tag": "down-3-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 8.5,
+      "tag": "down-3-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 8.583333333333334,
+      "tag": "down-3-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 8.666666666666666,
+      "tag": "down-3-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 8.75,
+      "tag": "down-3-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 8.833333333333334,
+      "tag": "down-3-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 8.916666666666666,
+      "tag": "down-3-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 9,
+      "tag": "down-3-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 9.083333333333334,
+      "tag": "down-3-lead",
+      "failures": [],
+      "floorDepth": 0,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 9.166666666666666,
+      "tag": "down-3-lead",
+      "failures": [
+        "stair intersection step-2"
+      ],
+      "floorDepth": 0,
+      "hits": [
+        "step-2"
+      ],
+      "rootCorrection": 0.02636525709230264
+    },
+    {
+      "t": 9.25,
+      "tag": "down-3-lead",
+      "failures": [
+        "stair intersection step-2"
+      ],
+      "floorDepth": 0,
+      "hits": [
+        "step-2"
+      ],
+      "rootCorrection": 0.11324190535025835
+    },
+    {
+      "t": 9.333333333333334,
+      "tag": "down-3-lead",
+      "failures": [
+        "excessive pelvis reach correction",
+        "stair intersection step-2"
+      ],
+      "floorDepth": 0,
+      "hits": [
+        "step-2"
+      ],
+      "rootCorrection": 0.16462665674668564
+    },
+    {
+      "t": 9.416666666666666,
+      "tag": "down-3-lead",
+      "failures": [
+        "excessive pelvis reach correction",
+        "stair intersection step-2"
+      ],
+      "floorDepth": 4.2774447872595545e-10,
+      "hits": [
+        "step-2"
+      ],
+      "rootCorrection": 0.13773353373064146
+    },
+    {
+      "t": 9.5,
+      "tag": "down-3-lead",
+      "failures": [
+        "stair intersection step-2"
+      ],
+      "floorDepth": 4.2774447872595545e-10,
+      "hits": [
+        "step-2"
+      ],
+      "rootCorrection": 0.08366689745236477
+    },
+    {
+      "t": 9.583333333333334,
+      "tag": "down-3-lead",
+      "failures": [
+        "stair intersection step-2"
+      ],
+      "floorDepth": 4.2774447872595545e-10,
+      "hits": [
+        "step-2"
+      ],
+      "rootCorrection": 0.032401100724591125
+    },
+    {
+      "t": 9.666666666666666,
+      "tag": "down-3-lead",
+      "failures": [
+        "stair intersection step-2"
+      ],
+      "floorDepth": 4.2774450648153106e-10,
+      "hits": [
+        "step-2"
+      ],
+      "rootCorrection": 0
+    },
+    {
+      "t": 9.75,
+      "tag": "down-3-follow",
+      "failures": [
+        "stair intersection step-2"
+      ],
+      "floorDepth": 4.2774447872595545e-10,
+      "hits": [
+        "step-2"
+      ],
+      "rootCorrection": 0
+    },
+    {
+      "t": 9.833333333333334,
+      "tag": "down-3-follow",
+      "failures": [
+        "stair intersection step-2"
+      ],
+      "floorDepth": 4.2774450648153106e-10,
+      "hits": [
+        "step-2"
+      ],
+      "rootCorrection": 0
+    },
+    {
+      "t": 9.916666666666666,
+      "tag": "down-3-follow",
+      "failures": [],
+      "floorDepth": 4.2774447872595545e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 10,
+      "tag": "down-3-follow",
+      "failures": [],
+      "floorDepth": 4.2774450648153106e-10,
+      "hits": [],
+      "rootCorrection": 0.012800436379618807
+    },
+    {
+      "t": 10.083333333333334,
+      "tag": "down-3-follow",
+      "failures": [],
+      "floorDepth": 4.2774447872595545e-10,
+      "hits": [],
+      "rootCorrection": 0.01814378060145405
+    },
+    {
+      "t": 10.166666666666666,
+      "tag": "down-3-follow",
+      "failures": [],
+      "floorDepth": 4.2774447872595545e-10,
+      "hits": [],
+      "rootCorrection": 0.014449598910514116
+    },
+    {
+      "t": 10.25,
+      "tag": "down-3-follow",
+      "failures": [],
+      "floorDepth": 4.2774447872595545e-10,
+      "hits": [],
+      "rootCorrection": 0.010067142835547105
+    },
+    {
+      "t": 10.333333333333334,
+      "tag": "down-3-follow",
+      "failures": [],
+      "floorDepth": 4.2774447872595545e-10,
+      "hits": [],
+      "rootCorrection": 0.005044106953833394
+    },
+    {
+      "t": 10.416666666666666,
+      "tag": "down-3-follow",
+      "failures": [],
+      "floorDepth": 4.2774450648153106e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 10.5,
+      "tag": "down-3-follow",
+      "failures": [],
+      "floorDepth": 4.2774447872595545e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 10.583333333333334,
+      "tag": "down-3-follow",
+      "failures": [],
+      "floorDepth": 4.2774447872595545e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 10.666666666666666,
+      "tag": "down-3-follow",
+      "failures": [],
+      "floorDepth": 4.2774450648153106e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 10.75,
+      "tag": "down-3-follow",
+      "failures": [],
+      "floorDepth": 4.2774447872595545e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 10.833333333333334,
+      "tag": "down-3-follow",
+      "failures": [],
+      "floorDepth": 4.2774450648153106e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 10.916666666666666,
+      "tag": "down-3-follow",
+      "failures": [],
+      "floorDepth": 4.2774447872595545e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 11,
+      "tag": "down-3-follow",
+      "failures": [],
+      "floorDepth": 4.2774450648153106e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 11.083333333333334,
+      "tag": "down-3-follow",
+      "failures": [],
+      "floorDepth": 4.2774450648153106e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 11.166666666666666,
+      "tag": "down-3-follow",
+      "failures": [],
+      "floorDepth": 4.277445342371067e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 11.25,
+      "tag": "down-3-follow",
+      "failures": [],
+      "floorDepth": 4.2774450648153106e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 11.333333333333334,
+      "tag": "down-3-follow",
+      "failures": [],
+      "floorDepth": 4.2774447872595545e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 11.416666666666666,
+      "tag": "down-3-follow",
+      "failures": [],
+      "floorDepth": 4.2774450648153106e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 11.5,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 4.2774450648153106e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 11.583333333333334,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 4.2774450648153106e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 11.666666666666666,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 4.2774450648153106e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 11.75,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 4.2774450648153106e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 11.833333333333334,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 4.2774450648153106e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 11.916666666666666,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 4.2774450648153106e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 12,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 4.2774450648153106e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 12.083333333333334,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 4.2774450648153106e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 12.166666666666666,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 4.2774450648153106e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 12.25,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 4.2774450648153106e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 12.333333333333334,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 4.2774450648153106e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 12.416666666666666,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 4.2774450648153106e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 12.5,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 4.2774450648153106e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 12.583333333333334,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 4.2774450648153106e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 12.666666666666666,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 4.2774450648153106e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 12.75,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 4.2774450648153106e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 12.833333333333334,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 4.2774450648153106e-10,
+      "hits": [],
+      "rootCorrection": 0
+    },
+    {
+      "t": 12.916666666666666,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 4.2774450648153106e-10,
+      "hits": [],
+      "rootCorrection": 0
+    }
+  ]
+}

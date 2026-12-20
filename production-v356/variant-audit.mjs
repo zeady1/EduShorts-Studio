@@ -1,0 +1,4 @@
+import {loadNative} from './variant-bridge.mjs';import fs from 'node:fs';
+const [kind,mode,out]=process.argv.slice(2);if(process.env.EDU_SEARCH!=='full')throw Error('Set EDU_SEARCH=full (selects unmodified native auditing before targeted source transformations)');
+const n=await loadNative(kind,mode),samples=[];for(let f=0;f<Math.ceil(n.duration*12);f++){const s=n.at(f/12).sample;samples.push({t:f/12,tag:s.tag,failures:s.failures,...(kind==='sit'?{floorDepth:s.floorDepth,seatGap:s.seatGap,chairHits:s.chairHits,pairs:s.pairs}:{floorDepth:s.floorDepth,hits:s.hits,rootCorrection:s.rootCorrection})});}
+const r={kind,mode,search:n.metadata.search,plan:n.metadata.plan,frames:samples.length,failedFrames:samples.filter(s=>s.failures.length).length,samples};fs.writeFileSync(out,JSON.stringify(r,null,2));console.log(JSON.stringify({kind,mode,plan:r.plan.audit,failedFrames:r.failedFrames}));

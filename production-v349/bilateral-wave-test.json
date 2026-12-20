@@ -1,0 +1,33 @@
+{
+  "title": "ماذا يحدث لجسمك عندما لا تنام لمدة 24 ساعة؟",
+  "fps": 24,
+  "duration": 8,
+  "style": "cartoon",
+  "timingStatus": "draft-not-speech-aligned",
+  "shots": [
+    {
+      "id": "right",
+      "heading": "24 ساعة بلا نوم",
+      "say": "وش يصير لجسمك إذا جلست 24 ساعة بدون نوم؟",
+      "preset": "bedroom",
+      "clip": "Wave",
+      "icon": "clock",
+      "waveSide": "R"
+    },
+    {
+      "id": "left",
+      "heading": "24 ساعة بلا نوم",
+      "say": "وش يصير لجسمك إذا جلست 24 ساعة بدون نوم؟",
+      "preset": "bedroom",
+      "clip": "Wave",
+      "icon": "clock",
+      "waveSide": "L"
+    }
+  ],
+  "sources": [
+    "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
+    "https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod3/03.html",
+    "https://pubmed.ncbi.nlm.nih.gov/22044791/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204879/"
+  ]
+}

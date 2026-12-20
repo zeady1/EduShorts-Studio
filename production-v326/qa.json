@@ -1,0 +1,3971 @@
+{
+  "version": "3.26-two-actor-candidate",
+  "approved": false,
+  "base": "3.24",
+  "scope": "Reduced contact world + hybrid fall/recovery/walk; two native model scene candidate. Not a shared full-body physical solver.",
+  "baseFiles": 549,
+  "preservedFiles": 549,
+  "contactTests": {
+    "cases": [
+      {
+        "dir": "left",
+        "mode": "light",
+        "miss": false,
+        "contactTime": 0.7833333333333333,
+        "contactSteps": 1,
+        "impulse": 1.6363636255264282,
+        "momentum": 1.636363685131073,
+        "error": 5.960464477539063e-08,
+        "maxDepth": 0,
+        "trigger": false,
+        "pass": true
+      },
+      {
+        "dir": "left",
+        "mode": "light",
+        "miss": true,
+        "contactTime": null,
+        "contactSteps": 0,
+        "impulse": 0,
+        "momentum": 0,
+        "error": 0,
+        "maxDepth": 0,
+        "trigger": false,
+        "pass": true
+      },
+      {
+        "dir": "left",
+        "mode": "medium",
+        "miss": false,
+        "contactTime": 0.325,
+        "contactSteps": 2,
+        "impulse": 3.9272731421862517,
+        "momentum": 3.927273005247116,
+        "error": 1.3693913558654458e-07,
+        "maxDepth": 0,
+        "trigger": false,
+        "pass": true
+      },
+      {
+        "dir": "left",
+        "mode": "medium",
+        "miss": true,
+        "contactTime": null,
+        "contactSteps": 0,
+        "impulse": 0,
+        "momentum": 0,
+        "error": 0,
+        "maxDepth": 0,
+        "trigger": false,
+        "pass": true
+      },
+      {
+        "dir": "left",
+        "mode": "strong",
+        "miss": false,
+        "contactTime": 0.16666666666666666,
+        "contactSteps": 2,
+        "impulse": 7.854545902401753,
+        "momentum": 7.854546010494232,
+        "error": 1.0809247896759189e-07,
+        "maxDepth": 0,
+        "trigger": true,
+        "pass": true
+      },
+      {
+        "dir": "left",
+        "mode": "strong",
+        "miss": true,
+        "contactTime": null,
+        "contactSteps": 0,
+        "impulse": 0,
+        "momentum": 0,
+        "error": 0,
+        "maxDepth": 0,
+        "trigger": false,
+        "pass": true
+      },
+      {
+        "dir": "right",
+        "mode": "light",
+        "miss": false,
+        "contactTime": 0.7833333333333333,
+        "contactSteps": 1,
+        "impulse": 1.6363636255264282,
+        "momentum": 1.636363685131073,
+        "error": 5.960464477539063e-08,
+        "maxDepth": 0,
+        "trigger": false,
+        "pass": true
+      },
+      {
+        "dir": "right",
+        "mode": "light",
+        "miss": true,
+        "contactTime": null,
+        "contactSteps": 0,
+        "impulse": 0,
+        "momentum": 0,
+        "error": 0,
+        "maxDepth": 0,
+        "trigger": false,
+        "pass": true
+      },
+      {
+        "dir": "right",
+        "mode": "medium",
+        "miss": false,
+        "contactTime": 0.325,
+        "contactSteps": 2,
+        "impulse": 3.9272731421862517,
+        "momentum": 3.927273005247116,
+        "error": 1.3693913558654458e-07,
+        "maxDepth": 0,
+        "trigger": false,
+        "pass": true
+      },
+      {
+        "dir": "right",
+        "mode": "medium",
+        "miss": true,
+        "contactTime": null,
+        "contactSteps": 0,
+        "impulse": 0,
+        "momentum": 0,
+        "error": 0,
+        "maxDepth": 0,
+        "trigger": false,
+        "pass": true
+      },
+      {
+        "dir": "right",
+        "mode": "strong",
+        "miss": false,
+        "contactTime": 0.16666666666666666,
+        "contactSteps": 2,
+        "impulse": 7.854545902401753,
+        "momentum": 7.854546010494232,
+        "error": 1.0809247896759189e-07,
+        "maxDepth": 0,
+        "trigger": true,
+        "pass": true
+      },
+      {
+        "dir": "right",
+        "mode": "strong",
+        "miss": true,
+        "contactTime": null,
+        "contactSteps": 0,
+        "impulse": 0,
+        "momentum": 0,
+        "error": 0,
+        "maxDepth": 0,
+        "trigger": false,
+        "pass": true
+      }
+    ],
+    "pass": true
+  },
+  "noFallGateTests": {
+    "cases": [
+      {
+        "dir": "left",
+        "mode": "light",
+        "miss": false,
+        "source": "no-fall",
+        "pass": true
+      },
+      {
+        "dir": "left",
+        "mode": "light",
+        "miss": true,
+        "source": "no-fall",
+        "pass": true
+      },
+      {
+        "dir": "left",
+        "mode": "medium",
+        "miss": false,
+        "source": "no-fall",
+        "pass": true
+      },
+      {
+        "dir": "left",
+        "mode": "medium",
+        "miss": true,
+        "source": "no-fall",
+        "pass": true
+      },
+      {
+        "dir": "left",
+        "mode": "strong",
+        "miss": true,
+        "source": "no-fall",
+        "pass": true
+      },
+      {
+        "dir": "right",
+        "mode": "light",
+        "miss": false,
+        "source": "no-fall",
+        "pass": true
+      },
+      {
+        "dir": "right",
+        "mode": "light",
+        "miss": true,
+        "source": "no-fall",
+        "pass": true
+      },
+      {
+        "dir": "right",
+        "mode": "medium",
+        "miss": false,
+        "source": "no-fall",
+        "pass": true
+      },
+      {
+        "dir": "right",
+        "mode": "medium",
+        "miss": true,
+        "source": "no-fall",
+        "pass": true
+      },
+      {
+        "dir": "right",
+        "mode": "strong",
+        "miss": true,
+        "source": "no-fall",
+        "pass": true
+      }
+    ],
+    "pass": true
+  },
+  "receiverCases": [
+    {
+      "id": "left0.6",
+      "mode": "fresh",
+      "source": "contact-triggered-calibrated-fall",
+      "rejected": {
+        "reason": "No compatible reference",
+        "fit": 0.08404648865376527,
+        "nearest": "left0.8",
+        "geometryPass": true,
+        "transitionPass": true,
+        "motionPass": true
+      },
+      "physicsPass": true,
+      "geometryPass": true,
+      "impactImpulse": 7.854545902401753,
+      "energyGain": 0,
+      "physicsSteps": 15361,
+      "exactHandoff": true,
+      "clip": "left0.6",
+      "frames": 720,
+      "walkSlip": 1.635552524840484e-05,
+      "walkIntersections": 0,
+      "transitionJump": 0.00030975845657188635,
+      "walkSpeed": 3.6760527827475062,
+      "walkSpeedFrame": {
+        "i": 532,
+        "part": 13,
+        "gait": {
+          "blend": 0.8278410065157752,
+          "phase": 0.371,
+          "displacement": 0.27074618108105153,
+          "travel": [
+            -0.007752641141385214,
+            0.2706351623963642
+          ],
+          "supportWeights": [
+            1,
+            0
+          ],
+          "rootResidual": 0
+        }
+      },
+      "walkAngular": 4.999833369317055,
+      "handMin": 0.10242552534982874,
+      "walkWorst": {
+        "i": 539,
+        "support": {
+          "footL": {
+            "contacts": 15,
+            "continuingContacts": 15,
+            "slip": 1.635552524840484e-05,
+            "clearance": 0
+          },
+          "footR": {
+            "contacts": 0,
+            "continuingContacts": 0,
+            "slip": 0,
+            "clearance": 0.03957625065290299
+          },
+          "handR": {
+            "contacts": 0,
+            "continuingContacts": 0,
+            "slip": 0,
+            "clearance": 0.42408272378434453
+          },
+          "handL": {
+            "contacts": 0,
+            "continuingContacts": 0,
+            "slip": 0,
+            "clearance": 0.5284386388730442
+          }
+        }
+      },
+      "walkDistance": 1.5855804476215254,
+      "travel": [
+        -0.004952524199678399,
+        1.5855727130547272
+      ],
+      "depth": 5.777292422237679e-09,
+      "gap": 5.978733960281817e-16,
+      "extent": 0.8042080731515001,
+      "slip": 0.0009100877682205638,
+      "intersections": 0,
+      "recoveryIntersections": 0,
+      "pairs": {},
+      "v": 3.6760527827475062,
+      "w": 4.999833369317055,
+      "accel": 154.01482712272013,
+      "stance": 7.360484634855169e-05,
+      "maxDiff": 0,
+      "maxRotationDiff": 0,
+      "gates": {
+        "handsClear": true,
+        "walkDistance": true,
+        "transition": true,
+        "floor": true,
+        "joint": true,
+        "framing": true,
+        "slip": true,
+        "surface": true,
+        "speed": true,
+        "angular": true,
+        "stance": true
+      },
+      "pass": true,
+      "scope": "CPU GLB native vertex audit, contact-triggered fall (measured impulse or explicitly labeled calibrated fallback) + recovery then native Walking at 60 Hz; no second full mesh in this audit; camera follows walking. Adjacent groups excluded; no exhaustive containment or inter-frame tests; no rendered visual."
+    },
+    {
+      "id": "left0.8",
+      "mode": "fresh",
+      "physicsPass": true,
+      "geometryPass": true,
+      "impactImpulse": 7.854545902401753,
+      "energyGain": 0.012521289663093738,
+      "physicsSteps": 15361,
+      "exactHandoff": true,
+      "clip": "left0.8",
+      "frames": 720,
+      "walkSlip": 6.095091367176068e-05,
+      "walkIntersections": 0,
+      "transitionJump": 0.0003101246390263693,
+      "walkSpeed": 3.681467436100459,
+      "walkSpeedFrame": {
+        "i": 532,
+        "part": 13,
+        "gait": {
+          "blend": 0.8278410065157752,
+          "phase": 0.371,
+          "displacement": 0.269243193627332,
+          "travel": [
+            -0.01026668704489149,
+            0.26904737956681024
+          ],
+          "supportWeights": [
+            1,
+            0
+          ],
+          "rootResidual": 0
+        }
+      },
+      "walkAngular": 5.000514701320865,
+      "handMin": 0.10249940187642004,
+      "walkWorst": {
+        "i": 675,
+        "support": {
+          "footL": {
+            "contacts": 24,
+            "continuingContacts": 24,
+            "slip": 6.095091367176068e-05,
+            "clearance": 0
+          },
+          "footR": {
+            "contacts": 0,
+            "continuingContacts": 0,
+            "slip": 0,
+            "clearance": 0.0376476042770201
+          },
+          "handR": {
+            "contacts": 0,
+            "continuingContacts": 0,
+            "slip": 0,
+            "clearance": 0.32750435233725583
+          },
+          "handL": {
+            "contacts": 0,
+            "continuingContacts": 0,
+            "slip": 0,
+            "clearance": 0.39554746301071797
+          }
+        }
+      },
+      "walkDistance": 1.5819502702838792,
+      "travel": [
+        -0.005391209590762003,
+        1.5819410837671506
+      ],
+      "depth": 5.856451990027267e-09,
+      "gap": 7.108895957933346e-16,
+      "extent": 0.8064728927431543,
+      "slip": 0.0008283948749975554,
+      "intersections": 0,
+      "recoveryIntersections": 0,
+      "pairs": {},
+      "v": 3.681467436100459,
+      "w": 5.000514701320865,
+      "accel": 154.38726720355274,
+      "stance": 0.00017078702689571346,
+      "maxDiff": 0,
+      "maxRotationDiff": 0,
+      "gates": {
+        "handsClear": true,
+        "walkDistance": true,
+        "transition": true,
+        "floor": true,
+        "joint": true,
+        "framing": true,
+        "slip": true,
+        "surface": true,
+        "speed": true,
+        "angular": true,
+        "stance": true
+      },
+      "pass": true,
+      "scope": "CPU GLB native vertex audit, measured proxy contact impulse at animated release, fresh Rapier fall + recovery then native Walking at 60 Hz; no second full mesh in this audit; camera follows walking. Adjacent groups excluded; no exhaustive containment or inter-frame tests; no rendered visual.",
+      "source": "measured-proxy-impact"
+    },
+    {
+      "id": "left1.05",
+      "mode": "fresh",
+      "physicsPass": true,
+      "geometryPass": true,
+      "impactImpulse": 7.854545902401753,
+      "energyGain": 0.012521289663093738,
+      "physicsSteps": 15361,
+      "exactHandoff": true,
+      "clip": "left1.05",
+      "frames": 720,
+      "walkSlip": 4.5841899341783496e-05,
+      "walkIntersections": 0,
+      "transitionJump": 0.00031646351310479754,
+      "walkSpeed": 3.679840460736696,
+      "walkSpeedFrame": {
+        "i": 532,
+        "part": 13,
+        "gait": {
+          "blend": 0.8278410065157752,
+          "phase": 0.371,
+          "displacement": 0.26965069649906653,
+          "travel": [
+            -0.009729749950139255,
+            0.269475101054512
+          ],
+          "supportWeights": [
+            1,
+            0
+          ],
+          "rootResidual": 0
+        }
+      },
+      "walkAngular": 5.000322392587342,
+      "handMin": 0.1023937532288075,
+      "walkWorst": {
+        "i": 675,
+        "support": {
+          "footL": {
+            "contacts": 24,
+            "continuingContacts": 24,
+            "slip": 4.5841899341783496e-05,
+            "clearance": 0
+          },
+          "footR": {
+            "contacts": 0,
+            "continuingContacts": 0,
+            "slip": 0,
+            "clearance": 0.03766647005683041
+          },
+          "handR": {
+            "contacts": 0,
+            "continuingContacts": 0,
+            "slip": 0,
+            "clearance": 0.32771983821333206
+          },
+          "handL": {
+            "contacts": 0,
+            "continuingContacts": 0,
+            "slip": 0,
+            "clearance": 0.39550826238064796
+          }
+        }
+      },
+      "walkDistance": 1.5830174202648106,
+      "travel": [
+        -0.005687138757635657,
+        1.5830072044417887
+      ],
+      "depth": 5.8887021925357885e-09,
+      "gap": 5.688200336284365e-16,
+      "extent": 0.8084638428448752,
+      "slip": 0.0014054747422527429,
+      "intersections": 0,
+      "recoveryIntersections": 0,
+      "pairs": {},
+      "v": 3.679840460736696,
+      "w": 5.000322392587342,
+      "accel": 154.27826275250237,
+      "stance": 0.00013673642346609394,
+      "maxDiff": 0,
+      "maxRotationDiff": 0,
+      "gates": {
+        "handsClear": true,
+        "walkDistance": true,
+        "transition": true,
+        "floor": true,
+        "joint": true,
+        "framing": true,
+        "slip": true,
+        "surface": true,
+        "speed": true,
+        "angular": true,
+        "stance": true
+      },
+      "pass": true,
+      "scope": "CPU GLB native vertex audit, measured proxy contact impulse at animated release, fresh Rapier fall + recovery then native Walking at 60 Hz; no second full mesh in this audit; camera follows walking. Adjacent groups excluded; no exhaustive containment or inter-frame tests; no rendered visual.",
+      "source": "measured-proxy-impact"
+    },
+    {
+      "id": "right0.6",
+      "mode": "fresh",
+      "source": "contact-triggered-calibrated-fall",
+      "rejected": {
+        "reason": "Impact failed geometry/motion/settling gates",
+        "fit": null,
+        "nearest": null,
+        "geometryPass": true,
+        "transitionPass": true,
+        "motionPass": false
+      },
+      "physicsPass": true,
+      "geometryPass": true,
+      "impactImpulse": 7.854545902401753,
+      "energyGain": 0,
+      "physicsSteps": 15361,
+      "exactHandoff": true,
+      "clip": "right0.6",
+      "frames": 720,
+      "walkSlip": 1.6050945452763494e-05,
+      "walkIntersections": 0,
+      "transitionJump": 0.00033964421352744426,
+      "walkSpeed": 3.67490843104208,
+      "walkSpeedFrame": {
+        "i": 532,
+        "part": 13,
+        "gait": {
+          "blend": 0.8278410065157752,
+          "phase": 0.371,
+          "displacement": 0.27101024050811,
+          "travel": [
+            -0.0068314218687545065,
+            0.27092412615991723
+          ],
+          "supportWeights": [
+            1,
+            0
+          ],
+          "rootResidual": 0
+        }
+      },
+      "walkAngular": 4.998925454058725,
+      "handMin": 0.11368305534715217,
+      "walkWorst": {
+        "i": 539,
+        "support": {
+          "footL": {
+            "contacts": 15,
+            "continuingContacts": 15,
+            "slip": 1.6050945452763494e-05,
+            "clearance": 0
+          },
+          "footR": {
+            "contacts": 0,
+            "continuingContacts": 0,
+            "slip": 0,
+            "clearance": 0.039591399920047954
+          },
+          "handR": {
+            "contacts": 0,
+            "continuingContacts": 0,
+            "slip": 0,
+            "clearance": 0.39258899036102424
+          },
+          "handL": {
+            "contacts": 0,
+            "continuingContacts": 0,
+            "slip": 0,
+            "clearance": 0.5713105748373916
+          }
+        }
+      },
+      "walkDistance": 1.5862879314024427,
+      "travel": [
+        -0.004864588906843357,
+        1.58628047239062
+      ],
+      "depth": 4.3884549327799505e-09,
+      "gap": 7.108895957933346e-16,
+      "extent": 0.8139689187785222,
+      "slip": 0.0008685401582930248,
+      "intersections": 0,
+      "recoveryIntersections": 0,
+      "pairs": {},
+      "v": 3.67490843104208,
+      "w": 4.998925454058725,
+      "accel": 153.96328426184297,
+      "stance": 7.447281815020634e-05,
+      "maxDiff": 0,
+      "maxRotationDiff": 0,
+      "gates": {
+        "handsClear": true,
+        "walkDistance": true,
+        "transition": true,
+        "floor": true,
+        "joint": true,
+        "framing": true,
+        "slip": true,
+        "surface": true,
+        "speed": true,
+        "angular": true,
+        "stance": true
+      },
+      "pass": true,
+      "scope": "CPU GLB native vertex audit, contact-triggered fall (measured impulse or explicitly labeled calibrated fallback) + recovery then native Walking at 60 Hz; no second full mesh in this audit; camera follows walking. Adjacent groups excluded; no exhaustive containment or inter-frame tests; no rendered visual."
+    },
+    {
+      "id": "right0.8",
+      "mode": "fresh",
+      "physicsPass": true,
+      "geometryPass": true,
+      "impactImpulse": 7.854545902401753,
+      "energyGain": 0.012521289663093738,
+      "physicsSteps": 15361,
+      "exactHandoff": true,
+      "clip": "right0.8",
+      "frames": 720,
+      "walkSlip": 3.2853342266840275e-05,
+      "walkIntersections": 0,
+      "transitionJump": 0.00033836924586875394,
+      "walkSpeed": 3.6730410345123885,
+      "walkSpeedFrame": {
+        "i": 532,
+        "part": 13,
+        "gait": {
+          "blend": 0.8278410065157752,
+          "phase": 0.371,
+          "displacement": 0.2715391375973771,
+          "travel": [
+            -0.00571842057448119,
+            0.27147891799044105
+          ],
+          "supportWeights": [
+            1,
+            0
+          ],
+          "rootResidual": 0
+        }
+      },
+      "walkAngular": 4.9983657252155815,
+      "handMin": 0.11375982292700915,
+      "walkWorst": {
+        "i": 675,
+        "support": {
+          "footL": {
+            "contacts": 24,
+            "continuingContacts": 24,
+            "slip": 3.2853342266840275e-05,
+            "clearance": 0
+          },
+          "footR": {
+            "contacts": 0,
+            "continuingContacts": 0,
+            "slip": 0,
+            "clearance": 0.03784794670614533
+          },
+          "handR": {
+            "contacts": 0,
+            "continuingContacts": 0,
+            "slip": 0,
+            "clearance": 0.2940502809144335
+          },
+          "handL": {
+            "contacts": 0,
+            "continuingContacts": 0,
+            "slip": 0,
+            "clearance": 0.438441856938911
+          }
+        }
+      },
+      "walkDistance": 1.5831930403225967,
+      "travel": [
+        -0.0049371861840468295,
+        1.5831853419983688
+      ],
+      "depth": 4.439059786420785e-09,
+      "gap": 6.955527313080394e-16,
+      "extent": 0.8251868668746786,
+      "slip": 0.0006906879841619756,
+      "intersections": 0,
+      "recoveryIntersections": 0,
+      "pairs": {},
+      "v": 3.6730410345123885,
+      "w": 4.9983657252155815,
+      "accel": 153.84798118486145,
+      "stance": 0.00017285323051044466,
+      "maxDiff": 0,
+      "maxRotationDiff": 0,
+      "gates": {
+        "handsClear": true,
+        "walkDistance": true,
+        "transition": true,
+        "floor": true,
+        "joint": true,
+        "framing": true,
+        "slip": true,
+        "surface": true,
+        "speed": true,
+        "angular": true,
+        "stance": true
+      },
+      "pass": true,
+      "scope": "CPU GLB native vertex audit, measured proxy contact impulse at animated release, fresh Rapier fall + recovery then native Walking at 60 Hz; no second full mesh in this audit; camera follows walking. Adjacent groups excluded; no exhaustive containment or inter-frame tests; no rendered visual.",
+      "source": "measured-proxy-impact"
+    },
+    {
+      "id": "right1.05",
+      "mode": "fresh",
+      "physicsPass": true,
+      "geometryPass": true,
+      "impactImpulse": 7.854545902401753,
+      "energyGain": 0.012521289663093738,
+      "physicsSteps": 15361,
+      "exactHandoff": true,
+      "clip": "right1.05",
+      "frames": 720,
+      "walkSlip": 1.7258796809912007e-05,
+      "walkIntersections": 0,
+      "transitionJump": 0.0003391789143887495,
+      "walkSpeed": 3.675154428704597,
+      "walkSpeedFrame": {
+        "i": 532,
+        "part": 13,
+        "gait": {
+          "blend": 0.8278410065157752,
+          "phase": 0.371,
+          "displacement": 0.2708767216906104,
+          "travel": [
+            -0.006344924202081515,
+            0.2708024008215626
+          ],
+          "supportWeights": [
+            1,
+            0
+          ],
+          "rootResidual": 0
+        }
+      },
+      "walkAngular": 4.9981543502474,
+      "handMin": 0.11374252745765268,
+      "walkWorst": {
+        "i": 539,
+        "support": {
+          "footL": {
+            "contacts": 15,
+            "continuingContacts": 15,
+            "slip": 1.7258796809912007e-05,
+            "clearance": 0
+          },
+          "footR": {
+            "contacts": 0,
+            "continuingContacts": 0,
+            "slip": 0,
+            "clearance": 0.039598623186493265
+          },
+          "handR": {
+            "contacts": 0,
+            "continuingContacts": 0,
+            "slip": 0,
+            "clearance": 0.39260410223863507
+          },
+          "handL": {
+            "contacts": 0,
+            "continuingContacts": 0,
+            "slip": 0,
+            "clearance": 0.5713529283176703
+          }
+        }
+      },
+      "walkDistance": 1.5817252205624706,
+      "travel": [
+        -0.004769114412109501,
+        1.5817180307852345
+      ],
+      "depth": 4.487064941827157e-09,
+      "gap": 6.955527313080394e-16,
+      "extent": 0.8382294734439413,
+      "slip": 0.0006767850405697964,
+      "intersections": 0,
+      "recoveryIntersections": 0,
+      "pairs": {},
+      "v": 3.675154428704597,
+      "w": 4.9981543502474,
+      "accel": 154.00361497185926,
+      "stance": 0.00019631160931765645,
+      "maxDiff": 0,
+      "maxRotationDiff": 0,
+      "gates": {
+        "handsClear": true,
+        "walkDistance": true,
+        "transition": true,
+        "floor": true,
+        "joint": true,
+        "framing": true,
+        "slip": true,
+        "surface": true,
+        "speed": true,
+        "angular": true,
+        "stance": true
+      },
+      "pass": true,
+      "scope": "CPU GLB native vertex audit, measured proxy contact impulse at animated release, fresh Rapier fall + recovery then native Walking at 60 Hz; no second full mesh in this audit; camera follows walking. Adjacent groups excluded; no exhaustive containment or inter-frame tests; no rendered visual.",
+      "source": "measured-proxy-impact"
+    }
+  ],
+  "receiverPass": 6,
+  "measuredImpactPass": 4,
+  "fallbackPass": 2,
+  "receiverFrames": 4320,
+  "twoActorCases": [
+    {
+      "id": "left0.8",
+      "mode": "fresh",
+      "source": "measured-proxy-impact",
+      "rejected": null,
+      "approachChecks": [
+        {
+          "i": 0,
+          "t": 0,
+          "walk": 0,
+          "reach": 0,
+          "withdraw": 0,
+          "palm": [
+            -2.555431072854799,
+            0.1887170503752802,
+            0.10620732494502012
+          ],
+          "contact": [
+            -0.24762687659823124,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.237368793999364e-07,
+          "floor": -0.0404309912247367,
+          "root": [
+            -2.6176268765982313,
+            -6.621520720617724e-09,
+            -0.2692173243093717
+          ],
+          "crossings": []
+        },
+        {
+          "i": 6,
+          "t": 0.1,
+          "walk": 0.3520000000000001,
+          "reach": 0,
+          "withdraw": 0,
+          "palm": [
+            -2.5178104836039505,
+            0.18727506063842836,
+            0.09894657868138818
+          ],
+          "contact": [
+            -0.24762687659823124,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.304007469146064e-07,
+          "floor": -0.04810492800877175,
+          "root": [
+            -2.5965020480659953,
+            0.024551023963756524,
+            -0.2692173243093717
+          ],
+          "crossings": []
+        },
+        {
+          "i": 12,
+          "t": 0.2,
+          "walk": 0.8960000000000001,
+          "reach": 0,
+          "withdraw": 0,
+          "palm": [
+            -2.448413812570657,
+            0.120247514851199,
+            0.09376520046775735
+          ],
+          "contact": [
+            -0.24762687659823124,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.324047805970728e-07,
+          "floor": -0.12037525774433289,
+          "root": [
+            -2.5375171372292327,
+            -0.007243521119866869,
+            -0.2692173243093717
+          ],
+          "crossings": []
+        },
+        {
+          "i": 18,
+          "t": 0.3,
+          "walk": 1,
+          "reach": 0,
+          "withdraw": 0,
+          "palm": [
+            -2.3737129168830395,
+            0.2053734121806483,
+            0.10417871895358652
+          ],
+          "contact": [
+            -0.24762687659823124,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.2939107748632546e-07,
+          "floor": -0.023734112919520767,
+          "root": [
+            -2.447256506227861,
+            -0.010098389165446198,
+            -0.2692173243093717
+          ],
+          "crossings": []
+        },
+        {
+          "i": 24,
+          "t": 0.4,
+          "walk": 1,
+          "reach": 0,
+          "withdraw": 0,
+          "palm": [
+            -2.275947301260892,
+            0.17160743847309612,
+            0.1194359486587681
+          ],
+          "contact": [
+            -0.24762687659823124,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.2298768557846398e-07,
+          "floor": -0.029195696830858875,
+          "root": [
+            -2.332304517201798,
+            -0.01007175990602166,
+            -0.2692173243093717
+          ],
+          "crossings": []
+        },
+        {
+          "i": 30,
+          "t": 0.5,
+          "walk": 1,
+          "reach": 0,
+          "withdraw": 0,
+          "palm": [
+            -2.1578556869784626,
+            0.09702145590136912,
+            0.1332992062985797
+          ],
+          "contact": [
+            -0.24762687659823124,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.214640145318204e-07,
+          "floor": -0.10115474438780092,
+          "root": [
+            -2.199245532290961,
+            -0.0030164083320705914,
+            -0.2692173243093717
+          ],
+          "crossings": []
+        },
+        {
+          "i": 36,
+          "t": 0.6,
+          "walk": 1,
+          "reach": 0,
+          "withdraw": 0,
+          "palm": [
+            -2.0123812568886588,
+            0.11456685241209308,
+            0.13209025272530583
+          ],
+          "contact": [
+            -0.24762687659823124,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.2152021735247827e-07,
+          "floor": -0.08362939798385938,
+          "root": [
+            -2.0546639136352685,
+            0.0523066387622074,
+            -0.2692173243093717
+          ],
+          "crossings": []
+        },
+        {
+          "i": 42,
+          "t": 0.7,
+          "walk": 1,
+          "reach": 0,
+          "withdraw": 0,
+          "palm": [
+            -1.8512405705786938,
+            0.13491864372652018,
+            0.12107486994154709
+          ],
+          "contact": [
+            -0.24762687659823124,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.226415072561837e-07,
+          "floor": -0.06359645507855483,
+          "root": [
+            -1.9051440233746373,
+            0.004528952561087096,
+            -0.2692173243093717
+          ],
+          "crossings": []
+        },
+        {
+          "i": 48,
+          "t": 0.8,
+          "walk": 1,
+          "reach": 0,
+          "withdraw": 0,
+          "palm": [
+            -1.6889165507846533,
+            0.21587035564792068,
+            0.10821519458263461
+          ],
+          "contact": [
+            -0.24762687659823124,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.2839543489673305e-07,
+          "floor": -0.0041937119240897935,
+          "root": [
+            -1.7572702236489857,
+            0.0020905954748238476,
+            -0.2692173243093717
+          ],
+          "crossings": []
+        },
+        {
+          "i": 54,
+          "t": 0.9,
+          "walk": 1,
+          "reach": 0,
+          "withdraw": 0,
+          "palm": [
+            -1.5468778819534201,
+            0.22660599681103022,
+            0.10644975437094889
+          ],
+          "contact": [
+            -0.24762687659823124,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.288905631156541e-07,
+          "floor": 0,
+          "root": [
+            -1.6176268765982313,
+            0.0045849751054775345,
+            -0.2692173243093717
+          ],
+          "crossings": []
+        },
+        {
+          "i": 60,
+          "t": 1,
+          "walk": 1,
+          "reach": 0,
+          "withdraw": 0,
+          "palm": [
+            -1.409781844660718,
+            0.2163224486497135,
+            0.10145535773543095
+          ],
+          "contact": [
+            -0.24762687659823124,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.310117293334851e-07,
+          "floor": -0.011148026243303466,
+          "root": [
+            -1.4927983443622916,
+            0.0273949758696434,
+            -0.2692173243093717
+          ],
+          "crossings": []
+        },
+        {
+          "i": 66,
+          "t": 1.1,
+          "walk": 0.9259259259259258,
+          "reach": 0,
+          "withdraw": 0,
+          "palm": [
+            -1.2812271612269335,
+            0.18836466661238072,
+            0.0842948571401967
+          ],
+          "contact": [
+            -0.24762687659823124,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.3651587887425244e-07,
+          "floor": -0.05647309438993742,
+          "root": [
+            -1.3893689890810843,
+            0.0346347926085383,
+            -0.2692173243093717
+          ],
+          "crossings": []
+        },
+        {
+          "i": 72,
+          "t": 1.2,
+          "walk": 0.5000000000000004,
+          "reach": 0,
+          "withdraw": 0,
+          "palm": [
+            -1.2271592335416435,
+            0.19118678510518672,
+            0.09512422646276888
+          ],
+          "contact": [
+            -0.24762687659823124,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.3192305164712323e-07,
+          "floor": -0.04697569303050586,
+          "root": [
+            -1.3139231728945275,
+            0.03184682372994052,
+            -0.2692173243093717
+          ],
+          "crossings": []
+        },
+        {
+          "i": 78,
+          "t": 1.3,
+          "walk": 0.07407407407407396,
+          "reach": 0.01274074074074076,
+          "withdraw": 0,
+          "palm": [
+            -1.1963401093744084,
+            0.19818854154213172,
+            0.10429354731143281
+          ],
+          "contact": [
+            -0.24762687659823124,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.2842538361135066e-07,
+          "floor": -0.04448878512479881,
+          "root": [
+            -1.2730452579425386,
+            0.0034771370730005136,
+            -0.2692173243093717
+          ],
+          "crossings": [
+            {
+              "a": "Head_2",
+              "b": "Head_2",
+              "count": 7
+            },
+            {
+              "a": "Head_2",
+              "b": "Head_3",
+              "count": 11
+            }
+          ]
+        },
+        {
+          "i": 84,
+          "t": 1.4,
+          "walk": 0,
+          "reach": 0.10399999999999988,
+          "withdraw": 0,
+          "palm": [
+            -1.1084193481448836,
+            0.29013985880866033,
+            0.09940318697818043
+          ],
+          "contact": [
+            -0.24762687659823124,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 9.558785694073813e-08,
+          "floor": -0.040430990796992416,
+          "root": [
+            -1.2676268765982313,
+            -6.19377629740292e-09,
+            -0.2692173243093717
+          ],
+          "crossings": [
+            {
+              "a": "Head_2",
+              "b": "Head_2",
+              "count": 12
+            },
+            {
+              "a": "Head_2",
+              "b": "Head_3",
+              "count": 13
+            }
+          ]
+        },
+        {
+          "i": 90,
+          "t": 1.5,
+          "walk": 0,
+          "reach": 0.25925925925925924,
+          "withdraw": 0,
+          "palm": [
+            -0.9635927427097267,
+            0.44155173536667514,
+            0.08924546751647486
+          ],
+          "contact": [
+            -0.24762687659823124,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.8734162776617903e-07,
+          "floor": -0.040430990796992416,
+          "root": [
+            -1.2676268765982313,
+            -6.19377629740292e-09,
+            -0.2692173243093717
+          ],
+          "crossings": [
+            {
+              "a": "Head_2",
+              "b": "Head_2",
+              "count": 12
+            },
+            {
+              "a": "Head_2",
+              "b": "Head_3",
+              "count": 13
+            }
+          ]
+        },
+        {
+          "i": 96,
+          "t": 1.6,
+          "walk": 0,
+          "reach": 0.45007407407407424,
+          "withdraw": 0,
+          "palm": [
+            -0.7855998362314618,
+            0.6276381210898577,
+            0.07676145500635828
+          ],
+          "contact": [
+            -0.24762687659823124,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 2.466295305320261e-07,
+          "floor": -0.040430990796992416,
+          "root": [
+            -1.2676268765982313,
+            -6.19377629740292e-09,
+            -0.2692173243093717
+          ],
+          "crossings": [
+            {
+              "a": "Head_2",
+              "b": "Head_2",
+              "count": 12
+            },
+            {
+              "a": "Head_2",
+              "b": "Head_3",
+              "count": 13
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandR_1",
+              "count": 12
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandR_2",
+              "count": 32
+            },
+            {
+              "a": "HandR_2",
+              "b": "HandR_2",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "i": 102,
+          "t": 1.7,
+          "walk": 0,
+          "reach": 0.648,
+          "withdraw": 0,
+          "palm": [
+            -0.600973651577148,
+            0.8206594213981486,
+            0.0638121237280163
+          ],
+          "contact": [
+            -0.24762687659823124,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 3.1039230615020707e-07,
+          "floor": -0.04043099122473692,
+          "root": [
+            -1.2676268765982313,
+            -6.621520720617724e-09,
+            -0.2692173243093717
+          ],
+          "crossings": [
+            {
+              "a": "Head_2",
+              "b": "Head_2",
+              "count": 12
+            },
+            {
+              "a": "Head_2",
+              "b": "Head_3",
+              "count": 13
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmR",
+              "count": 36
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandR_1",
+              "count": 30
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandR_2",
+              "count": 26
+            },
+            {
+              "a": "HandR_2",
+              "b": "ArmR",
+              "count": 19
+            }
+          ]
+        },
+        {
+          "i": 108,
+          "t": 1.8,
+          "walk": 0,
+          "reach": 0.8245925925925928,
+          "withdraw": 0,
+          "palm": [
+            -0.43624732223467877,
+            0.9928761209295378,
+            0.052258530223518576
+          ],
+          "contact": [
+            -0.24762687659823124,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 3.3774759381157934e-07,
+          "floor": -0.04043099122473692,
+          "root": [
+            -1.2676268765982313,
+            -6.621520720617724e-09,
+            -0.2692173243093717
+          ],
+          "crossings": [
+            {
+              "a": "Head_2",
+              "b": "Head_2",
+              "count": 12
+            },
+            {
+              "a": "Head_2",
+              "b": "Head_3",
+              "count": 13
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_2",
+              "count": 19
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 22
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmR",
+              "count": 53
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandR_1",
+              "count": 24
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandR_2",
+              "count": 13
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_2",
+              "count": 3
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_3",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "i": 114,
+          "t": 1.9,
+          "walk": 0,
+          "reach": 0.9514074074074074,
+          "withdraw": 0,
+          "palm": [
+            -0.31795403325456706,
+            1.1165485418791445,
+            0.04396171416226171
+          ],
+          "contact": [
+            -0.24762687659823124,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 2.552416790570585e-07,
+          "floor": -0.04043099122473692,
+          "root": [
+            -1.2676268765982313,
+            -6.621520720617724e-09,
+            -0.2692173243093717
+          ],
+          "crossings": [
+            {
+              "a": "Head_2",
+              "b": "Head_2",
+              "count": 12
+            },
+            {
+              "a": "Head_2",
+              "b": "Head_3",
+              "count": 13
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_2",
+              "count": 40
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 25
+            },
+            {
+              "a": "HandR_1",
+              "b": "ShoulderR_1",
+              "count": 36
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmR",
+              "count": 13
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_2",
+              "count": 23
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_3",
+              "count": 31
+            },
+            {
+              "a": "HandR_2",
+              "b": "ShoulderR_1",
+              "count": 19
+            }
+          ]
+        },
+        {
+          "i": 120,
+          "t": 2,
+          "walk": 0,
+          "reach": 1,
+          "withdraw": 0,
+          "palm": [
+            -0.27815473560165316,
+            1.1640036638513975,
+            0.04093574992835365
+          ],
+          "contact": [
+            -0.24762687659823124,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 0.005530380576640014,
+          "floor": -0.04043099122473692,
+          "root": [
+            -1.2676268765982313,
+            -6.621520720617724e-09,
+            -0.2692173243093717
+          ],
+          "crossings": [
+            {
+              "a": "Head_2",
+              "b": "Head_2",
+              "count": 12
+            },
+            {
+              "a": "Head_2",
+              "b": "Head_3",
+              "count": 13
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_2",
+              "count": 53
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 23
+            },
+            {
+              "a": "HandR_1",
+              "b": "ShoulderR_1",
+              "count": 24
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmR",
+              "count": 13
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_2",
+              "count": 31
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_3",
+              "count": 18
+            },
+            {
+              "a": "HandR_2",
+              "b": "ShoulderR_1",
+              "count": 25
+            }
+          ]
+        }
+      ],
+      "sceneCross": [
+        {
+          "i": 0,
+          "crossings": [
+            {
+              "a": "Head_2",
+              "b": "Head_2",
+              "count": 12
+            },
+            {
+              "a": "Head_2",
+              "b": "Head_3",
+              "count": 13
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_2",
+              "count": 53
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 23
+            },
+            {
+              "a": "HandR_1",
+              "b": "ShoulderR_1",
+              "count": 24
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmR",
+              "count": 13
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_2",
+              "count": 31
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_3",
+              "count": 18
+            },
+            {
+              "a": "HandR_2",
+              "b": "ShoulderR_1",
+              "count": 25
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "crossings": [
+            {
+              "a": "HandR_1",
+              "b": "Torso_2",
+              "count": 37
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 24
+            },
+            {
+              "a": "HandR_1",
+              "b": "ShoulderR_1",
+              "count": 38
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmR",
+              "count": 17
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_2",
+              "count": 20
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_3",
+              "count": 31
+            },
+            {
+              "a": "HandR_2",
+              "b": "ShoulderR_1",
+              "count": 19
+            }
+          ]
+        },
+        {
+          "i": 12,
+          "crossings": [
+            {
+              "a": "HandR_1",
+              "b": "Torso_2",
+              "count": 10
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 9
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmR",
+              "count": 54
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandR_1",
+              "count": 27
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandR_2",
+              "count": 14
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_2",
+              "count": 13
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_3",
+              "count": 8
+            }
+          ]
+        },
+        {
+          "i": 18,
+          "crossings": [
+            {
+              "a": "HandR_1",
+              "b": "ArmR",
+              "count": 16
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandR_1",
+              "count": 48
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandR_2",
+              "count": 28
+            },
+            {
+              "a": "HandR_2",
+              "b": "ArmR",
+              "count": 7
+            },
+            {
+              "a": "HandR_2",
+              "b": "HandR_1",
+              "count": 10
+            }
+          ]
+        }
+      ],
+      "twoMeshSurfacePass": false,
+      "physicsPass": true,
+      "geometryPass": true,
+      "impactImpulse": 7.854545902401753,
+      "energyGain": 0.012521289663093738,
+      "physicsSteps": 15361,
+      "exactHandoff": true,
+      "clip": "left0.8",
+      "frames": 720,
+      "walkSlip": 6.095091367176068e-05,
+      "walkIntersections": 0,
+      "transitionJump": 0.0003101246390263693,
+      "walkSpeed": 3.681467436100459,
+      "walkSpeedFrame": {
+        "i": 532,
+        "part": 13,
+        "gait": {
+          "blend": 0.8278410065157752,
+          "phase": 0.371,
+          "displacement": 0.269243193627332,
+          "travel": [
+            -0.01026668704489149,
+            0.26904737956681024
+          ],
+          "supportWeights": [
+            1,
+            0
+          ],
+          "rootResidual": 0
+        }
+      },
+      "walkAngular": 5.000514701320865,
+      "handMin": 0.10249940187642004,
+      "walkWorst": {
+        "i": 675,
+        "support": {
+          "footL": {
+            "contacts": 24,
+            "continuingContacts": 24,
+            "slip": 6.095091367176068e-05,
+            "clearance": 0
+          },
+          "footR": {
+            "contacts": 0,
+            "continuingContacts": 0,
+            "slip": 0,
+            "clearance": 0.0376476042770201
+          },
+          "handR": {
+            "contacts": 0,
+            "continuingContacts": 0,
+            "slip": 0,
+            "clearance": 0.32750435233725583
+          },
+          "handL": {
+            "contacts": 0,
+            "continuingContacts": 0,
+            "slip": 0,
+            "clearance": 0.39554746301071797
+          }
+        }
+      },
+      "walkDistance": 1.5819502702838792,
+      "travel": [
+        -0.005391209590762003,
+        1.5819410837671506
+      ],
+      "depth": 5.856451990027267e-09,
+      "gap": 7.108895957933346e-16,
+      "extent": 0.8064728927431543,
+      "slip": 0.0008283948749975554,
+      "intersections": 0,
+      "recoveryIntersections": 0,
+      "pairs": {},
+      "v": 3.681467436100459,
+      "w": 5.000514701320865,
+      "accel": 154.38726720355274,
+      "stance": 0.00017078702689571346,
+      "maxDiff": 0,
+      "maxRotationDiff": 0,
+      "gates": {
+        "handsClear": true,
+        "walkDistance": true,
+        "transition": true,
+        "floor": true,
+        "joint": true,
+        "framing": true,
+        "slip": true,
+        "surface": true,
+        "speed": true,
+        "angular": true,
+        "stance": true
+      },
+      "pass": true,
+      "scope": "CPU GLB native vertex audit, contact-triggered fall (measured impulse or explicitly labeled calibrated fallback) + recovery then native Walking at 60 Hz; no second full mesh in this audit; camera follows walking. Adjacent groups excluded; no exhaustive containment or inter-frame tests; no rendered visual."
+    },
+    {
+      "id": "right0.8",
+      "mode": "fresh",
+      "source": "measured-proxy-impact",
+      "rejected": null,
+      "approachChecks": [
+        {
+          "i": 0,
+          "t": 0,
+          "walk": 0,
+          "reach": 0,
+          "withdraw": 0,
+          "palm": [
+            2.5505568514149197,
+            0.18871705037527997,
+            -0.024641973563763624
+          ],
+          "contact": [
+            0.24275265515835143,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.237368791285966e-07,
+          "floor": -0.04043099122473648,
+          "root": [
+            2.6127526551583515,
+            -6.621520720617724e-09,
+            0.3507826756906283
+          ],
+          "crossings": []
+        },
+        {
+          "i": 6,
+          "t": 0.1,
+          "walk": 0.3520000000000001,
+          "reach": 0,
+          "withdraw": 0,
+          "palm": [
+            2.512936262164071,
+            0.18727506063842825,
+            -0.017381227300131627
+          ],
+          "contact": [
+            0.24275265515835143,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.3040074721837567e-07,
+          "floor": -0.04810492800877153,
+          "root": [
+            2.5916278266261155,
+            0.024551023963756524,
+            0.3507826756906283
+          ],
+          "crossings": []
+        },
+        {
+          "i": 12,
+          "t": 0.2,
+          "walk": 0.8960000000000001,
+          "reach": 0,
+          "withdraw": 0,
+          "palm": [
+            2.4435395911307767,
+            0.12024751485119911,
+            -0.012199849086500694
+          ],
+          "contact": [
+            0.24275265515835143,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.3240478036283143e-07,
+          "floor": -0.12037525774433311,
+          "root": [
+            2.532642915789353,
+            -0.007243521119866869,
+            0.3507826756906283
+          ],
+          "crossings": []
+        },
+        {
+          "i": 18,
+          "t": 0.3,
+          "walk": 1,
+          "reach": 0,
+          "withdraw": 0,
+          "palm": [
+            2.36883869544316,
+            0.2053734121806483,
+            -0.022613367572330116
+          ],
+          "contact": [
+            0.24275265515835143,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.2939107741375234e-07,
+          "floor": -0.02373411291952099,
+          "root": [
+            2.442382284787981,
+            -0.010098389165446198,
+            0.3507826756906283
+          ],
+          "crossings": []
+        },
+        {
+          "i": 24,
+          "t": 0.4,
+          "walk": 1,
+          "reach": 0,
+          "withdraw": 0,
+          "palm": [
+            2.2710730798210133,
+            0.171607438473096,
+            -0.0378705972775115
+          ],
+          "contact": [
+            0.24275265515835143,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.2298768589385927e-07,
+          "floor": -0.02919569683085843,
+          "root": [
+            2.327430295761918,
+            -0.01007175990602166,
+            0.3507826756906283
+          ],
+          "crossings": []
+        },
+        {
+          "i": 30,
+          "t": 0.5,
+          "walk": 1,
+          "reach": 0,
+          "withdraw": 0,
+          "palm": [
+            2.1529814655385837,
+            0.09702145590136901,
+            -0.05173385491732304
+          ],
+          "contact": [
+            0.24275265515835143,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.2146401484633238e-07,
+          "floor": -0.10115474438780092,
+          "root": [
+            2.194371310851081,
+            -0.0030164083320705914,
+            0.3507826756906283
+          ],
+          "crossings": []
+        },
+        {
+          "i": 36,
+          "t": 0.6,
+          "walk": 1,
+          "reach": 0,
+          "withdraw": 0,
+          "palm": [
+            2.0075070354487785,
+            0.11456685241209319,
+            -0.050524901344049376
+          ],
+          "contact": [
+            0.24275265515835143,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.2152021700344836e-07,
+          "floor": -0.08362939798385916,
+          "root": [
+            2.0497896921953886,
+            0.0523066387622074,
+            0.3507826756906283
+          ],
+          "crossings": []
+        },
+        {
+          "i": 42,
+          "t": 0.7,
+          "walk": 1,
+          "reach": 0,
+          "withdraw": 0,
+          "palm": [
+            1.846366349138814,
+            0.13491864372651996,
+            -0.039509518560290474
+          ],
+          "contact": [
+            0.24275265515835143,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.2264150700594022e-07,
+          "floor": -0.06359645507855527,
+          "root": [
+            1.9002698019347575,
+            0.004528952561087096,
+            0.3507826756906283
+          ],
+          "crossings": []
+        },
+        {
+          "i": 48,
+          "t": 0.8,
+          "walk": 1,
+          "reach": 0,
+          "withdraw": 0,
+          "palm": [
+            1.6840423293447735,
+            0.21587035564792068,
+            -0.026649843201377976
+          ],
+          "contact": [
+            0.24275265515835143,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.283954347564242e-07,
+          "floor": -0.00419371192409046,
+          "root": [
+            1.7523960022091059,
+            0.0020905954748238476,
+            0.3507826756906283
+          ],
+          "crossings": []
+        },
+        {
+          "i": 54,
+          "t": 0.9,
+          "walk": 1,
+          "reach": 0,
+          "withdraw": 0,
+          "palm": [
+            1.5420036605135399,
+            0.22660599681103033,
+            -0.024884402989692155
+          ],
+          "contact": [
+            0.24275265515835143,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.2889056311624708e-07,
+          "floor": 0,
+          "root": [
+            1.6127526551583515,
+            0.0045849751054775345,
+            0.3507826756906283
+          ],
+          "crossings": []
+        },
+        {
+          "i": 60,
+          "t": 1,
+          "walk": 1,
+          "reach": 0,
+          "withdraw": 0,
+          "palm": [
+            1.404907623220838,
+            0.21632244864971395,
+            -0.01989000635417492
+          ],
+          "contact": [
+            0.24275265515835143,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.3101172904293221e-07,
+          "floor": -0.011148026243303688,
+          "root": [
+            1.4879241229224118,
+            0.0273949758696434,
+            0.3507826756906283
+          ],
+          "crossings": []
+        },
+        {
+          "i": 66,
+          "t": 1.1,
+          "walk": 0.9259259259259258,
+          "reach": 0,
+          "withdraw": 0,
+          "palm": [
+            1.2763529397870534,
+            0.18836466661238105,
+            -0.0027295057589403413
+          ],
+          "contact": [
+            0.24275265515835143,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.3651587835050775e-07,
+          "floor": -0.056473094389937195,
+          "root": [
+            1.3844947676412045,
+            0.0346347926085383,
+            0.3507826756906283
+          ],
+          "crossings": []
+        },
+        {
+          "i": 72,
+          "t": 1.2,
+          "walk": 0.5000000000000004,
+          "reach": 0,
+          "withdraw": 0,
+          "palm": [
+            1.2222850121017639,
+            0.19118678510518672,
+            -0.013558875081512232
+          ],
+          "contact": [
+            0.24275265515835143,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.3192305165082164e-07,
+          "floor": -0.04697569303050564,
+          "root": [
+            1.3090489514546477,
+            0.03184682372994052,
+            0.3507826756906283
+          ],
+          "crossings": []
+        },
+        {
+          "i": 78,
+          "t": 1.3,
+          "walk": 0.07407407407407396,
+          "reach": 0.01274074074074076,
+          "withdraw": 0,
+          "palm": [
+            1.1914658879345283,
+            0.1981885415421316,
+            -0.022728195930176477
+          ],
+          "contact": [
+            0.24275265515835143,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.2842538352905027e-07,
+          "floor": -0.04448878512479881,
+          "root": [
+            1.2681710365026588,
+            0.0034771370730005136,
+            0.3507826756906283
+          ],
+          "crossings": []
+        },
+        {
+          "i": 84,
+          "t": 1.4,
+          "walk": 0,
+          "reach": 0.10399999999999988,
+          "withdraw": 0,
+          "palm": [
+            1.1035451267050038,
+            0.2901398588086602,
+            -0.017837835596923562
+          ],
+          "contact": [
+            0.24275265515835143,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 9.558785731667344e-08,
+          "floor": -0.04043099079699197,
+          "root": [
+            1.2627526551583514,
+            -6.19377629740292e-09,
+            0.3507826756906283
+          ],
+          "crossings": []
+        },
+        {
+          "i": 90,
+          "t": 1.5,
+          "walk": 0,
+          "reach": 0.25925925925925924,
+          "withdraw": 0,
+          "palm": [
+            0.9587185212698468,
+            0.4415517353666748,
+            -0.007680116135217935
+          ],
+          "contact": [
+            0.24275265515835143,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 1.8734162823626728e-07,
+          "floor": -0.04043099079699197,
+          "root": [
+            1.2627526551583514,
+            -6.19377629740292e-09,
+            0.3507826756906283
+          ],
+          "crossings": []
+        },
+        {
+          "i": 96,
+          "t": 1.6,
+          "walk": 0,
+          "reach": 0.45007407407407424,
+          "withdraw": 0,
+          "palm": [
+            0.7807256147915819,
+            0.6276381210898578,
+            0.004803896374898059
+          ],
+          "contact": [
+            0.24275265515835143,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 2.466295306409428e-07,
+          "floor": -0.04043099079699197,
+          "root": [
+            1.2627526551583514,
+            -6.19377629740292e-09,
+            0.3507826756906283
+          ],
+          "crossings": [
+            {
+              "a": "HandR_1",
+              "b": "HandL_1",
+              "count": 23
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandL_2",
+              "count": 21
+            },
+            {
+              "a": "HandR_2",
+              "b": "HandL_1",
+              "count": 36
+            }
+          ]
+        },
+        {
+          "i": 102,
+          "t": 1.7,
+          "walk": 0,
+          "reach": 0.648,
+          "withdraw": 0,
+          "palm": [
+            0.5960994301372685,
+            0.8206594213981486,
+            0.01775322765324021
+          ],
+          "contact": [
+            0.24275265515835143,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 3.103923059629267e-07,
+          "floor": -0.04043099122473648,
+          "root": [
+            1.2627526551583514,
+            -6.621520720617724e-09,
+            0.3507826756906283
+          ],
+          "crossings": [
+            {
+              "a": "HandR_1",
+              "b": "HandL_1",
+              "count": 36
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandL_2",
+              "count": 37
+            },
+            {
+              "a": "HandR_2",
+              "b": "HandL_1",
+              "count": 16
+            },
+            {
+              "a": "HandR_2",
+              "b": "HandL_2",
+              "count": 35
+            }
+          ]
+        },
+        {
+          "i": 108,
+          "t": 1.8,
+          "walk": 0,
+          "reach": 0.8245925925925928,
+          "withdraw": 0,
+          "palm": [
+            0.43137310079479907,
+            0.9928761209295386,
+            0.029306821157738208
+          ],
+          "contact": [
+            0.24275265515835143,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 3.3774759372155165e-07,
+          "floor": -0.04043099122473648,
+          "root": [
+            1.2627526551583514,
+            -6.621520720617724e-09,
+            0.3507826756906283
+          ],
+          "crossings": [
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 5
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmL",
+              "count": 49
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandL_1",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "i": 114,
+          "t": 1.9,
+          "walk": 0,
+          "reach": 0.9514074074074074,
+          "withdraw": 0,
+          "palm": [
+            0.3130798081147155,
+            1.1165485190735032,
+            0.03760360770186146
+          ],
+          "contact": [
+            0.24275265515835143,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 2.407524786270178e-07,
+          "floor": -0.04043099122473648,
+          "root": [
+            1.2627526551583514,
+            -6.621520720617724e-09,
+            0.3507826756906283
+          ],
+          "crossings": [
+            {
+              "a": "HandR_1",
+              "b": "Torso_2",
+              "count": 26
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 34
+            },
+            {
+              "a": "HandR_1",
+              "b": "ShoulderL_1",
+              "count": 33
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmL",
+              "count": 30
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_3",
+              "count": 19
+            }
+          ]
+        },
+        {
+          "i": 120,
+          "t": 2,
+          "walk": 0,
+          "reach": 1,
+          "withdraw": 0,
+          "palm": [
+            0.27328051233606643,
+            1.1640036534452454,
+            0.04062956346366449
+          ],
+          "contact": [
+            0.24275265515835143,
+            1.1639369372561794,
+            0.04078267569062831
+          ],
+          "miss": 0.005530379677847111,
+          "floor": -0.04043099122473648,
+          "root": [
+            1.2627526551583514,
+            -6.621520720617724e-09,
+            0.3507826756906283
+          ],
+          "crossings": [
+            {
+              "a": "HandR_1",
+              "b": "Torso_2",
+              "count": 34
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 36
+            },
+            {
+              "a": "HandR_1",
+              "b": "ShoulderL_1",
+              "count": 27
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmL",
+              "count": 26
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_3",
+              "count": 24
+            }
+          ]
+        }
+      ],
+      "sceneCross": [
+        {
+          "i": 0,
+          "crossings": [
+            {
+              "a": "HandR_1",
+              "b": "Torso_2",
+              "count": 34
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 36
+            },
+            {
+              "a": "HandR_1",
+              "b": "ShoulderL_1",
+              "count": 27
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmL",
+              "count": 26
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_3",
+              "count": 24
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "crossings": [
+            {
+              "a": "HandR_1",
+              "b": "Torso_2",
+              "count": 26
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 33
+            },
+            {
+              "a": "HandR_1",
+              "b": "ShoulderL_1",
+              "count": 30
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmL",
+              "count": 30
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_3",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "i": 12,
+          "crossings": [
+            {
+              "a": "HandR_1",
+              "b": "ArmL",
+              "count": 40
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandL_1",
+              "count": 24
+            }
+          ]
+        },
+        {
+          "i": 18,
+          "crossings": [
+            {
+              "a": "HandR_1",
+              "b": "HandL_1",
+              "count": 28
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandL_2",
+              "count": 28
+            },
+            {
+              "a": "HandR_2",
+              "b": "HandL_1",
+              "count": 11
+            },
+            {
+              "a": "HandR_2",
+              "b": "HandL_2",
+              "count": 26
+            }
+          ]
+        },
+        {
+          "i": 24,
+          "crossings": [
+            {
+              "a": "HandR_1",
+              "b": "HandL_1",
+              "count": 7
+            },
+            {
+              "a": "HandR_2",
+              "b": "HandL_1",
+              "count": 13
+            }
+          ]
+        }
+      ],
+      "twoMeshSurfacePass": false,
+      "physicsPass": true,
+      "geometryPass": true,
+      "impactImpulse": 7.854545902401753,
+      "energyGain": 0.012521289663093738,
+      "physicsSteps": 15361,
+      "exactHandoff": true,
+      "clip": "right0.8",
+      "frames": 720,
+      "walkSlip": 3.2853342266840275e-05,
+      "walkIntersections": 0,
+      "transitionJump": 0.00033836924586875394,
+      "walkSpeed": 3.6730410345123885,
+      "walkSpeedFrame": {
+        "i": 532,
+        "part": 13,
+        "gait": {
+          "blend": 0.8278410065157752,
+          "phase": 0.371,
+          "displacement": 0.2715391375973771,
+          "travel": [
+            -0.00571842057448119,
+            0.27147891799044105
+          ],
+          "supportWeights": [
+            1,
+            0
+          ],
+          "rootResidual": 0
+        }
+      },
+      "walkAngular": 4.9983657252155815,
+      "handMin": 0.11375982292700915,
+      "walkWorst": {
+        "i": 675,
+        "support": {
+          "footL": {
+            "contacts": 24,
+            "continuingContacts": 24,
+            "slip": 3.2853342266840275e-05,
+            "clearance": 0
+          },
+          "footR": {
+            "contacts": 0,
+            "continuingContacts": 0,
+            "slip": 0,
+            "clearance": 0.03784794670614533
+          },
+          "handR": {
+            "contacts": 0,
+            "continuingContacts": 0,
+            "slip": 0,
+            "clearance": 0.2940502809144335
+          },
+          "handL": {
+            "contacts": 0,
+            "continuingContacts": 0,
+            "slip": 0,
+            "clearance": 0.438441856938911
+          }
+        }
+      },
+      "walkDistance": 1.5831930403225967,
+      "travel": [
+        -0.0049371861840468295,
+        1.5831853419983688
+      ],
+      "depth": 4.439059786420785e-09,
+      "gap": 6.955527313080394e-16,
+      "extent": 0.8251868668746786,
+      "slip": 0.0006906879841619756,
+      "intersections": 0,
+      "recoveryIntersections": 0,
+      "pairs": {},
+      "v": 3.6730410345123885,
+      "w": 4.9983657252155815,
+      "accel": 153.84798118486145,
+      "stance": 0.00017285323051044466,
+      "maxDiff": 0,
+      "maxRotationDiff": 0,
+      "gates": {
+        "handsClear": true,
+        "walkDistance": true,
+        "transition": true,
+        "floor": true,
+        "joint": true,
+        "framing": true,
+        "slip": true,
+        "surface": true,
+        "speed": true,
+        "angular": true,
+        "stance": true
+      },
+      "pass": true,
+      "scope": "CPU GLB native vertex audit, contact-triggered fall (measured impulse or explicitly labeled calibrated fallback) + recovery then native Walking at 60 Hz; no second full mesh in this audit; camera follows walking. Adjacent groups excluded; no exhaustive containment or inter-frame tests; no rendered visual."
+    }
+  ],
+  "twoActorSurfacePass": 0,
+  "twoActorSurfaceSampleHz": 10,
+  "pusherSurfaceDiagnostic": [
+    {
+      "cross": [
+        {
+          "i": 75,
+          "pairs": [
+            {
+              "a": "Head_2",
+              "b": "Head_3",
+              "count": 12
+            },
+            {
+              "a": "Head_3",
+              "b": "Head_2",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "i": 78,
+          "pairs": [
+            {
+              "a": "Head_2",
+              "b": "Head_2",
+              "count": 7
+            },
+            {
+              "a": "Head_2",
+              "b": "Head_3",
+              "count": 11
+            }
+          ]
+        },
+        {
+          "i": 81,
+          "pairs": [
+            {
+              "a": "Head_2",
+              "b": "Head_2",
+              "count": 12
+            },
+            {
+              "a": "Head_2",
+              "b": "Head_3",
+              "count": 13
+            }
+          ]
+        },
+        {
+          "i": 84,
+          "pairs": [
+            {
+              "a": "Head_2",
+              "b": "Head_2",
+              "count": 12
+            },
+            {
+              "a": "Head_2",
+              "b": "Head_3",
+              "count": 13
+            }
+          ]
+        },
+        {
+          "i": 87,
+          "pairs": [
+            {
+              "a": "Head_2",
+              "b": "Head_2",
+              "count": 12
+            },
+            {
+              "a": "Head_2",
+              "b": "Head_3",
+              "count": 13
+            }
+          ]
+        },
+        {
+          "i": 90,
+          "pairs": [
+            {
+              "a": "Head_2",
+              "b": "Head_2",
+              "count": 12
+            },
+            {
+              "a": "Head_2",
+              "b": "Head_3",
+              "count": 13
+            }
+          ]
+        },
+        {
+          "i": 93,
+          "pairs": [
+            {
+              "a": "Head_2",
+              "b": "Head_2",
+              "count": 12
+            },
+            {
+              "a": "Head_2",
+              "b": "Head_3",
+              "count": 13
+            }
+          ]
+        },
+        {
+          "i": 96,
+          "pairs": [
+            {
+              "a": "Head_2",
+              "b": "Head_2",
+              "count": 12
+            },
+            {
+              "a": "Head_2",
+              "b": "Head_3",
+              "count": 13
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandR_1",
+              "count": 7
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandR_2",
+              "count": 16
+            }
+          ]
+        },
+        {
+          "i": 99,
+          "pairs": [
+            {
+              "a": "Head_2",
+              "b": "Head_2",
+              "count": 12
+            },
+            {
+              "a": "Head_2",
+              "b": "Head_3",
+              "count": 13
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandR_1",
+              "count": 33
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandR_2",
+              "count": 17
+            }
+          ]
+        },
+        {
+          "i": 102,
+          "pairs": [
+            {
+              "a": "Head_2",
+              "b": "Head_2",
+              "count": 12
+            },
+            {
+              "a": "Head_2",
+              "b": "Head_3",
+              "count": 13
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmR",
+              "count": 44
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandR_1",
+              "count": 30
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandR_2",
+              "count": 26
+            },
+            {
+              "a": "HandR_2",
+              "b": "ArmR",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "i": 105,
+          "pairs": [
+            {
+              "a": "Head_2",
+              "b": "Head_2",
+              "count": 12
+            },
+            {
+              "a": "Head_2",
+              "b": "Head_3",
+              "count": 13
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_2",
+              "count": 24
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 12
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmR",
+              "count": 33
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandR_1",
+              "count": 23
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandR_2",
+              "count": 19
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_2",
+              "count": 24
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_3",
+              "count": 9
+            }
+          ]
+        },
+        {
+          "i": 108,
+          "pairs": [
+            {
+              "a": "Head_2",
+              "b": "Head_2",
+              "count": 12
+            },
+            {
+              "a": "Head_2",
+              "b": "Head_3",
+              "count": 13
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_2",
+              "count": 19
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 22
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmR",
+              "count": 58
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandR_1",
+              "count": 25
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandR_2",
+              "count": 14
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_2",
+              "count": 3
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_3",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "i": 111,
+          "pairs": [
+            {
+              "a": "Head_2",
+              "b": "Head_2",
+              "count": 12
+            },
+            {
+              "a": "Head_2",
+              "b": "Head_3",
+              "count": 13
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_2",
+              "count": 35
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 34
+            },
+            {
+              "a": "HandR_1",
+              "b": "ShoulderR_1",
+              "count": 48
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmR",
+              "count": 54
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandR_1",
+              "count": 14
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_2",
+              "count": 23
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_3",
+              "count": 29
+            }
+          ]
+        },
+        {
+          "i": 114,
+          "pairs": [
+            {
+              "a": "Head_2",
+              "b": "Head_2",
+              "count": 12
+            },
+            {
+              "a": "Head_2",
+              "b": "Head_3",
+              "count": 13
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_2",
+              "count": 40
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 25
+            },
+            {
+              "a": "HandR_1",
+              "b": "ShoulderR_1",
+              "count": 36
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmR",
+              "count": 32
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_2",
+              "count": 23
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_3",
+              "count": 31
+            },
+            {
+              "a": "HandR_2",
+              "b": "ShoulderR_1",
+              "count": 19
+            }
+          ]
+        },
+        {
+          "i": 117,
+          "pairs": [
+            {
+              "a": "Head_2",
+              "b": "Head_2",
+              "count": 12
+            },
+            {
+              "a": "Head_2",
+              "b": "Head_3",
+              "count": 13
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_2",
+              "count": 47
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 23
+            },
+            {
+              "a": "HandR_1",
+              "b": "ShoulderR_1",
+              "count": 24
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmR",
+              "count": 15
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_2",
+              "count": 31
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_3",
+              "count": 17
+            },
+            {
+              "a": "HandR_2",
+              "b": "ShoulderR_1",
+              "count": 25
+            }
+          ]
+        },
+        {
+          "i": 120,
+          "pairs": [
+            {
+              "a": "Head_2",
+              "b": "Head_2",
+              "count": 12
+            },
+            {
+              "a": "Head_2",
+              "b": "Head_3",
+              "count": 13
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_2",
+              "count": 53
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 23
+            },
+            {
+              "a": "HandR_1",
+              "b": "ShoulderR_1",
+              "count": 24
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmR",
+              "count": 15
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_2",
+              "count": 31
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_3",
+              "count": 18
+            },
+            {
+              "a": "HandR_2",
+              "b": "ShoulderR_1",
+              "count": 25
+            }
+          ]
+        },
+        {
+          "i": 123,
+          "pairs": [
+            {
+              "a": "Head_2",
+              "b": "Head_2",
+              "count": 7
+            },
+            {
+              "a": "Head_2",
+              "b": "Head_3",
+              "count": 11
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_2",
+              "count": 49
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 23
+            },
+            {
+              "a": "HandR_1",
+              "b": "ShoulderR_1",
+              "count": 26
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmR",
+              "count": 15
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_2",
+              "count": 31
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_3",
+              "count": 17
+            },
+            {
+              "a": "HandR_2",
+              "b": "ShoulderR_1",
+              "count": 29
+            }
+          ]
+        },
+        {
+          "i": 126,
+          "pairs": [
+            {
+              "a": "HandR_1",
+              "b": "Torso_2",
+              "count": 40
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 25
+            },
+            {
+              "a": "HandR_1",
+              "b": "ShoulderR_1",
+              "count": 36
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmR",
+              "count": 27
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_2",
+              "count": 21
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_3",
+              "count": 32
+            },
+            {
+              "a": "HandR_2",
+              "b": "ShoulderR_1",
+              "count": 18
+            }
+          ]
+        },
+        {
+          "i": 129,
+          "pairs": [
+            {
+              "a": "HandR_1",
+              "b": "Torso_2",
+              "count": 35
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 32
+            },
+            {
+              "a": "HandR_1",
+              "b": "ShoulderR_1",
+              "count": 41
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmR",
+              "count": 54
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandR_1",
+              "count": 12
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_2",
+              "count": 21
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_3",
+              "count": 29
+            }
+          ]
+        },
+        {
+          "i": 132,
+          "pairs": [
+            {
+              "a": "HandR_1",
+              "b": "Torso_2",
+              "count": 8
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 18
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmR",
+              "count": 56
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandR_1",
+              "count": 27
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandR_2",
+              "count": 4
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_2",
+              "count": 8
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_3",
+              "count": 18
+            }
+          ]
+        },
+        {
+          "i": 135,
+          "pairs": [
+            {
+              "a": "HandR_1",
+              "b": "Torso_2",
+              "count": 17
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 5
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmR",
+              "count": 31
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandR_1",
+              "count": 30
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandR_2",
+              "count": 19
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_2",
+              "count": 14
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_3",
+              "count": 8
+            }
+          ]
+        },
+        {
+          "i": 138,
+          "pairs": [
+            {
+              "a": "HandR_1",
+              "b": "ArmR",
+              "count": 33
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandR_1",
+              "count": 29
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandR_2",
+              "count": 27
+            },
+            {
+              "a": "HandR_2",
+              "b": "ArmR",
+              "count": 12
+            }
+          ]
+        },
+        {
+          "i": 141,
+          "pairs": [
+            {
+              "a": "HandR_1",
+              "b": "HandR_1",
+              "count": 15
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandR_2",
+              "count": 19
+            }
+          ]
+        },
+        {
+          "i": 144,
+          "pairs": [
+            {
+              "a": "HandR_1",
+              "b": "HandR_2",
+              "count": 14
+            }
+          ]
+        }
+      ],
+      "dir": "left",
+      "frames": 181,
+      "contactDistance": 0.030528316581921837,
+      "ikMiss": 0.0055303814625895205,
+      "maxFloor": 0.12037525774433333,
+      "rootTravel": 1.35,
+      "pass": false,
+      "scope": "Native GLB approach and palm-center reach to target torso ray hit; authored walk root, cross-actor triangle edge checks at 20 Hz; no containment/foot-slip audit."
+    },
+    {
+      "cross": [
+        {
+          "i": 93,
+          "pairs": [
+            {
+              "a": "HandR_1",
+              "b": "HandL_1",
+              "count": 16
+            },
+            {
+              "a": "HandR_2",
+              "b": "HandL_1",
+              "count": 31
+            }
+          ]
+        },
+        {
+          "i": 96,
+          "pairs": [
+            {
+              "a": "HandR_1",
+              "b": "HandL_1",
+              "count": 27
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandL_2",
+              "count": 11
+            },
+            {
+              "a": "HandR_2",
+              "b": "HandL_1",
+              "count": 34
+            }
+          ]
+        },
+        {
+          "i": 99,
+          "pairs": [
+            {
+              "a": "HandR_1",
+              "b": "HandL_1",
+              "count": 45
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandL_2",
+              "count": 38
+            },
+            {
+              "a": "HandR_2",
+              "b": "HandL_1",
+              "count": 22
+            },
+            {
+              "a": "HandR_2",
+              "b": "HandL_2",
+              "count": 17
+            }
+          ]
+        },
+        {
+          "i": 102,
+          "pairs": [
+            {
+              "a": "HandR_1",
+              "b": "HandL_1",
+              "count": 31
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandL_2",
+              "count": 43
+            },
+            {
+              "a": "HandR_2",
+              "b": "HandL_1",
+              "count": 41
+            },
+            {
+              "a": "HandR_2",
+              "b": "HandL_2",
+              "count": 29
+            }
+          ]
+        },
+        {
+          "i": 105,
+          "pairs": [
+            {
+              "a": "HandR_1",
+              "b": "ArmL",
+              "count": 13
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandL_1",
+              "count": 39
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandL_2",
+              "count": 22
+            },
+            {
+              "a": "HandR_2",
+              "b": "HandL_2",
+              "count": 15
+            }
+          ]
+        },
+        {
+          "i": 108,
+          "pairs": [
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 5
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmL",
+              "count": 23
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandL_1",
+              "count": 25
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandL_2",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "i": 111,
+          "pairs": [
+            {
+              "a": "HandR_1",
+              "b": "Torso_2",
+              "count": 9
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 31
+            },
+            {
+              "a": "HandR_1",
+              "b": "ShoulderL_1",
+              "count": 8
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmL",
+              "count": 35
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandL_1",
+              "count": 13
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_3",
+              "count": 12
+            }
+          ]
+        },
+        {
+          "i": 114,
+          "pairs": [
+            {
+              "a": "HandR_1",
+              "b": "Torso_2",
+              "count": 26
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 34
+            },
+            {
+              "a": "HandR_1",
+              "b": "ShoulderL_1",
+              "count": 33
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmL",
+              "count": 22
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_3",
+              "count": 19
+            }
+          ]
+        },
+        {
+          "i": 117,
+          "pairs": [
+            {
+              "a": "HandR_1",
+              "b": "Torso_2",
+              "count": 31
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 36
+            },
+            {
+              "a": "HandR_1",
+              "b": "ShoulderL_1",
+              "count": 23
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmL",
+              "count": 26
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_3",
+              "count": 24
+            }
+          ]
+        },
+        {
+          "i": 120,
+          "pairs": [
+            {
+              "a": "HandR_1",
+              "b": "Torso_2",
+              "count": 34
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 36
+            },
+            {
+              "a": "HandR_1",
+              "b": "ShoulderL_1",
+              "count": 27
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmL",
+              "count": 26
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_3",
+              "count": 24
+            }
+          ]
+        },
+        {
+          "i": 123,
+          "pairs": [
+            {
+              "a": "HandR_1",
+              "b": "Torso_2",
+              "count": 31
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 37
+            },
+            {
+              "a": "HandR_1",
+              "b": "ShoulderL_1",
+              "count": 23
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmL",
+              "count": 26
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_3",
+              "count": 23
+            }
+          ]
+        },
+        {
+          "i": 126,
+          "pairs": [
+            {
+              "a": "HandR_1",
+              "b": "Torso_2",
+              "count": 26
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 33
+            },
+            {
+              "a": "HandR_1",
+              "b": "ShoulderL_1",
+              "count": 34
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmL",
+              "count": 26
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_3",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "i": 129,
+          "pairs": [
+            {
+              "a": "HandR_1",
+              "b": "Torso_2",
+              "count": 9
+            },
+            {
+              "a": "HandR_1",
+              "b": "Torso_3",
+              "count": 28
+            },
+            {
+              "a": "HandR_1",
+              "b": "ShoulderL_1",
+              "count": 12
+            },
+            {
+              "a": "HandR_1",
+              "b": "ArmL",
+              "count": 29
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandL_1",
+              "count": 11
+            },
+            {
+              "a": "HandR_2",
+              "b": "Torso_3",
+              "count": 13
+            }
+          ]
+        },
+        {
+          "i": 132,
+          "pairs": [
+            {
+              "a": "HandR_1",
+              "b": "ArmL",
+              "count": 23
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandL_1",
+              "count": 25
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandL_2",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "i": 135,
+          "pairs": [
+            {
+              "a": "HandR_1",
+              "b": "HandL_1",
+              "count": 38
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandL_2",
+              "count": 26
+            },
+            {
+              "a": "HandR_2",
+              "b": "HandL_2",
+              "count": 23
+            }
+          ]
+        },
+        {
+          "i": 138,
+          "pairs": [
+            {
+              "a": "HandR_1",
+              "b": "HandL_1",
+              "count": 35
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandL_2",
+              "count": 44
+            },
+            {
+              "a": "HandR_2",
+              "b": "HandL_1",
+              "count": 25
+            },
+            {
+              "a": "HandR_2",
+              "b": "HandL_2",
+              "count": 27
+            }
+          ]
+        },
+        {
+          "i": 141,
+          "pairs": [
+            {
+              "a": "HandR_1",
+              "b": "HandL_1",
+              "count": 30
+            },
+            {
+              "a": "HandR_1",
+              "b": "HandL_2",
+              "count": 23
+            },
+            {
+              "a": "HandR_2",
+              "b": "HandL_1",
+              "count": 28
+            }
+          ]
+        },
+        {
+          "i": 144,
+          "pairs": [
+            {
+              "a": "HandR_1",
+              "b": "HandL_1",
+              "count": 18
+            },
+            {
+              "a": "HandR_2",
+              "b": "HandL_1",
+              "count": 23
+            }
+          ]
+        }
+      ],
+      "dir": "right",
+      "frames": 181,
+      "contactDistance": 0.03052831492400755,
+      "ikMiss": 0.005530380563796276,
+      "maxFloor": 0.12037525774433311,
+      "rootTravel": 1.35,
+      "pass": false,
+      "scope": "Native GLB approach and palm-center reach to target torso ray hit; authored walk root, cross-actor triangle edge checks at 20 Hz; no containment/foot-slip audit."
+    }
+  ],
+  "browser": "not run this turn; V3.25 browser policy block remains unverified as resolved; JavaScript syntax checked",
+  "limitations": [
+    "separate collision proxy from full-body fall; animated lean before release",
+    "pusher root trajectory authored; foot slip not audited",
+    "two native meshes cross during approach/contact; no full containment or continuous collision audit",
+    "no visual approval; weak and medium visible reaction playback not connected"
+  ],
+  "pass": false
+}

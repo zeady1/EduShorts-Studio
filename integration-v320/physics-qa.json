@@ -1,0 +1,122 @@
+{
+  "version": "3.20-alpha",
+  "reference": "Three.js quaternion keyframe tracks from previously approved assisted recovery, not independent motion capture",
+  "scope": "two-direction screening only",
+  "rate": 1,
+  "parallel": 2,
+  "limits": {
+    "floor": 0.003,
+    "joint": 0.003,
+    "positionJump": 0.003,
+    "rotationJump": 0.01,
+    "settledSpeed": 0.025,
+    "settledAngular": 0.1,
+    "settledTime": 0.3,
+    "speed": 6,
+    "angular": 20,
+    "angleError": 0.035
+  },
+  "rawPass": false,
+  "fullEngineeringPass": false,
+  "visualApproval": false,
+  "results": [
+    {
+      "id": "left0.8",
+      "pass": false,
+      "checks": {
+        "metadata": true,
+        "trace": true,
+        "floor": true,
+        "joints": true,
+        "speed": true,
+        "angular": true,
+        "angles": true,
+        "energy": true,
+        "handoff": false,
+        "noDirectTorsoAssist": true
+      },
+      "finalHeight": 0.10756465047597885,
+      "metrics": {
+        "impulseAssistJ": 0,
+        "actualJ": 82.68752988970759,
+        "assistJ": 0,
+        "peakNm": 0,
+        "workJ": 207.46268539446555,
+        "positiveJ": 229.78681293035382,
+        "peakAcceleration": 3424.685400648605,
+        "depth": 0.0007070982439578849,
+        "gap": 8.60620402611177e-7,
+        "speed": 4.223189068024162,
+        "angular": 12.07233129525562,
+        "angleError": 0.000007787538722978105,
+        "accelerationPeak": {
+          "t": 3.7963541666666667,
+          "part": "handR",
+          "before": [
+            0.36037352681159973,
+            -2.5542895793914795,
+            -0.43207675218582153
+          ],
+          "after": [
+            0.14298123121261597,
+            -0.9877573251724243,
+            0.39270710945129395
+          ],
+          "previousGroundGap": 0.013355501908601068,
+          "groundGap": 0.012141270408948829,
+          "assistNm": 0
+        }
+      },
+      "deltaJ": -67.96411938238259
+    },
+    {
+      "id": "right0.8",
+      "pass": false,
+      "checks": {
+        "metadata": true,
+        "trace": true,
+        "floor": true,
+        "joints": true,
+        "speed": true,
+        "angular": true,
+        "angles": true,
+        "energy": true,
+        "handoff": false,
+        "noDirectTorsoAssist": true
+      },
+      "finalHeight": 0.10757722705602646,
+      "metrics": {
+        "impulseAssistJ": 0,
+        "actualJ": 82.56020726844096,
+        "assistJ": 0,
+        "peakNm": 0,
+        "workJ": 205.33201878787128,
+        "positiveJ": 227.52362736642928,
+        "peakAcceleration": 3666.581924785735,
+        "depth": 0.0007008033690188015,
+        "gap": 0.000009170129854961485,
+        "speed": 4.209450326324329,
+        "angular": 9.927887589587526,
+        "angleError": 0.00005721815879386522,
+        "accelerationPeak": {
+          "t": 3.7078124999999997,
+          "part": "handL",
+          "before": [
+            -0.3619184195995331,
+            -2.5435972213745117,
+            -0.43899112939834595
+          ],
+          "after": [
+            -0.1352214217185974,
+            -0.8288007378578186,
+            0.3702998459339142
+          ],
+          "previousGroundGap": 0.013039164410332635,
+          "groundGap": 0.012039216713083507,
+          "assistNm": 0
+        }
+      },
+      "deltaJ": -67.9320115472746
+    }
+  ]
+}

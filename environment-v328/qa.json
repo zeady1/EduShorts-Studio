@@ -1,0 +1,36 @@
+{
+  "version": "3.28-environment-preview",
+  "scope": "Node Three.js geometry + conservative combined-actor AABBs over exported V3.27 left0.8 frames. Not WebGL render, continuous collision, other motion cases, or runtime Rapier environment collisions.",
+  "assertions": 48,
+  "cases": [
+    {
+      "preset": "studio",
+      "objects": 1,
+      "pass": true,
+      "frames": 420,
+      "margin": 0.15,
+      "minClearance": null,
+      "minFloorEdge": 4.70039439201355,
+      "maxFloorDepth": 5.856451767982662e-09,
+      "failures": []
+    },
+    {
+      "preset": "room",
+      "objects": 10,
+      "pass": true,
+      "frames": 420,
+      "margin": 0.15,
+      "minClearance": 3.0257673978805544,
+      "minFloorEdge": 4.70039439201355,
+      "maxFloorDepth": 5.856451767982662e-09,
+      "failures": []
+    }
+  ],
+  "pass": true,
+  "preservedOriginalFiles": 578,
+  "changedOriginalFiles": [],
+  "visualApprovalInheritedForMotionOnly": true,
+  "browserModuleSyntaxCheck": true,
+  "environmentVisualApproval": false,
+  "runtimeEnvironmentPhysics": false
+}

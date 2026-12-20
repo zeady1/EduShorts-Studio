@@ -1,0 +1,45 @@
+{
+  "version": "3.62-physics-reuse-evaluation",
+  "productionApproved": false,
+  "base": "V3.61",
+  "scope": "Separate optional evaluation module, not linked into production animation or camera.",
+  "dependencies": {
+    "threeRevision": "187",
+    "rapier": "0.21.0",
+    "sourceProjectsExpected": {
+      "dexterity-lab": "Three 0.180.0/Rapier 0.19.3",
+      "stick-steel": "Three ^0.180.0/Rapier ^0.19.0"
+    }
+  },
+  "dexterityLab": {
+    "passed": 5,
+    "failed": 2,
+    "failures": [
+      "thumb motor target",
+      "25 g cube sustained lift"
+    ],
+    "license": "No explicit project license in supplied archive or repository root; third-party notices do not cover original application code. No source copied into candidate.",
+    "limitations": "Reference hand tests only; original robot STL/SRDF and full application not tested."
+  },
+  "stickSteel": {
+    "passed": 9,
+    "failed": 1,
+    "failure": "Joint-limit overshoot: 0.3247859948307468 radians (limit 0.12).",
+    "license": "MIT, retained",
+    "limitations": "Uses four stylized digits, colliders attached to hand rigid body; object grasp can use a fixed joint; no independent dynamic digits or two-human handshake validation."
+  },
+  "geometry": {
+    "testCasesPassed": 2,
+    "gripStates": 201,
+    "measurementsPassed": 4020,
+    "maxLengthError": 4.163336342344337e-17,
+    "maxMirrorError": 0
+  },
+  "skill": {
+    "license": "MIT, retained",
+    "scope": "Visual acceptance guidance, not a physics engine"
+  },
+  "securityScope": "Selected modules and imports inspected, no full supply-chain audit, no network install, no service calls.",
+  "handshakeApproved": false,
+  "videoExported": false
+}

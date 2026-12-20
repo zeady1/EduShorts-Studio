@@ -1,0 +1,126 @@
+{
+  "pass": true,
+  "checks": 350,
+  "presets": [
+    {
+      "preset": "studio",
+      "rounded": 0,
+      "organic": 0,
+      "textured": true,
+      "objects": 1,
+      "maxExcess": 1.4901161138336505e-9
+    },
+    {
+      "preset": "room",
+      "rounded": 5,
+      "organic": 0,
+      "textured": true,
+      "objects": 10,
+      "maxExcess": 9.536743128535363e-8
+    },
+    {
+      "preset": "living-room",
+      "rounded": 14,
+      "organic": 0,
+      "textured": true,
+      "objects": 18,
+      "maxExcess": 2.1457672083613488e-8
+    },
+    {
+      "preset": "bedroom",
+      "rounded": 15,
+      "organic": 0,
+      "textured": true,
+      "objects": 19,
+      "maxExcess": 2.3841858265427618e-8
+    },
+    {
+      "preset": "kitchen",
+      "rounded": 13,
+      "organic": 0,
+      "textured": true,
+      "objects": 17,
+      "maxExcess": 4.768371586472142e-8
+    },
+    {
+      "preset": "office",
+      "rounded": 22,
+      "organic": 0,
+      "textured": true,
+      "objects": 26,
+      "maxExcess": 1.4305114759416426e-8
+    },
+    {
+      "preset": "school",
+      "rounded": 24,
+      "organic": 0,
+      "textured": true,
+      "objects": 28,
+      "maxExcess": 2.3841857821338408e-8
+    },
+    {
+      "preset": "hospital",
+      "rounded": 14,
+      "organic": 0,
+      "textured": true,
+      "objects": 18,
+      "maxExcess": 3.814697269177714e-8
+    },
+    {
+      "preset": "street",
+      "rounded": 17,
+      "organic": 2,
+      "textured": true,
+      "objects": 20,
+      "maxExcess": 4.768371586472142e-8
+    },
+    {
+      "preset": "park",
+      "rounded": 8,
+      "organic": 9,
+      "textured": true,
+      "objects": 18,
+      "maxExcess": 1.1920929132713809e-8
+    },
+    {
+      "preset": "supermarket",
+      "rounded": 26,
+      "organic": 0,
+      "textured": true,
+      "objects": 30,
+      "maxExcess": 4.768371586472142e-8
+    },
+    {
+      "preset": "gym",
+      "rounded": 15,
+      "organic": 0,
+      "textured": true,
+      "objects": 19,
+      "maxExcess": 2.384185793236071e-8
+    },
+    {
+      "preset": "desert",
+      "rounded": 8,
+      "organic": 6,
+      "textured": true,
+      "objects": 15,
+      "maxExcess": 1.907348634588857e-8
+    },
+    {
+      "preset": "factory",
+      "rounded": 14,
+      "organic": 0,
+      "textured": true,
+      "objects": 18,
+      "maxExcess": 2.3841858265427618e-8
+    },
+    {
+      "preset": "lab",
+      "rounded": 14,
+      "organic": 0,
+      "textured": true,
+      "objects": 18,
+      "maxExcess": 2.3841858265427618e-8
+    }
+  ]
+}

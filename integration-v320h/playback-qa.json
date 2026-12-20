@@ -1,0 +1,152 @@
+{
+  "version": "3.20-hybrid",
+  "assertions": 8664,
+  "engine": "0.21.0",
+  "scope": "Exact replay of approved 3.19.8 saved fall and assisted-origin recovery. No runtime recovery torque. Tests are frame-equivalence, sampled proxy limits, new nonadjacent cuboid contact queries, and matching prior saved QA. Proxy contact is additional diagnostic; native mesh/browser not rerun. For six exact recorded states only. Not spontaneous self-powered recovery or arbitrary-pose support.",
+  "cases": [
+    {
+      "id": "left0.6",
+      "mode": "cached-assisted-origin",
+      "frames": 481,
+      "exactLegacyPlayback": true,
+      "prior": {
+        "raw": true,
+        "native": true,
+        "geometry": true,
+        "active": true
+      },
+      "maxDepth": 0.0010005857546859787,
+      "maxGap": 7.46172565949462e-7,
+      "maxSpeed": 2.5024661784749527,
+      "maxAngular": 4.7742070982791684,
+      "maxAcc": 114.10065101743918,
+      "queries": 26754,
+      "overlapFrames": 157,
+      "maxOverlap": 0.016937851905822754,
+      "previousNativeSlip": 0.0009100877682205638,
+      "previousNativeFrames": 480,
+      "pass": true
+    },
+    {
+      "id": "left0.8",
+      "mode": "cached-assisted-origin",
+      "frames": 481,
+      "exactLegacyPlayback": true,
+      "prior": {
+        "raw": true,
+        "native": true,
+        "geometry": true,
+        "active": true
+      },
+      "maxDepth": 0.0010074129012226651,
+      "maxGap": 2.952675494712851e-7,
+      "maxSpeed": 2.936386226243635,
+      "maxAngular": 6.463283732755862,
+      "maxAcc": 129.2647890125567,
+      "queries": 26390,
+      "overlapFrames": 159,
+      "maxOverlap": 0.016855651512742043,
+      "previousNativeSlip": 0.0008283948760810877,
+      "previousNativeFrames": 480,
+      "pass": true
+    },
+    {
+      "id": "left1.05",
+      "mode": "cached-assisted-origin",
+      "frames": 481,
+      "exactLegacyPlayback": true,
+      "prior": {
+        "raw": true,
+        "native": true,
+        "geometry": true,
+        "active": true
+      },
+      "maxDepth": 0.0009984751050992474,
+      "maxGap": 0.000005462037976530299,
+      "maxSpeed": 2.825169661286948,
+      "maxAngular": 7.846597529760789,
+      "maxAcc": 121.23248734976497,
+      "queries": 26117,
+      "overlapFrames": 155,
+      "maxOverlap": 0.01678067445755005,
+      "previousNativeSlip": 0.001405474742358972,
+      "previousNativeFrames": 480,
+      "pass": true
+    },
+    {
+      "id": "right0.6",
+      "mode": "cached-assisted-origin",
+      "frames": 481,
+      "exactLegacyPlayback": true,
+      "prior": {
+        "raw": true,
+        "native": true,
+        "geometry": true,
+        "active": true
+      },
+      "maxDepth": 0.0009974097628956957,
+      "maxGap": 4.357380424756143e-7,
+      "maxSpeed": 2.503814318627672,
+      "maxAngular": 5.095715444804071,
+      "maxAcc": 128.05338334158455,
+      "queries": 26754,
+      "overlapFrames": 157,
+      "maxOverlap": 0.016810361295938492,
+      "previousNativeSlip": 0.0008685401582930248,
+      "previousNativeFrames": 480,
+      "pass": true
+    },
+    {
+      "id": "right0.8",
+      "mode": "cached-assisted-origin",
+      "frames": 481,
+      "exactLegacyPlayback": true,
+      "prior": {
+        "raw": true,
+        "native": true,
+        "geometry": true,
+        "active": true
+      },
+      "maxDepth": 0.0013952780814665833,
+      "maxGap": 3.795957603584626e-7,
+      "maxSpeed": 2.922000740885926,
+      "maxAngular": 6.593254929442729,
+      "maxAcc": 137.38601262925707,
+      "queries": 26390,
+      "overlapFrames": 159,
+      "maxOverlap": 0.01683700457215309,
+      "previousNativeSlip": 0.0006906879842865983,
+      "previousNativeFrames": 480,
+      "pass": true
+    },
+    {
+      "id": "right1.05",
+      "mode": "cached-assisted-origin",
+      "frames": 481,
+      "exactLegacyPlayback": true,
+      "prior": {
+        "raw": true,
+        "native": true,
+        "geometry": true,
+        "active": true
+      },
+      "maxDepth": 0.0013413076707864124,
+      "maxGap": 5.437367866785612e-7,
+      "maxSpeed": 2.9771011871319826,
+      "maxAngular": 7.579494935251944,
+      "maxAcc": 135.11184370443286,
+      "queries": 26117,
+      "overlapFrames": 162,
+      "maxOverlap": 0.016477877274155617,
+      "previousNativeSlip": 0.0006767850405777229,
+      "previousNativeFrames": 480,
+      "pass": true
+    }
+  ],
+  "exactReplayPass": true,
+  "newProxyContactPass": false,
+  "nativeRerun": false,
+  "frontBackTested": false,
+  "fullEngineeringPass": false,
+  "visualApproval": false
+}

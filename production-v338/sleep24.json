@@ -1,0 +1,16 @@
+{
+ "title":"ماذا يحدث لجسمك عندما لا تنام لمدة 24 ساعة؟", "fps":15, "duration":60, "style":"cartoon", "timingStatus":"draft-not-speech-aligned", "shots":[
+ {"id":"01","heading":"24 ساعة بلا نوم","say":"وش يصير لجسمك إذا جلست 24 ساعة بدون نوم؟","preset":"bedroom","clip":"Wave","icon":"clock"},
+ {"id":"02","heading":"ضغط النوم","say":"كل ما طالت فترة صحوتك يزيد ضغط النوم تدريجيا.","preset":"bedroom","clip":"Idle","icon":"battery"},
+ {"id":"03","heading":"الانتباه","say":"بعد ليلة بدون نوم ممكن يصير تركيزك أضعف.","preset":"office","clip":"Idle","icon":"signals"},
+ {"id":"04","heading":"ردة الفعل","say":"حتى ردة فعلك تبطئ وتزيد احتمالية ارتكاب الأخطاء.","preset":"office","clip":"No","icon":"reaction"},
+ {"id":"05","heading":"الذاكرة","say":"وتصير بعض مهام التذكر واتخاذ القرار أصعب من المعتاد.","preset":"office","clip":"Idle","icon":"blocks"},
+ {"id":"06","heading":"المزاج","say":"ممكن تلاحظ إن مزاجك يتغير وتصير أسرع انفعالا.","preset":"room","clip":"No","icon":"mood"},
+ {"id":"07","heading":"النوم الخاطف","say":"والأغرب إن دماغك ممكن يدخل في نوم خاطف.","preset":"studio","clip":"Idle","icon":"signals"},
+ {"id":"08","heading":"ثوانٍ من الغياب","say":"ثواني قليلة تفقد فيها الانتباه بدون ما تحس.","preset":"studio","clip":"Yes","icon":"clock"},
+ {"id":"09","heading":"خطر القيادة","say":"لهذا السبب لا تسوق إذا كنت مرهق ونعسان.","preset":"room","clip":"No","icon":"warning"},
+ {"id":"10","heading":"إحساس مضلل","say":"قد تحس إنك بخير لكن أداءك فعليا يكون أقل.","preset":"office","clip":"Idle","icon":"reaction"},
+ {"id":"11","heading":"الحل: النوم","say":"النوم الكافي هو الأساس لاستعادة الانتباه والأداء الطبيعي.","preset":"bedroom","clip":"Yes","icon":"battery"},
+ {"id":"12","heading":"النوم ضرورة","say":"باختصار النوم مو تضييع وقت هو حاجة أساسية لجسمك.","preset":"bedroom","clip":"ThumbsUp","icon":"clock"}
+ ],"sources":["https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects","https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod3/03.html","https://pubmed.ncbi.nlm.nih.gov/22044791/","https://pmc.ncbi.nlm.nih.gov/articles/PMC10204879/"]
+}

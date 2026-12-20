@@ -1,0 +1,22 @@
+{
+  "cartoon": {
+    "bindings": 74,
+    "preInvalid": 74,
+    "inheritedPass": false,
+    "postErrorM": 5.6408659528595854e-8,
+    "seamM": 1.023765764718958e-7,
+    "layerGapM": 0.004000020416825614,
+    "framingFailures": 0,
+    "armProportionPass": true
+  },
+  "advanced-stickman": {
+    "bindings": 74,
+    "preInvalid": 74,
+    "inheritedPass": false,
+    "postErrorM": 4.6588200168459505e-8,
+    "seamM": 1.0498716701805534e-7,
+    "layerGapM": 0.004000014294878256,
+    "framingFailures": 0,
+    "armProportionPass": true
+  }
+}

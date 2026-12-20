@@ -1,0 +1,99 @@
+{
+  "version": "3.41-illustrated-character-candidate",
+  "status": "PASS_WITH_LIMITATIONS",
+  "base": {
+    "file": "EduShorts-v3.40-character-body-candidate.zip",
+    "files": 787,
+    "modified": []
+  },
+  "rig": {
+    "pass": true,
+    "checks": 8428,
+    "samples": 216,
+    "maxProjectedAnchorGapNDC": 3.87758760817159e-08,
+    "styles": [
+      "cartoon",
+      "advanced-stickman"
+    ],
+    "scope": "Projected joint anchors, finite geometry, texture coordinates and immutable native bones; not physical contacts, pixel seams, or angle coverage."
+  },
+  "regression": {
+    "pass": true,
+    "passed": 9,
+    "total": 9
+  },
+  "renders": {
+    "Cartoon": {
+      "export": {
+        "nonfinite": 0,
+        "framingFailures": 0,
+        "visibleMin": 17,
+        "frames": 288,
+        "duration": 12,
+        "style": "cartoon"
+      },
+      "video": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 540,
+            "height": 960,
+            "avg_frame_rate": "24/1",
+            "nb_frames": "288"
+          }
+        ],
+        "format": {
+          "duration": "12.000000"
+        }
+      }
+    },
+    "Stickman": {
+      "export": {
+        "nonfinite": 0,
+        "framingFailures": 0,
+        "visibleMin": 17,
+        "frames": 288,
+        "duration": 12,
+        "style": "advanced-stickman"
+      },
+      "video": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 540,
+            "height": 960,
+            "avg_frame_rate": "24/1",
+            "nb_frames": "288"
+          }
+        ],
+        "format": {
+          "duration": "12.000000"
+        }
+      }
+    }
+  },
+  "full60s": {
+    "geometryExport": {
+      "nonfinite": 0,
+      "framingFailures": 0,
+      "visibleMin": 17,
+      "frames": 900,
+      "duration": 60,
+      "style": "cartoon"
+    },
+    "render": "BLOCKED: CPU render exceeded execution window after frame 480; no complete MP4 delivered"
+  },
+  "limits": [
+    "front-facing only, no expression switching in current art",
+    "native bone transforms unchanged but visual proportions intentionally changed; contact/grip/physics not validated",
+    "not a Rigby runtime integration",
+    "no new Windows performance measurement",
+    "audio and speech alignment deferred"
+  ]
+}

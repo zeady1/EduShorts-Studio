@@ -1,0 +1,4 @@
+import {spawnSync} from 'node:child_process';
+const tests=[['2D adapter','production-batch/test.mjs'],['media pipeline','production-batch/test-media.mjs'],['legacy camera','story-camera/test.mjs'],['legacy environment','environment-v330/test.mjs','style'],['legacy placement','environment-v330/test-placement.mjs']];
+const results=[];for(const [name,...args] of tests){const r=spawnSync(process.execPath,args,{encoding:'utf8',timeout:120000,maxBuffer:10*1024*1024});let detail;try{detail=JSON.parse(r.stdout);}catch{detail=r.stdout.slice(-1500);}const pass=r.status===0&&!r.error&&detail?.pass!==false;results.push({name,pass,detail,error:r.error?.message||r.stderr||undefined});if(!pass)break;}
+const pass=results.length===tests.length&&results.every(r=>r.pass);console.log(JSON.stringify({pass,results},null,2));if(!pass)process.exitCode=1;

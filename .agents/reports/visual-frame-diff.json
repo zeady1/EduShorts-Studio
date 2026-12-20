@@ -1,0 +1,55 @@
+{
+  "baselineVideoSha256": "03a6b1169b4260b00f6877005be6220a4e8b769372f5c31c1fdc8891b5fbbdea",
+  "postInstallVideoSha256": "03a6b1169b4260b00f6877005be6220a4e8b769372f5c31c1fdc8891b5fbbdea",
+  "videoByteIdentical": true,
+  "frames": [
+    {
+      "frame": "frame-000.jpg",
+      "prePostMeanAbsDiff": 0.0,
+      "prePostRmsDiff": 0.0,
+      "identical": true,
+      "size": [
+        240,
+        426
+      ]
+    },
+    {
+      "frame": "frame-065.jpg",
+      "prePostMeanAbsDiff": 0.0,
+      "prePostRmsDiff": 0.0,
+      "identical": true,
+      "size": [
+        240,
+        426
+      ]
+    },
+    {
+      "frame": "frame-200.jpg",
+      "prePostMeanAbsDiff": 0.0,
+      "prePostRmsDiff": 0.0,
+      "identical": true,
+      "size": [
+        240,
+        426
+      ]
+    },
+    {
+      "frame": "frame-419.jpg",
+      "prePostMeanAbsDiff": 0.0,
+      "prePostRmsDiff": 0.0,
+      "identical": true,
+      "size": [
+        240,
+        426
+      ]
+    }
+  ],
+  "frameComparisonMethod": "PIL ImageChops.difference on pre/post build frames; exact pixel equality",
+  "sampledFrames": [
+    0,
+    65,
+    200,
+    419
+  ],
+  "result": "byte-identical MP4 and pixel-identical sampled frames"
+}

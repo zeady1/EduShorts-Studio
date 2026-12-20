@@ -1,0 +1,1 @@
+V3.14.9 experimental control smoothing. All older files preserved. Run node test-reaction-v3149.mjs then node render-reaction-v3149.mjs --mode=strong --check. Geometry and motion gate unchanged. Actual GLB audit required; offline filter tests are not proof of animation quality. If fails, send QA JSON. No production camera or force changes.

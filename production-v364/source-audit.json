@@ -1,0 +1,1534 @@
+{
+  "archive": "blender-animation skill by aivxer.zip",
+  "sha256": "db1043f944bba1d2ec2f881c30e434636013c918691b86704081b6dfde448c2c",
+  "crc": "PASS",
+  "fileCount": 68,
+  "allPythonParsed": true,
+  "imports": [
+    "PIL",
+    "a_util",
+    "asyncio",
+    "bmesh",
+    "bpy",
+    "bpy_extras.object_utils",
+    "common",
+    "demucs.apply",
+    "demucs.pretrained",
+    "difflib",
+    "edge_tts",
+    "faster_whisper",
+    "gait",
+    "glob",
+    "helpers_b",
+    "hero",
+    "importlib",
+    "itertools",
+    "json",
+    "librosa",
+    "lighting",
+    "math",
+    "mathutils",
+    "mathutils.bvhtree",
+    "mathutils.kdtree",
+    "multiprocessing",
+    "numpy",
+    "os",
+    "pathlib",
+    "people",
+    "props",
+    "props2",
+    "pyloudnorm",
+    "random",
+    "rival",
+    "rival_geo",
+    "scipy",
+    "scipy.ndimage",
+    "scipy.signal",
+    "sets2",
+    "sfxlib",
+    "sky",
+    "soundfile",
+    "stadium",
+    "subprocess",
+    "sys",
+    "tempfile",
+    "time",
+    "toonlib",
+    "toonlib_dev",
+    "torch",
+    "traceback",
+    "vo_lines"
+  ],
+  "files": [
+    {
+      "path": "audio\\analyse_ref.py",
+      "bytes": 5548,
+      "sha256": "93cf80c5b5e1c431008c872da39664f99c301632fb2d9f0b46bff2eb1bb33974",
+      "lines": 110,
+      "imports": [
+        "json",
+        "librosa",
+        "numpy",
+        "sys"
+      ],
+      "review_calls": [
+        {
+          "line": 8,
+          "call": "librosa.load"
+        },
+        {
+          "line": 9,
+          "call": "librosa.load"
+        },
+        {
+          "line": 13,
+          "call": "json.load"
+        },
+        {
+          "line": 106,
+          "call": "open"
+        },
+        {
+          "line": 13,
+          "call": "open"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "audio\\build_music.py",
+      "bytes": 7340,
+      "sha256": "7c4babed8e5b3d32416a3be30bb13d6ade2611f8edcb79f35c32ce5c299d27b6",
+      "lines": 201,
+      "imports": [
+        "numpy",
+        "scipy",
+        "sfxlib",
+        "soundfile"
+      ],
+      "review_calls": [],
+      "syntax": "parsed"
+    },
+    {
+      "path": "audio\\build_sfx.py",
+      "bytes": 12328,
+      "sha256": "8659d294084fa9c119ce97085269ad3be992abcf4f99aaa8940fbf65f68b7e9e",
+      "lines": 249,
+      "imports": [
+        "numpy",
+        "sfxlib",
+        "soundfile"
+      ],
+      "review_calls": [],
+      "syntax": "parsed"
+    },
+    {
+      "path": "audio\\build_vo.py",
+      "bytes": 3427,
+      "sha256": "f835c803afa960e493b0f112e3c8aa387cd3a3fbdff33933dcf4fb2f9e04628f",
+      "lines": 81,
+      "imports": [
+        "asyncio",
+        "edge_tts",
+        "json",
+        "numpy",
+        "os",
+        "soundfile",
+        "subprocess",
+        "sys",
+        "time",
+        "vo_lines"
+      ],
+      "review_calls": [
+        {
+          "line": 28,
+          "call": "subprocess.run"
+        },
+        {
+          "line": 39,
+          "call": "subprocess.run"
+        },
+        {
+          "line": 80,
+          "call": "open"
+        },
+        {
+          "line": 20,
+          "call": "asyncio.run"
+        },
+        {
+          "line": 20,
+          "call": "edge_tts.Communicate(text, VOICE, rate=f'{rate:+d}%', pitch=PITCH).save"
+        },
+        {
+          "line": 20,
+          "call": "edge_tts.Communicate"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "audio\\mix_preview.py",
+      "bytes": 1732,
+      "sha256": "a1ac1762904b4a7250a8173508f48ec9bb6ebdb27189b38e9de9df0b9f22f6d8",
+      "lines": 39,
+      "imports": [
+        "numpy",
+        "pyloudnorm",
+        "scipy.ndimage",
+        "soundfile"
+      ],
+      "review_calls": [],
+      "syntax": "parsed"
+    },
+    {
+      "path": "audio\\separate.py",
+      "bytes": 1034,
+      "sha256": "d3040485e73fcc150f3d23b56fa6310eaa281bd189f2aadb4a3065eb8f6ffd84",
+      "lines": 24,
+      "imports": [
+        "demucs.apply",
+        "demucs.pretrained",
+        "numpy",
+        "os",
+        "scipy.signal",
+        "soundfile",
+        "sys",
+        "torch"
+      ],
+      "review_calls": [
+        {
+          "line": 12,
+          "call": "get_model"
+        },
+        {
+          "line": 13,
+          "call": "m.eval"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "audio\\sfxlib.py",
+      "bytes": 23851,
+      "sha256": "6ef123f8cf95034b230bb8cc39e972002fb29fc8ad1fee92ca728ebf6e4983e9",
+      "lines": 655,
+      "imports": [
+        "numpy",
+        "scipy"
+      ],
+      "review_calls": [],
+      "syntax": "parsed"
+    },
+    {
+      "path": "audio\\SFX_CUES.md",
+      "bytes": 7599,
+      "sha256": "8595d8ead6fbc275f1a61fd28336f4d4fc04d33b9329782319483b54e5fdba22",
+      "lines": 107
+    },
+    {
+      "path": "audio\\sfx_events.py",
+      "bytes": 3749,
+      "sha256": "cb0da05e4673cb3cf4030c30808922b7f768e5ff3d3f799348718ae9a2a94ce4",
+      "lines": 85,
+      "imports": [
+        "json",
+        "librosa",
+        "numpy",
+        "scipy.ndimage",
+        "sys"
+      ],
+      "review_calls": [
+        {
+          "line": 9,
+          "call": "librosa.load"
+        },
+        {
+          "line": 82,
+          "call": "open"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "audio\\transcribe.py",
+      "bytes": 1170,
+      "sha256": "216cd682961519571d113afaa156c6a8022f8912cba107ed897aaca72bd1daaa",
+      "lines": 21,
+      "imports": [
+        "faster_whisper",
+        "json",
+        "soundfile",
+        "sys"
+      ],
+      "review_calls": [
+        {
+          "line": 10,
+          "call": "WhisperModel"
+        },
+        {
+          "line": 21,
+          "call": "open"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "audio\\tts_try.py",
+      "bytes": 816,
+      "sha256": "0ffe5624cc67d7c395d07b462cb2dc3cfb4a33d2923535005c304245b2e517a0",
+      "lines": 22,
+      "imports": [
+        "asyncio",
+        "edge_tts",
+        "os",
+        "subprocess",
+        "sys",
+        "vo_lines"
+      ],
+      "review_calls": [
+        {
+          "line": 14,
+          "call": "edge_tts.Communicate(text, voice, rate=rate, pitch=pitch).save"
+        },
+        {
+          "line": 20,
+          "call": "asyncio.run"
+        },
+        {
+          "line": 21,
+          "call": "subprocess.run"
+        },
+        {
+          "line": 14,
+          "call": "edge_tts.Communicate"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "audio\\voice_asr.py",
+      "bytes": 943,
+      "sha256": "063215ae5cb9359f28db9b2474e0f6d210556a1e1a68af9aee17bcaee439773c",
+      "lines": 20,
+      "imports": [
+        "difflib",
+        "faster_whisper",
+        "glob",
+        "os",
+        "scipy.signal",
+        "soundfile",
+        "sys",
+        "vo_lines"
+      ],
+      "review_calls": [
+        {
+          "line": 8,
+          "call": "WhisperModel"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "audio\\voice_compare.py",
+      "bytes": 1644,
+      "sha256": "1186b5b2e6527ecee243ea16eda379fcdd3e8488775c675a29c37b0e9ea39fd1",
+      "lines": 31,
+      "imports": [
+        "glob",
+        "librosa",
+        "numpy",
+        "os",
+        "sys"
+      ],
+      "review_calls": [
+        {
+          "line": 20,
+          "call": "librosa.load"
+        },
+        {
+          "line": 27,
+          "call": "librosa.load"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "audio\\vo_lines.py",
+      "bytes": 7173,
+      "sha256": "d9a4f90b6037b68acac56bc9da32a75a55115d12c2662c7530bb1051256f165c",
+      "lines": 108,
+      "imports": [
+        "json",
+        "numpy",
+        "scipy.ndimage",
+        "soundfile"
+      ],
+      "review_calls": [
+        {
+          "line": 86,
+          "call": "json.load"
+        },
+        {
+          "line": 86,
+          "call": "open"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "audio\\VO_SCRIPT.md",
+      "bytes": 6391,
+      "sha256": "777a93b6ebfaf49fc78eb9765e33c7a0fea641143da60f208ff6ae64c00da8b5",
+      "lines": 47
+    },
+    {
+      "path": "lib\\char2_preview.py",
+      "bytes": 6022,
+      "sha256": "b005cbd066e8837bfaae9cebe0b77f11a8adcfc08195dcc31b0ac46d24bd965b",
+      "lines": 141,
+      "imports": [
+        "bpy",
+        "hero",
+        "math",
+        "mathutils",
+        "os",
+        "props",
+        "rival",
+        "sys",
+        "time",
+        "toonlib"
+      ],
+      "review_calls": [
+        {
+          "line": 28,
+          "call": "T.reset_scene"
+        },
+        {
+          "line": 93,
+          "call": "bpy.data.objects.remove"
+        },
+        {
+          "line": 132,
+          "call": "bpy.data.objects.remove"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "lib\\fx2d.py",
+      "bytes": 69291,
+      "sha256": "f2ee21dde67d6665523a487f458a0e71c7ea867d9fa9460579846f2344545839",
+      "lines": 1428,
+      "imports": [
+        "PIL",
+        "json",
+        "math",
+        "multiprocessing",
+        "numpy",
+        "os",
+        "scipy",
+        "subprocess",
+        "sys",
+        "time"
+      ],
+      "review_calls": [
+        {
+          "line": 44,
+          "call": "img.save"
+        },
+        {
+          "line": 1222,
+          "call": "im.save"
+        },
+        {
+          "line": 1266,
+          "call": "im.save"
+        },
+        {
+          "line": 1287,
+          "call": "save"
+        },
+        {
+          "line": 1359,
+          "call": "sheet.save"
+        },
+        {
+          "line": 1387,
+          "call": "sheet.save"
+        },
+        {
+          "line": 51,
+          "call": "subprocess.run"
+        },
+        {
+          "line": 313,
+          "call": "open"
+        },
+        {
+          "line": 333,
+          "call": "sheet.save"
+        },
+        {
+          "line": 513,
+          "call": "json.load"
+        },
+        {
+          "line": 1185,
+          "call": "Image.open(view).convert('RGB').resize"
+        },
+        {
+          "line": 1335,
+          "call": "Image.open(bg).convert('RGB').resize"
+        },
+        {
+          "line": 1343,
+          "call": "Image.open(os.path.join(d, '%04d.png' % (k + 1))).convert"
+        },
+        {
+          "line": 1373,
+          "call": "Image.open(os.path.join(d, '%04d.png' % (i + 1))).convert"
+        },
+        {
+          "line": 513,
+          "call": "open"
+        },
+        {
+          "line": 1185,
+          "call": "Image.open(view).convert"
+        },
+        {
+          "line": 1335,
+          "call": "Image.open(bg).convert"
+        },
+        {
+          "line": 1343,
+          "call": "Image.open"
+        },
+        {
+          "line": 1373,
+          "call": "Image.open"
+        },
+        {
+          "line": 1185,
+          "call": "Image.open"
+        },
+        {
+          "line": 1335,
+          "call": "Image.open"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "lib\\gait.py",
+      "bytes": 9000,
+      "sha256": "3d3b4d681d01f5fb5b1dc02458bfe2e9c408fe3682b54698d2089ac9cd42c126",
+      "lines": 176,
+      "imports": [
+        "bpy",
+        "math",
+        "mathutils"
+      ],
+      "review_calls": [],
+      "syntax": "parsed"
+    },
+    {
+      "path": "lib\\hero.py",
+      "bytes": 116133,
+      "sha256": "417820cd75e6d4a0fde0dd40a3d1f619d1f5b6093e619cf64885cfbcdbc10c26",
+      "lines": 2493,
+      "imports": [
+        "bmesh",
+        "bpy",
+        "gait",
+        "math",
+        "mathutils",
+        "mathutils.bvhtree",
+        "mathutils.kdtree",
+        "numpy",
+        "os",
+        "random",
+        "sys",
+        "toonlib"
+      ],
+      "review_calls": [
+        {
+          "line": 561,
+          "call": "bpy.data.meshes.remove"
+        },
+        {
+          "line": 941,
+          "call": "bpy.data.objects.remove"
+        },
+        {
+          "line": 55,
+          "call": "c.objects.unlink"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "lib\\hero_NOTES.md",
+      "bytes": 6337,
+      "sha256": "e57f0fdbb6893414d5047303697780307c374086ba6a0b5279bafcd496d78d29",
+      "lines": 79
+    },
+    {
+      "path": "lib\\hero_preview.py",
+      "bytes": 4153,
+      "sha256": "0c3cae91137fd5cd30a1e067924daa9341e5bad170f6f0fa8aed296d342ed413",
+      "lines": 98,
+      "imports": [
+        "bpy",
+        "hero",
+        "math",
+        "mathutils",
+        "os",
+        "sys",
+        "time",
+        "toonlib",
+        "toonlib_dev"
+      ],
+      "review_calls": [
+        {
+          "line": 24,
+          "call": "T.reset_scene"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "lib\\lighting.py",
+      "bytes": 23000,
+      "sha256": "a944a9b7fd115b412f0172118164b81b10e389999d4b1c8b909cab61e4a35cda",
+      "lines": 447,
+      "imports": [
+        "bpy",
+        "bpy_extras.object_utils",
+        "math",
+        "mathutils",
+        "toonlib"
+      ],
+      "review_calls": [
+        {
+          "line": 264,
+          "call": "bpy.data.node_groups.remove"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "lib\\lighting_NOTES.md",
+      "bytes": 5667,
+      "sha256": "d8735cc0f424e14402787d21f179379495996bc85bba9969b4ef3a78a880fcb8",
+      "lines": 43
+    },
+    {
+      "path": "lib\\lookdev_preview.py",
+      "bytes": 13793,
+      "sha256": "0ea8c7733eca9e22db9c81852826e77266aa04f78b9e59ab0cd0f5cde9be4566",
+      "lines": 256,
+      "imports": [
+        "bpy",
+        "importlib",
+        "lighting",
+        "math",
+        "mathutils",
+        "os",
+        "sys",
+        "time",
+        "toonlib",
+        "toonlib_dev",
+        "traceback"
+      ],
+      "review_calls": [
+        {
+          "line": 155,
+          "call": "T.reset_scene"
+        },
+        {
+          "line": 207,
+          "call": "T.reset_scene"
+        },
+        {
+          "line": 170,
+          "call": "eval"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "lib\\people.py",
+      "bytes": 92319,
+      "sha256": "0b7830a0cec1375c140782f2f19dad2dad7bc2c7013036dc935a07b6df1d5a28",
+      "lines": 2095,
+      "imports": [
+        "bmesh",
+        "bpy",
+        "itertools",
+        "math",
+        "mathutils",
+        "mathutils.bvhtree",
+        "numpy",
+        "random",
+        "time",
+        "toonlib"
+      ],
+      "review_calls": [
+        {
+          "line": 1648,
+          "call": "bpy.data.armatures.remove"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "lib\\people_NOTES.md",
+      "bytes": 5192,
+      "sha256": "5cbe89d5770ee927356549bb4e556b8ce5588ea895241f2945172da70339bde4",
+      "lines": 79
+    },
+    {
+      "path": "lib\\people_preview.py",
+      "bytes": 4471,
+      "sha256": "9aadae9be094fea5080d618f7c402d8048cc047c787910c22b9cd3a398ca6f55",
+      "lines": 111,
+      "imports": [
+        "bpy",
+        "math",
+        "os",
+        "people",
+        "sys",
+        "time",
+        "toonlib"
+      ],
+      "review_calls": [
+        {
+          "line": 17,
+          "call": "T.reset_scene"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "lib\\props.py",
+      "bytes": 28006,
+      "sha256": "c9794b2ac0afc1aff80dcbba6f00e84df70817f638c36648bed577c2a8e17cbc",
+      "lines": 621,
+      "imports": [
+        "bmesh",
+        "bpy",
+        "math",
+        "mathutils",
+        "numpy",
+        "rival_geo",
+        "toonlib"
+      ],
+      "review_calls": [
+        {
+          "line": 513,
+          "call": "bpy.data.objects.remove"
+        },
+        {
+          "line": 514,
+          "call": "bpy.data.curves.remove"
+        },
+        {
+          "line": 517,
+          "call": "bpy.data.meshes.remove"
+        },
+        {
+          "line": 97,
+          "call": "bpy.data.images.remove"
+        },
+        {
+          "line": 506,
+          "call": "bpy.data.fonts.load"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "lib\\props2.py",
+      "bytes": 36770,
+      "sha256": "a5527f323b56c4dfd948d5f84cb75298057ef32e5a4a68f144541c442c26af08",
+      "lines": 741,
+      "imports": [
+        "bmesh",
+        "bpy",
+        "math",
+        "mathutils",
+        "numpy",
+        "os",
+        "props",
+        "rival_geo",
+        "toonlib"
+      ],
+      "review_calls": [
+        {
+          "line": 699,
+          "call": "bpy.data.images.load"
+        },
+        {
+          "line": 57,
+          "call": "bpy.data.images.load"
+        },
+        {
+          "line": 84,
+          "call": "bpy.data.images.load"
+        },
+        {
+          "line": 235,
+          "call": "c.objects.unlink"
+        },
+        {
+          "line": 276,
+          "call": "c.objects.unlink"
+        },
+        {
+          "line": 712,
+          "call": "c.objects.unlink"
+        },
+        {
+          "line": 499,
+          "call": "c.objects.unlink"
+        },
+        {
+          "line": 508,
+          "call": "c.objects.unlink"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "lib\\props2_NOTES.md",
+      "bytes": 4325,
+      "sha256": "9d8774ef18f050481bf30aa6b4f078491c169eeb39719f744912fe9dc83f459b",
+      "lines": 48
+    },
+    {
+      "path": "lib\\props2_preview.py",
+      "bytes": 3429,
+      "sha256": "fff8ad201b9b009bcda8d8dd7d4d8f084858c4e257fa6a473e6c98bc1f24957c",
+      "lines": 69,
+      "imports": [
+        "bpy",
+        "math",
+        "os",
+        "props2",
+        "sys",
+        "time",
+        "toonlib"
+      ],
+      "review_calls": [
+        {
+          "line": 17,
+          "call": "T.reset_scene"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "lib\\rival.py",
+      "bytes": 79428,
+      "sha256": "da0812ed9881c59f958a9fe62a81b63195ec7c2488262c9a190a60c061db0450",
+      "lines": 1712,
+      "imports": [
+        "bmesh",
+        "bpy",
+        "gait",
+        "math",
+        "mathutils",
+        "numpy",
+        "rival_geo",
+        "toonlib"
+      ],
+      "review_calls": [
+        {
+          "line": 372,
+          "call": "bpy.data.objects.remove"
+        },
+        {
+          "line": 373,
+          "call": "bpy.data.metaballs.remove"
+        },
+        {
+          "line": 903,
+          "call": "bpy.data.objects.remove"
+        },
+        {
+          "line": 904,
+          "call": "bpy.data.metaballs.remove"
+        },
+        {
+          "line": 912,
+          "call": "bpy.data.meshes.remove"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "lib\\rival_geo.py",
+      "bytes": 16315,
+      "sha256": "d4572f8b99b7744b7299f59bff4a1942030bcdf395ba5d8ebf343fee4236d2da",
+      "lines": 491,
+      "imports": [
+        "bmesh",
+        "bpy",
+        "math",
+        "mathutils",
+        "mathutils.bvhtree",
+        "mathutils.kdtree",
+        "numpy",
+        "toonlib"
+      ],
+      "review_calls": [],
+      "syntax": "parsed"
+    },
+    {
+      "path": "lib\\rival_NOTES.md",
+      "bytes": 5483,
+      "sha256": "100e783aea5e080cf6df5558eb8ccc955a98b291d075a55c1481d5ed5b233670",
+      "lines": 75
+    },
+    {
+      "path": "lib\\rival_preview.py",
+      "bytes": 4412,
+      "sha256": "5877e390dad34eecc4825aa4db44799776a201ca5e3b39bc656b8bb9a85ff16f",
+      "lines": 108,
+      "imports": [
+        "bpy",
+        "math",
+        "mathutils",
+        "numpy",
+        "os",
+        "props",
+        "rival",
+        "rival_geo",
+        "sys",
+        "time",
+        "toonlib"
+      ],
+      "review_calls": [
+        {
+          "line": 22,
+          "call": "T.reset_scene"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "lib\\sets2.py",
+      "bytes": 60263,
+      "sha256": "f0341dafd99f6e46e6a4b25f6aeab3112d80efde87451932469ce24958117a63",
+      "lines": 1255,
+      "imports": [
+        "bmesh",
+        "bpy",
+        "lighting",
+        "math",
+        "mathutils",
+        "os",
+        "random",
+        "sky",
+        "stadium",
+        "toonlib"
+      ],
+      "review_calls": [
+        {
+          "line": 39,
+          "call": "c.objects.unlink"
+        },
+        {
+          "line": 1183,
+          "call": "bpy.data.objects.remove"
+        },
+        {
+          "line": 1225,
+          "call": "bpy.data.objects.remove"
+        },
+        {
+          "line": 666,
+          "call": "bpy.data.objects.remove"
+        },
+        {
+          "line": 59,
+          "call": "bpy.data.fonts.load"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "lib\\sets2_NOTES.md",
+      "bytes": 7129,
+      "sha256": "daaa4a9a8a1bb6886021d15bd85f1cf5441daa43313f4377c46a238d93571a37",
+      "lines": 77
+    },
+    {
+      "path": "lib\\sets2_preview.py",
+      "bytes": 7316,
+      "sha256": "c1b0f827805dace1379253579b8de7f4d3809a9cf7b4295ee1b1c3bf1c5f5b8e",
+      "lines": 143,
+      "imports": [
+        "bpy",
+        "lighting",
+        "math",
+        "os",
+        "sets2",
+        "sky",
+        "stadium",
+        "sys",
+        "time",
+        "toonlib"
+      ],
+      "review_calls": [
+        {
+          "line": 44,
+          "call": "T.reset_scene"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "lib\\sky.py",
+      "bytes": 59824,
+      "sha256": "698d3a407d74b0127c2d775472f1847ea35d045b94662427ba5db1ee79e02546",
+      "lines": 1247,
+      "imports": [
+        "bmesh",
+        "bpy",
+        "math",
+        "mathutils",
+        "random",
+        "toonlib"
+      ],
+      "review_calls": [
+        {
+          "line": 942,
+          "call": "bpy.data.objects.remove"
+        },
+        {
+          "line": 943,
+          "call": "bpy.data.metaballs.remove"
+        },
+        {
+          "line": 337,
+          "call": "bpy.data.fonts.load"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "lib\\sky_NOTES.md",
+      "bytes": 2287,
+      "sha256": "081ae6ebb3499a4e4135024e972edbe07391d7e71888a64af1849502f254e8b7",
+      "lines": 34
+    },
+    {
+      "path": "lib\\sky_preview.py",
+      "bytes": 1330,
+      "sha256": "8c7db4961205edb17b115f3fb494bbe9a4928926646e81852ac06aa6a80361b9",
+      "lines": 36,
+      "imports": [
+        "bpy",
+        "os",
+        "sky",
+        "sys",
+        "time",
+        "toonlib"
+      ],
+      "review_calls": [
+        {
+          "line": 13,
+          "call": "T.reset_scene"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "lib\\stadium.py",
+      "bytes": 80249,
+      "sha256": "77ca41955c23502c96cfa9015cba4adeacfef50b3beb5542910473e9e19b0902",
+      "lines": 1864,
+      "imports": [
+        "bmesh",
+        "bpy",
+        "math",
+        "mathutils",
+        "numpy",
+        "os",
+        "random",
+        "toonlib"
+      ],
+      "review_calls": [
+        {
+          "line": 253,
+          "call": "c.objects.unlink"
+        },
+        {
+          "line": 1057,
+          "call": "bpy.data.fonts.load"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "lib\\stadium_NOTES.md",
+      "bytes": 2789,
+      "sha256": "b9b8440c5dea89ce40c54dc6c0661387f10c2ad43f3f437144a1772cf1b1cfb5",
+      "lines": 31
+    },
+    {
+      "path": "lib\\stadium_preview.py",
+      "bytes": 1824,
+      "sha256": "1ef643c66661828e7eb2c1581774cafdff5507e2a60989cd3109388f4ec7e1ba",
+      "lines": 43,
+      "imports": [
+        "bpy",
+        "math",
+        "os",
+        "stadium",
+        "sys",
+        "time",
+        "toonlib"
+      ],
+      "review_calls": [
+        {
+          "line": 13,
+          "call": "T.reset_scene"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "lib\\toonlib.py",
+      "bytes": 29817,
+      "sha256": "643034f24249017a4b0a127276d5868ccd9982b2c05e360f6fb40d93aa9c60a9",
+      "lines": 650,
+      "imports": [
+        "bmesh",
+        "bpy",
+        "lighting",
+        "math",
+        "mathutils",
+        "random"
+      ],
+      "review_calls": [
+        {
+          "line": 18,
+          "call": "bpy.data.objects.remove"
+        },
+        {
+          "line": 20,
+          "call": "bpy.data.collections.remove"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "lib\\toonlib_smoke.py",
+      "bytes": 2875,
+      "sha256": "5f547b7ded66ee4991d1e9d2bbbd3d8f819c7338d65dd6218ed9a6c42a6b00ff",
+      "lines": 53,
+      "imports": [
+        "bmesh",
+        "bpy",
+        "math",
+        "os",
+        "sys",
+        "tempfile",
+        "toonlib",
+        "toonlib_dev"
+      ],
+      "review_calls": [
+        {
+          "line": 13,
+          "call": "T.reset_scene"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "shots2\\a_util.py",
+      "bytes": 5082,
+      "sha256": "e01371f77582610c6792345f3a5de4b51da71c91e4f8b675c75e6213a05d28d3",
+      "lines": 143,
+      "imports": [
+        "bpy",
+        "math",
+        "mathutils",
+        "os",
+        "toonlib"
+      ],
+      "review_calls": [
+        {
+          "line": 90,
+          "call": "nt.nodes.remove"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "shots2\\common.py",
+      "bytes": 7997,
+      "sha256": "adbabfcfa321554be3220a99e399d6220934a62cf6a6960afac4d74d93fc670d",
+      "lines": 188,
+      "imports": [
+        "bpy",
+        "lighting",
+        "math",
+        "mathutils",
+        "os",
+        "sets2",
+        "sys",
+        "time",
+        "toonlib"
+      ],
+      "review_calls": [
+        {
+          "line": 51,
+          "call": "T.reset_scene"
+        },
+        {
+          "line": 159,
+          "call": "bpy.ops.wm.save_as_mainfile"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "shots2\\d_common.py",
+      "bytes": 6479,
+      "sha256": "fc09b1cd2b079eb58b3334007019e37dfd78bd309671e030ab69e4bd2a7a56ee",
+      "lines": 148,
+      "imports": [
+        "common",
+        "people",
+        "sets2",
+        "sky",
+        "stadium"
+      ],
+      "review_calls": [],
+      "syntax": "parsed"
+    },
+    {
+      "path": "shots2\\helpers_b.py",
+      "bytes": 14623,
+      "sha256": "1b15037cce65a230eb1029eda048e4bac8361a89c029ddbf13ba8eb92b0622b1",
+      "lines": 360,
+      "imports": [
+        "bmesh",
+        "bpy",
+        "math",
+        "mathutils",
+        "numpy",
+        "random",
+        "toonlib"
+      ],
+      "review_calls": [
+        {
+          "line": 308,
+          "call": "bpy.app.handlers.frame_change_pre.remove"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "shots2\\s01.py",
+      "bytes": 2974,
+      "sha256": "4d05782883a35cc393f682e7f08bf8e1aeb25fdb951f19973335f69afadfc17f",
+      "lines": 83,
+      "imports": [
+        "a_util",
+        "common",
+        "os",
+        "props",
+        "rival",
+        "sky",
+        "stadium",
+        "sys"
+      ],
+      "review_calls": [],
+      "syntax": "parsed"
+    },
+    {
+      "path": "shots2\\s02.py",
+      "bytes": 2245,
+      "sha256": "5127ef77062d92a9c170e621a885c63aea364101cdc896c21d412c8d25412c18",
+      "lines": 43,
+      "imports": [
+        "a_util",
+        "common",
+        "hero",
+        "os",
+        "props",
+        "rival",
+        "sky",
+        "stadium",
+        "sys"
+      ],
+      "review_calls": [],
+      "syntax": "parsed"
+    },
+    {
+      "path": "shots2\\s03.py",
+      "bytes": 2208,
+      "sha256": "846574daed0e5edb01a6d45d31565c780d552b4987111821f977efcccb730141",
+      "lines": 52,
+      "imports": [
+        "a_util",
+        "common",
+        "hero",
+        "os",
+        "sky",
+        "stadium",
+        "sys"
+      ],
+      "review_calls": [],
+      "syntax": "parsed"
+    },
+    {
+      "path": "shots2\\s04.py",
+      "bytes": 6660,
+      "sha256": "3a00046d94c7bdcb34ae5c24333cf140dee5f96cd6c157077feb78c7d6b04f5c",
+      "lines": 141,
+      "imports": [
+        "a_util",
+        "bpy_extras.object_utils",
+        "common",
+        "hero",
+        "os",
+        "props",
+        "props2",
+        "rival",
+        "sky",
+        "stadium",
+        "sys"
+      ],
+      "review_calls": [],
+      "syntax": "parsed"
+    },
+    {
+      "path": "shots2\\s05.py",
+      "bytes": 1505,
+      "sha256": "4bc1a6bbbbf74752e3f8d381e06e9bf3af36734645da668c5405a6eb17228d59",
+      "lines": 33,
+      "imports": [
+        "a_util",
+        "common",
+        "os",
+        "props",
+        "rival",
+        "sky",
+        "stadium",
+        "sys"
+      ],
+      "review_calls": [],
+      "syntax": "parsed"
+    },
+    {
+      "path": "shots2\\s06.py",
+      "bytes": 2562,
+      "sha256": "a6cae7f1eb8fb6b0a76271bb33abdc4fd8e3f5afdfab473d0429337ab9309512",
+      "lines": 51,
+      "imports": [
+        "a_util",
+        "common",
+        "hero",
+        "os",
+        "props2",
+        "rival",
+        "sky",
+        "stadium",
+        "sys"
+      ],
+      "review_calls": [],
+      "syntax": "parsed"
+    },
+    {
+      "path": "shots2\\s07.py",
+      "bytes": 1558,
+      "sha256": "513adc6dd161c4c6a78f194755d6f6c10f99763252aa1c1384e3f49d3ec3e10b",
+      "lines": 31,
+      "imports": [
+        "a_util",
+        "common",
+        "hero",
+        "os",
+        "sky",
+        "stadium",
+        "sys"
+      ],
+      "review_calls": [],
+      "syntax": "parsed"
+    },
+    {
+      "path": "shots2\\s08.py",
+      "bytes": 2620,
+      "sha256": "4b225d20838e897ae430e288cc380c17414f7541d9b427876cf9982d2c60c8be",
+      "lines": 64,
+      "imports": [
+        "a_util",
+        "common",
+        "hero",
+        "os",
+        "props2",
+        "sky",
+        "stadium",
+        "sys"
+      ],
+      "review_calls": [],
+      "syntax": "parsed"
+    },
+    {
+      "path": "shots2\\s09.py",
+      "bytes": 2686,
+      "sha256": "fbcfcdfa5004e2183c3e544bcb7cc392ee4f10608632b448b5460adf2d8da926",
+      "lines": 57,
+      "imports": [
+        "a_util",
+        "common",
+        "hero",
+        "os",
+        "props2",
+        "sky",
+        "stadium",
+        "sys"
+      ],
+      "review_calls": [],
+      "syntax": "parsed"
+    },
+    {
+      "path": "shots2\\s10.py",
+      "bytes": 1645,
+      "sha256": "02868dc34a20babdef49171d3008f32e577869641d1634e98e086aa6dac8c9f1",
+      "lines": 33,
+      "imports": [
+        "common",
+        "helpers_b",
+        "os",
+        "sky",
+        "stadium",
+        "sys"
+      ],
+      "review_calls": [],
+      "syntax": "parsed"
+    },
+    {
+      "path": "shots2\\s11.py",
+      "bytes": 1469,
+      "sha256": "90875a34ad79becd62de269fee4d90508e8f748c9a212f604b65ab2d64389084",
+      "lines": 27,
+      "imports": [
+        "common",
+        "helpers_b",
+        "os",
+        "sky",
+        "stadium",
+        "sys"
+      ],
+      "review_calls": [],
+      "syntax": "parsed"
+    },
+    {
+      "path": "shots2\\s12.py",
+      "bytes": 1580,
+      "sha256": "8c9c0ccfe060a84b49f5d8cd04ffbc8a4d7b951c6967b3edcf51d182652073f4",
+      "lines": 35,
+      "imports": [
+        "common",
+        "helpers_b",
+        "hero",
+        "os",
+        "sky",
+        "stadium",
+        "sys"
+      ],
+      "review_calls": [],
+      "syntax": "parsed"
+    },
+    {
+      "path": "shots2\\s13.py",
+      "bytes": 1790,
+      "sha256": "16090af33410d25ef6f9b8e31bb1ac2f34a6701f723af3f8fcc08755031eadc3",
+      "lines": 40,
+      "imports": [
+        "common",
+        "helpers_b",
+        "hero",
+        "os",
+        "sky",
+        "stadium",
+        "sys"
+      ],
+      "review_calls": [],
+      "syntax": "parsed"
+    },
+    {
+      "path": "tools\\assemble_v7.py",
+      "bytes": 2849,
+      "sha256": "e7573fa0f498a02c3523b025d9aef61054a01c73a524054f91237751b1bd7048",
+      "lines": 46,
+      "imports": [
+        "glob",
+        "os",
+        "pathlib",
+        "subprocess"
+      ],
+      "review_calls": [
+        {
+          "line": 13,
+          "call": "lst.write_text"
+        },
+        {
+          "line": 31,
+          "call": "subprocess.run"
+        },
+        {
+          "line": 34,
+          "call": "subprocess.run"
+        },
+        {
+          "line": 41,
+          "call": "subprocess.run"
+        }
+      ],
+      "syntax": "parsed"
+    },
+    {
+      "path": "tools\\sfx_v6.py",
+      "bytes": 5720,
+      "sha256": "b32b8f29b06651a03101ea0cfd5a721a91efa2a47e8f9aeee247994ed37f65d3",
+      "lines": 136,
+      "imports": [
+        "numpy",
+        "scipy",
+        "soundfile",
+        "sys"
+      ],
+      "review_calls": [],
+      "syntax": "parsed"
+    },
+    {
+      "path": "tools\\SHOTLIST2.md",
+      "bytes": 6821,
+      "sha256": "ca7c5620102a5be8b7872309f15cf8a6b5127c8df492858a9ecf3e336a0fb1f8",
+      "lines": 97
+    },
+    {
+      "path": "tools\\STYLE_SPEC.md",
+      "bytes": 6225,
+      "sha256": "cb39db2862647ffb1a8937613f1bc70e97aadd4571427983867ea0fc85969a4b",
+      "lines": 80
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 7575,
+      "sha256": "34ac47b2d6fdd63ba8554d4a98c5de5492338dbcbe8eb89dc56a74d43a77c3dd",
+      "lines": 86
+    }
+  ],
+  "licenseFiles": [],
+  "securityScope": "All entries decoded and all Python parsed; static review of imports and sensitive calls, no execution of original code, no full supply-chain or dynamic security audit."
+}

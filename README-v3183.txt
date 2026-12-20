@@ -1,0 +1,1 @@
+V3.18.3 experimental contact solver. Run node test-ragdoll-v3183.mjs then node run-ragdoll-v3183.mjs. Report ragdoll-v3183-qa.json beside runner. Original cuboids and 3mm gates preserved. Predictive unilateral floor impulses supplement Rapier; motors are bounded damping, not animation. No native skin or recovery yet. Prior files unchanged. Runtime verification required.

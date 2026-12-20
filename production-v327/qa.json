@@ -1,0 +1,93 @@
+{
+  "version": "3.27-collision-candidate",
+  "scope": "Cross-actor sampled edge crossing audit only; authored reach and retreat using two-bone IK; visible hand surface proximity is not physical contact. Not full receiver regression, mesh containment, pusher foot slip, or browser visual certification.",
+  "changes": [
+    "Rear-side torso target",
+    "Mirrored active arm selection",
+    "Adjusted approach and withdrawal clearance",
+    "Palm surface offset and final floor correction"
+  ],
+  "cases": [
+    {
+      "id": "left0.6",
+      "source": "contact-triggered-calibrated-fall",
+      "approachFrames": 121,
+      "approachCrossFrames": 0,
+      "sequenceSamples": 270,
+      "sequenceCrossFrames": 0,
+      "surfaceGap": 0.0061848718578021,
+      "maxApproachFloorDepth": 7.322009665244877e-11,
+      "pass": true,
+      "detail": "cross-left0.6.json"
+    },
+    {
+      "id": "left0.8",
+      "source": "measured-proxy-impact",
+      "approachFrames": 121,
+      "approachCrossFrames": 0,
+      "sequenceSamples": 270,
+      "sequenceCrossFrames": 0,
+      "surfaceGap": 0.0061848718578021,
+      "maxApproachFloorDepth": 7.322009665244877e-11,
+      "pass": true,
+      "detail": "cross-left0.8.json"
+    },
+    {
+      "id": "left1.05",
+      "source": "measured-proxy-impact",
+      "approachFrames": 121,
+      "approachCrossFrames": 0,
+      "sequenceSamples": 270,
+      "sequenceCrossFrames": 0,
+      "surfaceGap": 0.0061848718578021,
+      "maxApproachFloorDepth": 7.322009665244877e-11,
+      "pass": true,
+      "detail": "cross-left1.05.json"
+    },
+    {
+      "id": "right0.6",
+      "source": "contact-triggered-calibrated-fall",
+      "approachFrames": 121,
+      "approachCrossFrames": 0,
+      "sequenceSamples": 270,
+      "sequenceCrossFrames": 0,
+      "surfaceGap": 0.006223664897516154,
+      "maxApproachFloorDepth": 1.6167400751498917e-10,
+      "pass": true,
+      "detail": "cross-right0.6.json"
+    },
+    {
+      "id": "right0.8",
+      "source": "measured-proxy-impact",
+      "approachFrames": 121,
+      "approachCrossFrames": 0,
+      "sequenceSamples": 270,
+      "sequenceCrossFrames": 0,
+      "surfaceGap": 0.006223664897516154,
+      "maxApproachFloorDepth": 1.6167400751498917e-10,
+      "pass": true,
+      "detail": "cross-right0.8.json"
+    },
+    {
+      "id": "right1.05",
+      "source": "measured-proxy-impact",
+      "approachFrames": 121,
+      "approachCrossFrames": 0,
+      "sequenceSamples": 270,
+      "sequenceCrossFrames": 0,
+      "surfaceGap": 0.006223664897516154,
+      "maxApproachFloorDepth": 1.6167400751498917e-10,
+      "pass": true,
+      "detail": "cross-right1.05.json"
+    }
+  ],
+  "completeCases": 6,
+  "pendingCases": [],
+  "fullRegression": "Six full test processes exceeded time limit; no results accepted. Cross-only matrix separately run.",
+  "visual": "Chromium headless smoke attempt had EGL initialization errors and timed out; scene not visually checked.",
+  "preservedFiles": 564,
+  "changedOriginalFiles": [],
+  "approved": false,
+  "crossOnlyPass": true,
+  "totalCrossSamples": 2346
+}

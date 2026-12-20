@@ -1,0 +1,1024 @@
+{
+  "kind": "sit",
+  "mode": "low",
+  "search": "v356-targeted",
+  "plan": {
+    "back": 0.2,
+    "pitch": 0.13,
+    "lean": 0.18,
+    "front": 0.1,
+    "armAngle": 0.5,
+    "kneeSpread": 0.2,
+    "armSpread": 0.7,
+    "wristLift": 0.45,
+    "leanSeat": -0.015,
+    "drop": 0.3205908203125,
+    "gap": 0.001991269521104233,
+    "audit": {
+      "pass": false,
+      "finite": true,
+      "coverage": true,
+      "physical": 12,
+      "seatedFrames": 163,
+      "missingSeatFrames": 0,
+      "maxJointSpeed": 0.8957708120211446,
+      "maxFloorDepth": 0,
+      "maxFootDrift": 8.311521172188538e-9,
+      "maxAnkleError": 0.0000063311757737570735,
+      "maxKneeFlex": 1.9908008330344185,
+      "maxRootError": 4.47545209131181e-16,
+      "maxBalanceOffset": 0.07441027829649172,
+      "maxSeatGap": 0.004284361647010515,
+      "maxSeatPenetration": 0.016090893316028088,
+      "chairCollisionFrames": 12,
+      "crossingFrames": 0
+    },
+    "candidates": 72,
+    "fineChecked": 4,
+    "fineSampleRate": 60
+  },
+  "frames": 108,
+  "failedFrames": 2,
+  "samples": [
+    {
+      "t": 0,
+      "tag": "ready",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.3416909619036421,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 0.08333333333333333,
+      "tag": "ready",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.3416909619036421,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 0.16666666666666666,
+      "tag": "ready",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.3416909619036421,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 0.25,
+      "tag": "ready",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.3416909619036421,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 0.3333333333333333,
+      "tag": "ready",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.3416909619036421,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 0.4166666666666667,
+      "tag": "ready",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.3416909619036421,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 0.5,
+      "tag": "ready",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.3416909619036421,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 0.5833333333333334,
+      "tag": "ready",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.3416909619036421,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 0.6666666666666666,
+      "tag": "ready",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.3416909619036421,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 0.75,
+      "tag": "ready",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.3416909619036421,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 0.8333333333333334,
+      "tag": "prepare",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.3419098847511104,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 0.9166666666666666,
+      "tag": "prepare",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.34403975032718315,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 1,
+      "tag": "prepare",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.3475971089658446,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 1.0833333333333333,
+      "tag": "prepare",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.3515855942839393,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 1.1666666666666667,
+      "tag": "prepare",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.35511221810417126,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 1.25,
+      "tag": "prepare",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.35737204500277586,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 1.3333333333333333,
+      "tag": "descend",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.35750272091829827,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 1.4166666666666667,
+      "tag": "descend",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.3542886448998769,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 1.5,
+      "tag": "descend",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.34777011218632237,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 1.5833333333333333,
+      "tag": "descend",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.33823186961530693,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 1.6666666666666667,
+      "tag": "descend",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.3259511841492708,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 1.75,
+      "tag": "descend",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.31120158645279694,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 1.8333333333333333,
+      "tag": "descend",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.2942562106891352,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 1.9166666666666667,
+      "tag": "descend",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.2753907455345135,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 2,
+      "tag": "descend",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.25488600706226594,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 2.0833333333333335,
+      "tag": "descend",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.2330301400080934,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 2.1666666666666665,
+      "tag": "descend",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.2072516410212576,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 2.25,
+      "tag": "descend",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.17933531321362794,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 2.3333333333333335,
+      "tag": "descend",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.15347368891923463,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 2.4166666666666665,
+      "tag": "descend",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.13356590099497562,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 2.5,
+      "tag": "descend",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.11405770381842467,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 2.5833333333333335,
+      "tag": "descend",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.09523251484827333,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 2.6666666666666665,
+      "tag": "descend",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.07737394100979433,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 2.75,
+      "tag": "descend",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.0607635186468205,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 2.8333333333333335,
+      "tag": "descend",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.045679153730015465,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 2.9166666666666665,
+      "tag": "descend",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.03239426445024279,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 3,
+      "tag": "descend",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.021177625937961686,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 3.0833333333333335,
+      "tag": "descend",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.012293913343921381,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 3.1666666666666665,
+      "tag": "descend",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.00600493668238794,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 3.25,
+      "tag": "descend",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.0025715606317549544,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 3.3333333333333335,
+      "tag": "seated",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.001991269521104233,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 3.4166666666666665,
+      "tag": "seated",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.001991269521104233,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 3.5,
+      "tag": "seated",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.001991269521104233,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 3.5833333333333335,
+      "tag": "seated",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.001991269521104233,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 3.6666666666666665,
+      "tag": "seated",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.001991269521104233,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 3.75,
+      "tag": "seated",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.001991269521104233,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 3.8333333333333335,
+      "tag": "seated",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.001991269521104233,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 3.9166666666666665,
+      "tag": "seated",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.001991269521104233,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 4,
+      "tag": "seated",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.001991269521104233,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 4.083333333333333,
+      "tag": "seated",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.001991269521104233,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 4.166666666666667,
+      "tag": "seated",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.001991269521104233,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 4.25,
+      "tag": "seated",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.001991269521104233,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 4.333333333333333,
+      "tag": "seated",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.001991269521104233,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 4.416666666666667,
+      "tag": "seated",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.001991269521104233,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 4.5,
+      "tag": "seated",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.001991269521104233,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 4.583333333333333,
+      "tag": "seated",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.001991269521104233,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 4.666666666666667,
+      "tag": "seated",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.001991269521104233,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 4.75,
+      "tag": "seated",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.001991269521104233,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 4.833333333333333,
+      "tag": "seated",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.001991269521104233,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 4.916666666666667,
+      "tag": "seated",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.001991269521104233,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 5,
+      "tag": "seated",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.001991269521104233,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 5.083333333333333,
+      "tag": "seated",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.001991269521104233,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 5.166666666666667,
+      "tag": "seated",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.001991269521104233,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 5.25,
+      "tag": "seated",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.001991269521104233,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 5.333333333333333,
+      "tag": "seated",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.001991269521104233,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 5.416666666666667,
+      "tag": "lean-to-rise",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.0020200964618210526,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 5.5,
+      "tag": "lean-to-rise",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.0029398739980789346,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 5.583333333333333,
+      "tag": "lean-to-rise",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.004109223341884072,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 5.666666666666667,
+      "tag": "lean-to-rise",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.003036445447137437,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 5.75,
+      "tag": "lean-to-rise",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.0017219641522168705,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 5.833333333333333,
+      "tag": "lean-to-rise",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.0003649684227420291,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 5.916666666666667,
+      "tag": "lean-to-rise",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": -0.0007257434775299054,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 6,
+      "tag": "rise",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": -0.0011716886227259304,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 6.083333333333333,
+      "tag": "rise",
+      "failures": [
+        "chair intersection seat"
+      ],
+      "floorDepth": 0,
+      "seatGap": -0.014197659689383135,
+      "chairHits": [
+        "seat"
+      ],
+      "pairs": []
+    },
+    {
+      "t": 6.166666666666667,
+      "tag": "rise",
+      "failures": [
+        "chair intersection seat"
+      ],
+      "floorDepth": 0,
+      "seatGap": -0.008509549264857474,
+      "chairHits": [
+        "seat"
+      ],
+      "pairs": []
+    },
+    {
+      "t": 6.25,
+      "tag": "rise",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.0005319644781195954,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 6.333333333333333,
+      "tag": "rise",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.012556959671993217,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 6.416666666666667,
+      "tag": "rise",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.027190539593115515,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 6.5,
+      "tag": "rise",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.044056634532008254,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 6.583333333333333,
+      "tag": "rise",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.06278131577318302,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 6.666666666666667,
+      "tag": "rise",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.0829956129806016,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 6.75,
+      "tag": "rise",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.10262319540762721,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 6.833333333333333,
+      "tag": "rise",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.12177193998401892,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 6.916666666666667,
+      "tag": "rise",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.14148349978916108,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 7,
+      "tag": "rise",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.16221461583065222,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 7.083333333333333,
+      "tag": "rise",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.19071376234750737,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 7.166666666666667,
+      "tag": "rise",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.21856647828458786,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 7.25,
+      "tag": "rise",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.24149031515710762,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 7.333333333333333,
+      "tag": "rise",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.26192964374637273,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 7.416666666666667,
+      "tag": "rise",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.2803540694910518,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 7.5,
+      "tag": "rise",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.29652273309875987,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 7.583333333333333,
+      "tag": "rise",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.31028471694911397,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 7.666666666666667,
+      "tag": "rise",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.3215634983490234,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 7.75,
+      "tag": "rise",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.33033751453804683,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 7.833333333333333,
+      "tag": "rise",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.336616031078,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 7.916666666666667,
+      "tag": "rise",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.3404091430898789,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 8,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.3416909619036421,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 8.083333333333334,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.3416909619036421,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 8.166666666666666,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.3416909619036421,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 8.25,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.3416909619036421,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 8.333333333333334,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.3416909619036421,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 8.416666666666666,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.3416909619036421,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 8.5,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.3416909619036421,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 8.583333333333334,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.3416909619036421,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 8.666666666666666,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.3416909619036421,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 8.75,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.3416909619036421,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 8.833333333333334,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.3416909619036421,
+      "chairHits": [],
+      "pairs": []
+    },
+    {
+      "t": 8.916666666666666,
+      "tag": "rest",
+      "failures": [],
+      "floorDepth": 0,
+      "seatGap": 0.3416909619036421,
+      "chairHits": [],
+      "pairs": []
+    }
+  ]
+}

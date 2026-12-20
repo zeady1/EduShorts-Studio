@@ -1,0 +1,162 @@
+{
+  "version": "3.16.2",
+  "base": "3.15.2",
+  "approvedFilesCompared": 227,
+  "visualApprovalPending": true,
+  "videoSHA256": "01e3d47d2c949bfe79a6c4252a935b3b4466cd0d021c0bebabe9d094fe36ef60",
+  "video": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "60/1",
+    "nb_frames": "420"
+  },
+  "decodedFrames": 420,
+  "physics": {
+    "pass": true,
+    "mass": 65,
+    "radius": 0.1,
+    "startHeight": 0.55,
+    "firstNearFloorTime": 0.30416666666666664,
+    "peakSpeed": 2.9430179595947266,
+    "minY": 0.0999317616224289,
+    "settledY": 0.0999317616224289,
+    "settledSpeed": 0,
+    "dt": 0.004166666666666667,
+    "solverIterations": 12,
+    "ccdSubsteps": 8,
+    "kind": "gravity/ground timing proxy; no articulated load transfer"
+  },
+  "framing": {
+    "pass": true,
+    "maxNdcX": 0.33702081625422403,
+    "maxNdcY": 0.5477431889622421
+  },
+  "renderAudit": {
+    "pass": true,
+    "finite": true,
+    "coverage": true,
+    "samples": 420,
+    "failedFrames": 0,
+    "braceFrames": 75,
+    "handContactFailed": 0,
+    "maxHandGap": 0.002002350223997973,
+    "maxHandDrift": 1.339520592830716e-07,
+    "maxFloorDepth": 3.453338122738625e-06,
+    "maxFootError": 3.7656686520896847e-06,
+    "maxFootGap": 3.9517184746706846e-08,
+    "maxAnkleError": 3.7643259664964694e-06,
+    "maxEndpointError": 2.143846798541762e-07,
+    "maxStableBalance": 0,
+    "maxTransientBalance": 0.4031503870441014,
+    "minHeadClearance": 0.2141300920959036,
+    "maxPitch": 1.26,
+    "maxDrop": 0.2,
+    "crossingFrames": 0
+  },
+  "dense": {
+    "audit": {
+      "pass": true,
+      "finite": true,
+      "coverage": true,
+      "samples": 841,
+      "failedFrames": 0,
+      "braceFrames": 150,
+      "handContactFailed": 0,
+      "maxHandGap": 0.002002350223997973,
+      "maxHandDrift": 1.339520592830716e-07,
+      "maxFloorDepth": 3.453338122738625e-06,
+      "maxFootError": 3.7656772731978786e-06,
+      "maxFootGap": 3.9517184746706846e-08,
+      "maxAnkleError": 3.764335237990712e-06,
+      "maxEndpointError": 2.1438584322568892e-07,
+      "maxStableBalance": 0,
+      "maxTransientBalance": 0.4032308805103008,
+      "minHeadClearance": 0.2141300920959036,
+      "maxPitch": 1.26,
+      "maxDrop": 0.2,
+      "crossingFrames": 0
+    },
+    "motion": {
+      "valid": true,
+      "samples": 841,
+      "maxStep": 0.02422755572958899,
+      "peakSpeed": 2.90730668755069,
+      "peakSpeedJoint": "Palm2L",
+      "peakAcceleration": 33.58814643004623,
+      "peakAccelJoint": "LowerArmL",
+      "peakAngularSpeed": 8.147549275987682,
+      "peakAngularJoint": "UpperArmL",
+      "peakAngularAcceleration": 63.00203385340266,
+      "units": "m, m/s, m/s^2, rad/s, rad/s^2 (angular speed-magnitude change)",
+      "reviewFlags": [],
+      "reviewThresholdsAreHeuristic": true,
+      "visualApprovalRequired": true,
+      "warningEvents": 0,
+      "topEvents": []
+    },
+    "firstFailures": [],
+    "targets": [
+      [
+        -0.6877718448933937,
+        0.132591796875,
+        -1.0213218492573815
+      ],
+      [
+        0.6764550585433315,
+        0.13096240234375,
+        -1.0286927298209765
+      ]
+    ],
+    "shift": -0.36,
+    "views": [
+      {
+        "time": 2.19,
+        "contacts": [
+          0,
+          0
+        ],
+        "gaps": [
+          0.11669267689767782,
+          0.10419152874799797
+        ]
+      },
+      {
+        "time": 2.6,
+        "contacts": [
+          4,
+          3
+        ],
+        "gaps": [
+          0.0019972199879169095,
+          0.002002350223997973
+        ]
+      },
+      {
+        "time": 2.6,
+        "contacts": [
+          4,
+          3
+        ],
+        "gaps": [
+          0.0019972199879169095,
+          0.002002350223997973
+        ]
+      },
+      {
+        "time": 4.31,
+        "contacts": [
+          0,
+          0
+        ],
+        "gaps": [
+          0.17348035319205468,
+          0.1565301569025942
+        ]
+      }
+    ],
+    "errors": [],
+    "pass": true
+  },
+  "limitations": "First stage: controlled backward fall arrest on hands and feet, then rise. No prone impact or side fall, or true full-body rigid dynamics. Rapier sphere provides gravity timing only, time-stretched; all character motion is native kinematic IK. No new motion capture applied in this stage. Hands use actual sampled palm/finger vertices; not physical force transfer. Balance is hip/shoulder proxy on a bounding rectangle and is gated during stable phases, not a dynamic COM test. Selected noncoplanar skin triangle tests at sampled times are not continuous or complete self-collision detection. Inspection camera only; Camera Engine V2 unchanged."
+}

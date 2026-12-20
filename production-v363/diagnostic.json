@@ -1,0 +1,3757 @@
+{
+  "scope": "Control with no fingers; full proxy with original/delayed closure; same pass criteria, not production",
+  "results": [
+    {
+      "cfg": {
+        "offset": 0,
+        "zOffset": 0,
+        "sep": 0.012,
+        "friction": 0.9,
+        "force": 0.025,
+        "stiff": 1.5,
+        "damp": 0.1,
+        "drive": 180,
+        "drag": 6,
+        "disturbance": 0.25,
+        "bend1": 1.1,
+        "bend2": 1.3,
+        "thumb": 0.85,
+        "constraint": false,
+        "palmOnly": true,
+        "delayed": true
+      },
+      "holdFrames": 265,
+      "palmFrames": 0,
+      "bothFrames": 0,
+      "allFrames": 0,
+      "counts": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "maxPen": 0,
+      "maxAnchorGap": 0,
+      "maxSlide": 0.00000411702785640955,
+      "limitError": 0,
+      "releaseFrames": 119,
+      "releaseContact": 0,
+      "gripCreated": 0,
+      "gripReleased": 0,
+      "pass": false,
+      "traces": [
+        {
+          "t": 0,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06399999886751175
+        },
+        {
+          "t": 0.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.062215569913387295
+        },
+        {
+          "t": 0.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.05640421018004417
+        },
+        {
+          "t": 0.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.04753577291965484
+        },
+        {
+          "t": 0.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.03672507360577583
+        },
+        {
+          "t": 0.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.025081468299031257
+        },
+        {
+          "t": 0.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.01371456079185009
+        },
+        {
+          "t": 0.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.0037338822335004802
+        },
+        {
+          "t": 0.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000016031302511692463
+        },
+        {
+          "t": 0.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00005316499620676082
+        },
+        {
+          "t": 1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00007647972553968471
+        },
+        {
+          "t": 1.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00008822929114103359
+        },
+        {
+          "t": 1.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009412456303834957
+        },
+        {
+          "t": 1.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.0000970684736967091
+        },
+        {
+          "t": 1.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009853344410657924
+        },
+        {
+          "t": 1.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009924776852130932
+        },
+        {
+          "t": 1.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 1.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 1.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 1.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 2.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 2.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 2.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 2.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 2.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 2.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 2.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 2.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 2.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 3.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009015340358018917
+        },
+        {
+          "t": 3.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.00046169713139533955
+        },
+        {
+          "t": 3.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.009082708060741424
+        },
+        {
+          "t": 3.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.020255147963762283
+        },
+        {
+          "t": 3.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.03217604339122772
+        },
+        {
+          "t": 3.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.04368375197052955
+        },
+        {
+          "t": 3.6999999999999997,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.05359220460057258
+        },
+        {
+          "t": 3.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06071624487638473
+        },
+        {
+          "t": 3.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06387063443660736
+        },
+        {
+          "t": 4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06400487154722213
+        },
+        {
+          "t": 4.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.0639998833835125
+        }
+      ]
+    },
+    {
+      "cfg": {
+        "offset": 0,
+        "zOffset": 0,
+        "sep": 0.016,
+        "friction": 0.9,
+        "force": 0.025,
+        "stiff": 1.5,
+        "damp": 0.1,
+        "drive": 180,
+        "drag": 6,
+        "disturbance": 0.25,
+        "bend1": 1.1,
+        "bend2": 1.3,
+        "thumb": 0.85,
+        "constraint": false,
+        "palmOnly": true,
+        "delayed": true
+      },
+      "holdFrames": 265,
+      "palmFrames": 0,
+      "bothFrames": 0,
+      "allFrames": 0,
+      "counts": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "maxPen": 0,
+      "maxAnchorGap": 0,
+      "maxSlide": 0.0001282859593629837,
+      "limitError": 0,
+      "releaseFrames": 119,
+      "releaseContact": 0,
+      "gripCreated": 0,
+      "gripReleased": 0,
+      "pass": false,
+      "traces": [
+        {
+          "t": 0,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06399999886751175
+        },
+        {
+          "t": 0.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06231468498706817
+        },
+        {
+          "t": 0.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.05682620733976364
+        },
+        {
+          "t": 0.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.04845045462250709
+        },
+        {
+          "t": 0.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.03824034288525581
+        },
+        {
+          "t": 0.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.027243621200323104
+        },
+        {
+          "t": 0.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.01650820441544056
+        },
+        {
+          "t": 0.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.007081996202468872
+        },
+        {
+          "t": 0.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.00001292631030082661
+        },
+        {
+          "t": 0.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000019953101873398243
+        },
+        {
+          "t": 1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000034867301583290516
+        },
+        {
+          "t": 1.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00004241939634084743
+        },
+        {
+          "t": 1.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00004620149731636089
+        },
+        {
+          "t": 1.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000048118159174919545
+        },
+        {
+          "t": 1.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049026198685169636
+        },
+        {
+          "t": 1.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00004956264048814815
+        },
+        {
+          "t": 1.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 1.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 1.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 1.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 2.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 2.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 2.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 2.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 2.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 2.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 2.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 2.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 2.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 3.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00003984522074461025
+        },
+        {
+          "t": 3.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.0033951313421130176
+        },
+        {
+          "t": 3.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.012156168483197689
+        },
+        {
+          "t": 3.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.022684564366936683
+        },
+        {
+          "t": 3.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.03394407734274864
+        },
+        {
+          "t": 3.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.04481241807341575
+        },
+        {
+          "t": 3.6999999999999997,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.054170406907796856
+        },
+        {
+          "t": 3.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.060898638814687725
+        },
+        {
+          "t": 3.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06387782052159309
+        },
+        {
+          "t": 4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06400458469986915
+        },
+        {
+          "t": 4.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.0639998684823513
+        }
+      ]
+    },
+    {
+      "cfg": {
+        "offset": 0,
+        "zOffset": 0,
+        "sep": 0.012,
+        "friction": 0.9,
+        "force": 0.025,
+        "stiff": 1.5,
+        "damp": 0.1,
+        "drive": 180,
+        "drag": 6,
+        "disturbance": 0.25,
+        "bend1": 1.1,
+        "bend2": 1.3,
+        "thumb": 0.85,
+        "constraint": false,
+        "palmOnly": true,
+        "delayed": false
+      },
+      "holdFrames": 265,
+      "palmFrames": 0,
+      "bothFrames": 0,
+      "allFrames": 0,
+      "counts": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "maxPen": 0,
+      "maxAnchorGap": 0,
+      "maxSlide": 0.00000411702785640955,
+      "limitError": 0,
+      "releaseFrames": 119,
+      "releaseContact": 0,
+      "gripCreated": 0,
+      "gripReleased": 0,
+      "pass": false,
+      "traces": [
+        {
+          "t": 0,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06399999886751175
+        },
+        {
+          "t": 0.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.062215569913387295
+        },
+        {
+          "t": 0.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.05640421018004417
+        },
+        {
+          "t": 0.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.04753577291965484
+        },
+        {
+          "t": 0.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.03672507360577583
+        },
+        {
+          "t": 0.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.025081468299031257
+        },
+        {
+          "t": 0.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.01371456079185009
+        },
+        {
+          "t": 0.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.0037338822335004802
+        },
+        {
+          "t": 0.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000016031302511692463
+        },
+        {
+          "t": 0.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00005316499620676082
+        },
+        {
+          "t": 1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00007647972553968471
+        },
+        {
+          "t": 1.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00008822929114103359
+        },
+        {
+          "t": 1.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009412456303834957
+        },
+        {
+          "t": 1.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.0000970684736967091
+        },
+        {
+          "t": 1.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009853344410657924
+        },
+        {
+          "t": 1.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009924776852130932
+        },
+        {
+          "t": 1.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 1.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 1.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 1.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 2.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 2.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 2.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 2.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 2.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 2.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 2.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 2.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 2.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009966593235731167
+        },
+        {
+          "t": 3.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009015340358018917
+        },
+        {
+          "t": 3.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.00046169713139533955
+        },
+        {
+          "t": 3.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.009082708060741424
+        },
+        {
+          "t": 3.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.020255147963762283
+        },
+        {
+          "t": 3.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.03217604339122772
+        },
+        {
+          "t": 3.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.04368375197052955
+        },
+        {
+          "t": 3.6999999999999997,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.05359220460057258
+        },
+        {
+          "t": 3.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06071624487638473
+        },
+        {
+          "t": 3.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06387063443660736
+        },
+        {
+          "t": 4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06400487154722213
+        },
+        {
+          "t": 4.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.0639998833835125
+        }
+      ]
+    },
+    {
+      "cfg": {
+        "offset": 0,
+        "zOffset": 0,
+        "sep": 0.016,
+        "friction": 0.9,
+        "force": 0.025,
+        "stiff": 1.5,
+        "damp": 0.1,
+        "drive": 180,
+        "drag": 6,
+        "disturbance": 0.25,
+        "bend1": 1.1,
+        "bend2": 1.3,
+        "thumb": 0.85,
+        "constraint": false,
+        "palmOnly": true,
+        "delayed": false
+      },
+      "holdFrames": 265,
+      "palmFrames": 0,
+      "bothFrames": 0,
+      "allFrames": 0,
+      "counts": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "maxPen": 0,
+      "maxAnchorGap": 0,
+      "maxSlide": 0.0001282859593629837,
+      "limitError": 0,
+      "releaseFrames": 119,
+      "releaseContact": 0,
+      "gripCreated": 0,
+      "gripReleased": 0,
+      "pass": false,
+      "traces": [
+        {
+          "t": 0,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06399999886751175
+        },
+        {
+          "t": 0.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06231468498706817
+        },
+        {
+          "t": 0.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.05682620733976364
+        },
+        {
+          "t": 0.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.04845045462250709
+        },
+        {
+          "t": 0.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.03824034288525581
+        },
+        {
+          "t": 0.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.027243621200323104
+        },
+        {
+          "t": 0.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.01650820441544056
+        },
+        {
+          "t": 0.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.007081996202468872
+        },
+        {
+          "t": 0.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.00001292631030082661
+        },
+        {
+          "t": 0.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000019953101873398243
+        },
+        {
+          "t": 1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000034867301583290516
+        },
+        {
+          "t": 1.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00004241939634084743
+        },
+        {
+          "t": 1.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00004620149731636089
+        },
+        {
+          "t": 1.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000048118159174919545
+        },
+        {
+          "t": 1.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049026198685169636
+        },
+        {
+          "t": 1.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00004956264048814815
+        },
+        {
+          "t": 1.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 1.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 1.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 1.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 2.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 2.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 2.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 2.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 2.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 2.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 2.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 2.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 2.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049638077616692006
+        },
+        {
+          "t": 3.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00003984522074461025
+        },
+        {
+          "t": 3.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.0033951313421130176
+        },
+        {
+          "t": 3.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.012156168483197689
+        },
+        {
+          "t": 3.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.022684564366936683
+        },
+        {
+          "t": 3.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.03394407734274864
+        },
+        {
+          "t": 3.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.04481241807341575
+        },
+        {
+          "t": 3.6999999999999997,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.054170406907796856
+        },
+        {
+          "t": 3.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.060898638814687725
+        },
+        {
+          "t": 3.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06387782052159309
+        },
+        {
+          "t": 4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06400458469986915
+        },
+        {
+          "t": 4.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.0639998684823513
+        }
+      ]
+    },
+    {
+      "cfg": {
+        "offset": 0,
+        "zOffset": 0,
+        "sep": 0.012,
+        "friction": 0.9,
+        "force": 0.025,
+        "stiff": 1.5,
+        "damp": 0.1,
+        "drive": 180,
+        "drag": 6,
+        "disturbance": 0.25,
+        "bend1": 1.1,
+        "bend2": 1.3,
+        "thumb": 0.85,
+        "constraint": false,
+        "palmOnly": false,
+        "delayed": true
+      },
+      "holdFrames": 265,
+      "palmFrames": 0,
+      "bothFrames": 0,
+      "allFrames": 0,
+      "counts": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "maxPen": 0,
+      "maxAnchorGap": 0.0000059503489106326804,
+      "maxSlide": 0.00000872137025698623,
+      "limitError": 0.00048317460089304654,
+      "releaseFrames": 119,
+      "releaseContact": 0,
+      "gripCreated": 0,
+      "gripReleased": 0,
+      "pass": false,
+      "traces": [
+        {
+          "t": 0,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06399999886751175
+        },
+        {
+          "t": 0.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06222673088312149
+        },
+        {
+          "t": 0.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.05651692628860473
+        },
+        {
+          "t": 0.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.04759766489267349
+        },
+        {
+          "t": 0.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.03679176747798919
+        },
+        {
+          "t": 0.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.025127306133508682
+        },
+        {
+          "t": 0.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.013739961683750152
+        },
+        {
+          "t": 0.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.0037356014549732204
+        },
+        {
+          "t": 0.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000015483684837818562
+        },
+        {
+          "t": 0.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00005166184157133144
+        },
+        {
+          "t": 1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00007497005164623302
+        },
+        {
+          "t": 1.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00008698504418134731
+        },
+        {
+          "t": 1.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009328916668891948
+        },
+        {
+          "t": 1.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009660653769969982
+        },
+        {
+          "t": 1.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009809851646423381
+        },
+        {
+          "t": 1.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009884729981422466
+        },
+        {
+          "t": 1.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009936232119798702
+        },
+        {
+          "t": 1.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009982984513044399
+        },
+        {
+          "t": 1.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00010021634399890941
+        },
+        {
+          "t": 1.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00010041099041700405
+        },
+        {
+          "t": 2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00010036163032054943
+        },
+        {
+          "t": 2.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.0001001613959670071
+        },
+        {
+          "t": 2.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00010000400245189708
+        },
+        {
+          "t": 2.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000099950917065144
+        },
+        {
+          "t": 2.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009999189525842708
+        },
+        {
+          "t": 2.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00010007664561271709
+        },
+        {
+          "t": 2.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.0001001856103539471
+        },
+        {
+          "t": 2.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00010005522519350094
+        },
+        {
+          "t": 2.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00010005522519350094
+        },
+        {
+          "t": 2.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00010005522519350094
+        },
+        {
+          "t": 3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00010005522519350094
+        },
+        {
+          "t": 3.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009052779525518459
+        },
+        {
+          "t": 3.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.00043907903134822804
+        },
+        {
+          "t": 3.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.009058496467769146
+        },
+        {
+          "t": 3.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.020229732170701027
+        },
+        {
+          "t": 3.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.03214573442935943
+        },
+        {
+          "t": 3.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.04365752778947353
+        },
+        {
+          "t": 3.6999999999999997,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.05358571514487266
+        },
+        {
+          "t": 3.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06073000237345695
+        },
+        {
+          "t": 3.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06390860632061958
+        },
+        {
+          "t": 4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06400920405983924
+        },
+        {
+          "t": 4.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06399643003940582
+        }
+      ]
+    },
+    {
+      "cfg": {
+        "offset": 0,
+        "zOffset": 0,
+        "sep": 0.016,
+        "friction": 0.9,
+        "force": 0.025,
+        "stiff": 1.5,
+        "damp": 0.1,
+        "drive": 180,
+        "drag": 6,
+        "disturbance": 0.25,
+        "bend1": 1.1,
+        "bend2": 1.3,
+        "thumb": 0.85,
+        "constraint": false,
+        "palmOnly": false,
+        "delayed": true
+      },
+      "holdFrames": 265,
+      "palmFrames": 0,
+      "bothFrames": 0,
+      "allFrames": 0,
+      "counts": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "maxPen": 0.0009951712563633919,
+      "maxAnchorGap": 0.00000726185504346312,
+      "maxSlide": 0.0003431439406868411,
+      "limitError": 0.00026809319760717765,
+      "releaseFrames": 119,
+      "releaseContact": 0,
+      "gripCreated": 0,
+      "gripReleased": 0,
+      "pass": false,
+      "traces": [
+        {
+          "t": 0,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06399999886751175
+        },
+        {
+          "t": 0.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.062325238734483715
+        },
+        {
+          "t": 0.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.05693393155932426
+        },
+        {
+          "t": 0.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.048517588078975674
+        },
+        {
+          "t": 0.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.03830334685742855
+        },
+        {
+          "t": 0.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.027287028282880783
+        },
+        {
+          "t": 0.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.016532141268253326
+        },
+        {
+          "t": 0.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.007083626948297023
+        },
+        {
+          "t": 0.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.000006959326565265239
+        },
+        {
+          "t": 0.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000019406415522098958
+        },
+        {
+          "t": 1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.0000340840592980389
+        },
+        {
+          "t": 1.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00004174232482910198
+        },
+        {
+          "t": 1.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00004575259983539623
+        },
+        {
+          "t": 1.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00004784993827343029
+        },
+        {
+          "t": 1.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00004877660423517269
+        },
+        {
+          "t": 1.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049177072942257344
+        },
+        {
+          "t": 1.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00004962224513292354
+        },
+        {
+          "t": 1.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0.0009951712563633919,
+          "palmGap": -0.00004985321313142818
+        },
+        {
+          "t": 1.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000050144717097282826
+        },
+        {
+          "t": 1.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00005034308880567592
+        },
+        {
+          "t": 2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000050295591354370534
+        },
+        {
+          "t": 2.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000050113983452320515
+        },
+        {
+          "t": 2.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00004989419132471126
+        },
+        {
+          "t": 2.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00004990350455045742
+        },
+        {
+          "t": 2.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00004995007067918819
+        },
+        {
+          "t": 2.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00005007021129131359
+        },
+        {
+          "t": 2.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00005020804703235668
+        },
+        {
+          "t": 2.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.0000500590354204182
+        },
+        {
+          "t": 2.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.0000500590354204182
+        },
+        {
+          "t": 2.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.0000500590354204182
+        },
+        {
+          "t": 3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00005008604377508205
+        },
+        {
+          "t": 3.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000040189810097217976
+        },
+        {
+          "t": 3.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.0033532106503844257
+        },
+        {
+          "t": 3.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.012130698673427105
+        },
+        {
+          "t": 3.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.022658424004912376
+        },
+        {
+          "t": 3.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.0339194606244564
+        },
+        {
+          "t": 3.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.044793206751346584
+        },
+        {
+          "t": 3.6999999999999997,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.05416485622525215
+        },
+        {
+          "t": 3.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06091188222169876
+        },
+        {
+          "t": 3.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06391312137246132
+        },
+        {
+          "t": 4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06400898054242134
+        },
+        {
+          "t": 4.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06399673923850059
+        }
+      ]
+    },
+    {
+      "cfg": {
+        "offset": 0,
+        "zOffset": 0,
+        "sep": 0.012,
+        "friction": 0.9,
+        "force": 0.025,
+        "stiff": 1.5,
+        "damp": 0.1,
+        "drive": 180,
+        "drag": 6,
+        "disturbance": 0.25,
+        "bend1": 1.1,
+        "bend2": 1.3,
+        "thumb": 0.85,
+        "constraint": false,
+        "palmOnly": false,
+        "delayed": false
+      },
+      "holdFrames": 265,
+      "palmFrames": 0,
+      "bothFrames": 0,
+      "allFrames": 0,
+      "counts": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "maxPen": 0.0017870604060590267,
+      "maxAnchorGap": 0.0000059503489106326804,
+      "maxSlide": 0.000008817063660150479,
+      "limitError": 0.0003523421182999864,
+      "releaseFrames": 119,
+      "releaseContact": 1,
+      "gripCreated": 0,
+      "gripReleased": 0,
+      "pass": false,
+      "traces": [
+        {
+          "t": 0,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06399999886751175
+        },
+        {
+          "t": 0.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06222673088312149
+        },
+        {
+          "t": 0.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.05651692628860473
+        },
+        {
+          "t": 0.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.04759766489267349
+        },
+        {
+          "t": 0.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.03679176747798919
+        },
+        {
+          "t": 0.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.025127306133508682
+        },
+        {
+          "t": 0.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.013739961683750152
+        },
+        {
+          "t": 0.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.0037356014549732204
+        },
+        {
+          "t": 0.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000015485547482967793
+        },
+        {
+          "t": 0.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00005166184157133144
+        },
+        {
+          "t": 1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.0000749691203236584
+        },
+        {
+          "t": 1.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000086978524923325
+        },
+        {
+          "t": 1.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009328357875347179
+        },
+        {
+          "t": 1.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.0000966111943125729
+        },
+        {
+          "t": 1.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.0000980975851416592
+        },
+        {
+          "t": 1.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009884823113679927
+        },
+        {
+          "t": 1.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009936418384313625
+        },
+        {
+          "t": 1.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009982611984014553
+        },
+        {
+          "t": 1.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00010020051151514095
+        },
+        {
+          "t": 1.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00010039795190095943
+        },
+        {
+          "t": 2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00010034579783678096
+        },
+        {
+          "t": 2.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00010012600570917171
+        },
+        {
+          "t": 2.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009994346648454708
+        },
+        {
+          "t": 2.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000099890381097794
+        },
+        {
+          "t": 2.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009994253516197246
+        },
+        {
+          "t": 2.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00010009620338678402
+        },
+        {
+          "t": 2.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00010024894028902095
+        },
+        {
+          "t": 2.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0.0017870604060590267,
+          "palmGap": -0.00009875509887933773
+        },
+        {
+          "t": 2.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009938094764947933
+        },
+        {
+          "t": 2.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009962402284145397
+        },
+        {
+          "t": 3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009962961077690166
+        },
+        {
+          "t": 3.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00009031824767589611
+        },
+        {
+          "t": 3.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.00044181805104017216
+        },
+        {
+          "t": 3.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.009057471081614494
+        },
+        {
+          "t": 3.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.020224969387054443
+        },
+        {
+          "t": 3.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.03214559100568294
+        },
+        {
+          "t": 3.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.04366259418427944
+        },
+        {
+          "t": 3.6999999999999997,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.053585174977779385
+        },
+        {
+          "t": 3.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06072578534483909
+        },
+        {
+          "t": 3.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06391071110963821
+        },
+        {
+          "t": 4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.0640102657675743
+        },
+        {
+          "t": 4.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0.0006322953850030899,
+          "palmGap": 0.06399660885334015
+        }
+      ]
+    },
+    {
+      "cfg": {
+        "offset": 0,
+        "zOffset": 0,
+        "sep": 0.016,
+        "friction": 0.9,
+        "force": 0.025,
+        "stiff": 1.5,
+        "damp": 0.1,
+        "drive": 180,
+        "drag": 6,
+        "disturbance": 0.25,
+        "bend1": 1.1,
+        "bend2": 1.3,
+        "thumb": 0.85,
+        "constraint": false,
+        "palmOnly": false,
+        "delayed": false
+      },
+      "holdFrames": 265,
+      "palmFrames": 0,
+      "bothFrames": 0,
+      "allFrames": 0,
+      "counts": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "maxPen": 0.0009132693521678448,
+      "maxAnchorGap": 0.00000726185504346312,
+      "maxSlide": 0.00034471694479266745,
+      "limitError": 0.00045514452926229826,
+      "releaseFrames": 119,
+      "releaseContact": 0,
+      "gripCreated": 0,
+      "gripReleased": 0,
+      "pass": false,
+      "traces": [
+        {
+          "t": 0,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06399999886751175
+        },
+        {
+          "t": 0.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.062325238734483715
+        },
+        {
+          "t": 0.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.05693393155932426
+        },
+        {
+          "t": 0.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.048517588078975674
+        },
+        {
+          "t": 0.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.03830334685742855
+        },
+        {
+          "t": 0.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.027287028282880783
+        },
+        {
+          "t": 0.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.016532141268253326
+        },
+        {
+          "t": 0.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.007083626948297023
+        },
+        {
+          "t": 0.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.000006994716823100627
+        },
+        {
+          "t": 0.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000019404552876949727
+        },
+        {
+          "t": 1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00003408778458833736
+        },
+        {
+          "t": 1.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00004173580557107967
+        },
+        {
+          "t": 1.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00004574980586767238
+        },
+        {
+          "t": 1.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00004784900695085567
+        },
+        {
+          "t": 1.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00004877567291259807
+        },
+        {
+          "t": 1.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00004927206784486812
+        },
+        {
+          "t": 1.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0.0009132693521678448,
+          "palmGap": -0.00004962317645549816
+        },
+        {
+          "t": 1.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0.0009132693521678448,
+          "palmGap": -0.00004984762519598049
+        },
+        {
+          "t": 1.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000050142854452133595
+        },
+        {
+          "t": 1.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00005033750087022823
+        },
+        {
+          "t": 2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00005029279738664669
+        },
+        {
+          "t": 2.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000050105601549148976
+        },
+        {
+          "t": 2.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049867182970047413
+        },
+        {
+          "t": 2.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049860663712025105
+        },
+        {
+          "t": 2.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.000049918405711651265
+        },
+        {
+          "t": 2.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00005004972219467205
+        },
+        {
+          "t": 2.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00005018290132284206
+        },
+        {
+          "t": 2.7,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00005001805722713512
+        },
+        {
+          "t": 2.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00005007021129131359
+        },
+        {
+          "t": 2.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00005007021129131359
+        },
+        {
+          "t": 3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00005007021129131359
+        },
+        {
+          "t": 3.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": -0.00003976047039032024
+        },
+        {
+          "t": 3.2,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.0033408901840448375
+        },
+        {
+          "t": 3.3,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.012140172086656093
+        },
+        {
+          "t": 3.4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.022654410004615783
+        },
+        {
+          "t": 3.5,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.033919501602649685
+        },
+        {
+          "t": 3.6,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.044791996031999584
+        },
+        {
+          "t": 3.6999999999999997,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.05416444644331932
+        },
+        {
+          "t": 3.8,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.060911986529827114
+        },
+        {
+          "t": 3.9,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06391393348574638
+        },
+        {
+          "t": 4,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06400915190577507
+        },
+        {
+          "t": 4.1,
+          "palm": false,
+          "digits": [
+            [],
+            []
+          ],
+          "penetration": 0,
+          "palmGap": 0.06399662002921104
+        }
+      ]
+    }
+  ]
+}

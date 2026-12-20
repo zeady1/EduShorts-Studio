@@ -1,0 +1,1905 @@
+{
+  "summary": {
+    "supportSamples": 216,
+    "maxSoleHeightErrorM": 6.183981893226331e-08,
+    "minSoleFootprintFraction": 0.36363636363636365,
+    "failedSupportSamples": 0,
+    "seatedSamples": 32,
+    "failedSeatSamples": 32,
+    "supportPass": true,
+    "seatPass": false,
+    "scope": "Sampled alpha>=128 planar sole points within 15mm of lowest shoe point; footprint >=25% and height <=4mm. Seat: sampled thigh/torso within seat footprint, -3 to +15mm gap. Conservative diagnostic; not force support or volume collisions."
+  },
+  "support": [
+    {
+      "frame": 0,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.805683880196085e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 0,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.737872841419914e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 1,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.805683880196085e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 1,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.737872841419914e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 2,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.805683880196085e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 2,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.737872841419914e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 3,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.805683880196085e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 3,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.737872841419914e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 4,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.805683880196085e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 4,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.737872841419914e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 5,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.805683880196085e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 5,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.737872841419914e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 6,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.805683880196085e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 6,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.737872841419914e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 7,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.805683880196085e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 7,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.737872841419914e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 8,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.805683880196085e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 8,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.737872841419914e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 9,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.805683880196085e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 9,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.737872841419914e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 10,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -3.4146642458043885e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 10,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -3.147840266226609e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 11,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.9757343538984173e-09,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 11,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.2839196983360779e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 12,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 3.494689260197248e-09,
+      "soleFootprintFraction": 0.5
+    },
+    {
+      "frame": 12,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 7.33153937559905e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 13,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.4472489651140563e-08,
+      "soleFootprintFraction": 0.46153846153846156
+    },
+    {
+      "frame": 13,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 4.109223272763529e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 14,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -4.220221727635476e-08,
+      "soleFootprintFraction": 0.46153846153846156
+    },
+    {
+      "frame": 14,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 4.068409109603266e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 15,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -2.7567148230822625e-08,
+      "soleFootprintFraction": 0.5
+    },
+    {
+      "frame": 15,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 7.730677653583484e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 16,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 3.227697953356312e-08,
+      "soleFootprintFraction": 0.5333333333333333
+    },
+    {
+      "frame": 16,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -5.349852988389969e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 17,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 3.8237443988897724e-08,
+      "soleFootprintFraction": 0.5333333333333333
+    },
+    {
+      "frame": 17,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 3.0894700686623366e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 18,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 4.065888270510243e-08,
+      "soleFootprintFraction": 0.5333333333333333
+    },
+    {
+      "frame": 18,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -5.400270447486477e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 19,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 2.243156943526614e-08,
+      "soleFootprintFraction": 0.5333333333333333
+    },
+    {
+      "frame": 19,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 2.27858921730828e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 20,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -2.4932835795965502e-08,
+      "soleFootprintFraction": 0.5333333333333333
+    },
+    {
+      "frame": 20,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.9466742551266236e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 21,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.8892543640625092e-08,
+      "soleFootprintFraction": 0.5333333333333333
+    },
+    {
+      "frame": 21,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.75060634322044e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 22,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.8679669921972675e-08,
+      "soleFootprintFraction": 0.5333333333333333
+    },
+    {
+      "frame": 22,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -4.1132246664243866e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 23,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 3.597566056168233e-08,
+      "soleFootprintFraction": 0.5333333333333333
+    },
+    {
+      "frame": 23,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 4.708430823008314e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 24,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.9238463488946422e-08,
+      "soleFootprintFraction": 0.5333333333333333
+    },
+    {
+      "frame": 24,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -8.122813532907003e-10,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 25,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -2.2963753787408336e-08,
+      "soleFootprintFraction": 0.5333333333333333
+    },
+    {
+      "frame": 25,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -4.1734455225039824e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 26,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 2.040926899704587e-08,
+      "soleFootprintFraction": 0.5333333333333333
+    },
+    {
+      "frame": 26,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.1960142543010477e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 27,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 3.437910761627805e-08,
+      "soleFootprintFraction": 0.5333333333333333
+    },
+    {
+      "frame": 27,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -4.1034212694412986e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 28,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -4.4783311226037625e-08,
+      "soleFootprintFraction": 0.5333333333333333
+    },
+    {
+      "frame": 28,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.0209536216443382e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 29,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -4.539532322267448e-08,
+      "soleFootprintFraction": 0.5333333333333333
+    },
+    {
+      "frame": 29,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.999892684789728e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 30,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -3.193105779786265e-10,
+      "soleFootprintFraction": 0.5
+    },
+    {
+      "frame": 30,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -4.4437391433227447e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 31,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.5619609994299566e-08,
+      "soleFootprintFraction": 0.5
+    },
+    {
+      "frame": 31,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -3.3219505979342756e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 32,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -2.2724270798413215e-08,
+      "soleFootprintFraction": 0.42857142857142855
+    },
+    {
+      "frame": 32,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.0237545866598197e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 33,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -2.770750451297488e-08,
+      "soleFootprintFraction": 0.5
+    },
+    {
+      "frame": 33,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 5.0766583548078614e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 34,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.857381803915814e-09,
+      "soleFootprintFraction": 0.46153846153846156
+    },
+    {
+      "frame": 34,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -2.269386029096765e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 35,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.9190215971853775e-08,
+      "soleFootprintFraction": 0.46153846153846156
+    },
+    {
+      "frame": 35,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -6.972414867689736e-10,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 36,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 2.3916970459669784e-08,
+      "soleFootprintFraction": 0.4166666666666667
+    },
+    {
+      "frame": 36,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 5.737987418541479e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 37,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 5.761076282695399e-08,
+      "soleFootprintFraction": 0.4166666666666667
+    },
+    {
+      "frame": 37,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -2.459801984322496e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 38,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -3.571155127168879e-08,
+      "soleFootprintFraction": 0.4166666666666667
+    },
+    {
+      "frame": 38,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 4.0600562523085415e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 39,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -4.10218353175118e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 39,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -4.68112135720844e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 40,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.595500315199061e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 40,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.100651898741319e-10,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 41,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.595500315199061e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 41,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.100651898741319e-10,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 42,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.595500315199061e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 42,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.100651898741319e-10,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 43,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.595500315199061e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 43,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.100651898741319e-10,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 44,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.595500315199061e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 44,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.100651898741319e-10,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 45,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.595500315199061e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 45,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.100651898741319e-10,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 46,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.595500315199061e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 46,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.100651898741319e-10,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 47,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.595500315199061e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 47,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.100651898741319e-10,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 48,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.595500315199061e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 48,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.100651898741319e-10,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 49,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.595500315199061e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 49,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.100651898741319e-10,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 50,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.595500315199061e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 50,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.100651898741319e-10,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 51,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.595500315199061e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 51,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.100651898741319e-10,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 52,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.595500315199061e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 52,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.100651898741319e-10,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 53,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.595500315199061e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 53,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.100651898741319e-10,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 54,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.595500315199061e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 54,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.100651898741319e-10,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 55,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.595500315199061e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 55,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.100651898741319e-10,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 56,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.595500315199061e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 56,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.100651898741319e-10,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 57,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.595500315199061e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 57,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.100651898741319e-10,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 58,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.595500315199061e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 58,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.100651898741319e-10,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 59,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.595500315199061e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 59,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.100651898741319e-10,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 60,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.595500315199061e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 60,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.100651898741319e-10,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 61,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.595500315199061e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 61,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.100651898741319e-10,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 62,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.595500315199061e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 62,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.100651898741319e-10,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 63,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.595500315199061e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 63,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.100651898741319e-10,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 64,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.595500315199061e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 64,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.100651898741319e-10,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 65,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -2.2856220360800705e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 65,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 5.105343298117404e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 66,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -4.563444061522759e-08,
+      "soleFootprintFraction": 0.4166666666666667
+    },
+    {
+      "frame": 66,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -4.5885392929712054e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 67,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 2.431117429591012e-08,
+      "soleFootprintFraction": 0.4166666666666667
+    },
+    {
+      "frame": 67,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -4.9954302250299065e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 68,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 4.963466848639797e-08,
+      "soleFootprintFraction": 0.46153846153846156
+    },
+    {
+      "frame": 68,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.862645149230957e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 69,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -2.4054731651013128e-08,
+      "soleFootprintFraction": 0.5
+    },
+    {
+      "frame": 69,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.5811476516969236e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 70,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 2.370881185820295e-08,
+      "soleFootprintFraction": 0.5333333333333333
+    },
+    {
+      "frame": 70,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -2.2547809730433244e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 71,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 3.890267435968653e-08,
+      "soleFootprintFraction": 0.5625
+    },
+    {
+      "frame": 71,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 7.184488448608306e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 72,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -3.012163296567394e-08,
+      "soleFootprintFraction": 0.5625
+    },
+    {
+      "frame": 72,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -6.03609068283717e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 73,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -2.799289566812746e-08,
+      "soleFootprintFraction": 0.5625
+    },
+    {
+      "frame": 73,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 6.107515410080921e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 74,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -2.1553465290313767e-08,
+      "soleFootprintFraction": 0.5625
+    },
+    {
+      "frame": 74,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 2.5810939940917876e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 75,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -4.736440517572049e-09,
+      "soleFootprintFraction": 0.5625
+    },
+    {
+      "frame": 75,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -3.1791011156911964e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 76,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.5167253342163178e-08,
+      "soleFootprintFraction": 0.5625
+    },
+    {
+      "frame": 76,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.3556695543925912e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 77,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 4.0765319508917486e-08,
+      "soleFootprintFraction": 0.5625
+    },
+    {
+      "frame": 77,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -6.28817803383086e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 78,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 2.3788639447186455e-08,
+      "soleFootprintFraction": 0.5625
+    },
+    {
+      "frame": 78,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 2.278589211757165e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 79,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.7136335350720344e-08,
+      "soleFootprintFraction": 0.5625
+    },
+    {
+      "frame": 79,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.5139243692008364e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 80,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -3.6827155491803154e-08,
+      "soleFootprintFraction": 0.5625
+    },
+    {
+      "frame": 80,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.5615408577307477e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 81,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 4.3479459588269265e-08,
+      "soleFootprintFraction": 0.5625
+    },
+    {
+      "frame": 81,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -3.2141132477736534e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 82,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -2.538519244810189e-08,
+      "soleFootprintFraction": 0.5625
+    },
+    {
+      "frame": 82,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -4.229464944938144e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 83,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -6.183981893226331e-08,
+      "soleFootprintFraction": 0.5333333333333333
+    },
+    {
+      "frame": 83,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 5.5501223505949326e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 84,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.8094267140167375e-08,
+      "soleFootprintFraction": 0.5333333333333333
+    },
+    {
+      "frame": 84,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 4.3975231345250165e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 85,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -2.4054731651013128e-08,
+      "soleFootprintFraction": 0.5333333333333333
+    },
+    {
+      "frame": 85,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 3.369567086464187e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 86,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -6.466039592645245e-09,
+      "soleFootprintFraction": 0.5333333333333333
+    },
+    {
+      "frame": 86,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 5.212605447280083e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 87,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -4.5262277148516716e-08,
+      "soleFootprintFraction": 0.5
+    },
+    {
+      "frame": 87,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 2.8751958536243905e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 88,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 3.525721176123042e-08,
+      "soleFootprintFraction": 0.46153846153846156
+    },
+    {
+      "frame": 88,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 2.930515019539115e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 89,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 5.418864579276317e-08,
+      "soleFootprintFraction": 0.46153846153846156
+    },
+    {
+      "frame": 89,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.0757726043308935e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 90,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 3.609847232244334e-08,
+      "soleFootprintFraction": 0.5
+    },
+    {
+      "frame": 90,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 4.928407004722857e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 91,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.772458907423058e-08,
+      "soleFootprintFraction": 0.4166666666666667
+    },
+    {
+      "frame": 91,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -4.070409842515943e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 92,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -5.4172636432259225e-08,
+      "soleFootprintFraction": 0.4166666666666667
+    },
+    {
+      "frame": 92,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 4.851630419633324e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 93,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -3.2575163566583853e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 93,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": 6.487497039575629e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 94,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 2.6253647089635734e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 94,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.9066353829089167e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 95,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": -1.5210968484780096e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 95,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -3.9510935079256626e-08,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 96,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.805683880196085e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 96,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.737872841419914e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 97,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.805683880196085e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 97,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.737872841419914e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 98,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.805683880196085e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 98,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.737872841419914e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 99,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.805683880196085e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 99,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.737872841419914e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 100,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.805683880196085e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 100,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.737872841419914e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 101,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.805683880196085e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 101,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.737872841419914e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 102,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.805683880196085e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 102,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.737872841419914e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 103,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.805683880196085e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 103,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.737872841419914e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 104,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.805683880196085e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 104,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.737872841419914e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 105,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.805683880196085e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 105,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.737872841419914e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 106,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.805683880196085e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 106,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.737872841419914e-09,
+      "soleFootprintFraction": 1.0
+    },
+    {
+      "frame": 107,
+      "actor": 0,
+      "side": "R",
+      "surfaceY": 0,
+      "soleHeightErrorM": 1.805683880196085e-08,
+      "soleFootprintFraction": 0.36363636363636365
+    },
+    {
+      "frame": 107,
+      "actor": 0,
+      "side": "L",
+      "surfaceY": 0,
+      "soleHeightErrorM": -9.737872841419914e-09,
+      "soleFootprintFraction": 1.0
+    }
+  ],
+  "seated": [
+    {
+      "frame": 40,
+      "gapM": 0.025635444129685936,
+      "pass": false
+    },
+    {
+      "frame": 41,
+      "gapM": 0.025635444129685936,
+      "pass": false
+    },
+    {
+      "frame": 42,
+      "gapM": 0.025635444129685936,
+      "pass": false
+    },
+    {
+      "frame": 43,
+      "gapM": 0.025635444129685936,
+      "pass": false
+    },
+    {
+      "frame": 44,
+      "gapM": 0.025635444129685936,
+      "pass": false
+    },
+    {
+      "frame": 45,
+      "gapM": 0.025635444129685936,
+      "pass": false
+    },
+    {
+      "frame": 46,
+      "gapM": 0.025635444129685936,
+      "pass": false
+    },
+    {
+      "frame": 47,
+      "gapM": 0.025635444129685936,
+      "pass": false
+    },
+    {
+      "frame": 48,
+      "gapM": 0.025635444129685936,
+      "pass": false
+    },
+    {
+      "frame": 49,
+      "gapM": 0.025635444129685936,
+      "pass": false
+    },
+    {
+      "frame": 50,
+      "gapM": 0.025635444129685936,
+      "pass": false
+    },
+    {
+      "frame": 51,
+      "gapM": 0.025635444129685936,
+      "pass": false
+    },
+    {
+      "frame": 52,
+      "gapM": 0.025635444129685936,
+      "pass": false
+    },
+    {
+      "frame": 53,
+      "gapM": 0.025635444129685936,
+      "pass": false
+    },
+    {
+      "frame": 54,
+      "gapM": 0.025635444129685936,
+      "pass": false
+    },
+    {
+      "frame": 55,
+      "gapM": 0.025635444129685936,
+      "pass": false
+    },
+    {
+      "frame": 56,
+      "gapM": 0.025635444129685936,
+      "pass": false
+    },
+    {
+      "frame": 57,
+      "gapM": 0.025635444129685936,
+      "pass": false
+    },
+    {
+      "frame": 58,
+      "gapM": 0.025635444129685936,
+      "pass": false
+    },
+    {
+      "frame": 59,
+      "gapM": 0.025635444129685936,
+      "pass": false
+    },
+    {
+      "frame": 60,
+      "gapM": 0.025635444129685936,
+      "pass": false
+    },
+    {
+      "frame": 61,
+      "gapM": 0.025635444129685936,
+      "pass": false
+    },
+    {
+      "frame": 62,
+      "gapM": 0.025635444129685936,
+      "pass": false
+    },
+    {
+      "frame": 63,
+      "gapM": 0.025635444129685936,
+      "pass": false
+    },
+    {
+      "frame": 64,
+      "gapM": 0.025635444129685936,
+      "pass": false
+    },
+    {
+      "frame": 65,
+      "gapM": 0.025635922926634025,
+      "pass": false
+    },
+    {
+      "frame": 66,
+      "gapM": 0.025650290281604482,
+      "pass": false
+    },
+    {
+      "frame": 67,
+      "gapM": 0.02567531069409129,
+      "pass": false
+    },
+    {
+      "frame": 68,
+      "gapM": 0.020334101600181398,
+      "pass": false
+    },
+    {
+      "frame": 69,
+      "gapM": 0.020339684433417493,
+      "pass": false
+    },
+    {
+      "frame": 70,
+      "gapM": 0.020334853010663567,
+      "pass": false
+    },
+    {
+      "frame": 71,
+      "gapM": 0.02032561449346032,
+      "pass": false
+    }
+  ]
+}

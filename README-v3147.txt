@@ -1,0 +1,5 @@
+V3.14.7 — visual revision (not a certified production motion).
+All prior files are preserved. New experimental scene, style module, renderer and test only.
+Run node test-reaction-v3147.mjs, then node render-reaction-v3147.mjs --mode=strong
+The renderer runs full 60 Hz geometric preflight and reports motion diagnostics and preview framing.
+A passing numeric audit is NOT visual approval. The style candidate is selected by existing QA; no old unstyled pose is silently substituted. If no styled candidate passes, the best styled candidate is reported as failed, and a render can still be reviewed. Existing one-dimensional Rapier force and foot target schedule are unchanged. Force is not articulated or feedback-coupled. Foot rotations are unchanged. Motion metrics are descriptive, not a validated human-motion score. Visual style changes need actual native rig review. No runtime libraries or GLB are available in build environment; synthetic tests cannot verify actual collision or aesthetic quality. Preview-only camera is fixed and fits sampled full-sequence mesh bounds; production camera engine untouched.

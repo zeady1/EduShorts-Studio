@@ -1,0 +1,17 @@
+{
+  "productionApproved": false,
+  "durationInFrames": 120,
+  "height": 720,
+  "fps": 12,
+  "width": 640,
+  "clips": [
+    {
+      "src": "edushort-v3719/review.mp4",
+      "id": "stance",
+      "sha256": "EE19E32D468C76F01B8CADBDE14FCD3071027D8FAEE16D6EA59E3733C86DC4ED",
+      "from": 0,
+      "durationInFrames": 120
+    }
+  ],
+  "version": "3.71.9"
+}
